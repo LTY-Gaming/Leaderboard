@@ -353,3 +353,84 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-11-28,knockout,Out in the Open,PIPER,1,0,1,16000015
 2026-11-28,knockout,Stroke of Luck,*,5,4,1,
 2026-11-28,knockout,Stroke of Luck,MEEPLE,5,4,1,16000089
+2026-11-29,bounty,Alchemy,*,2,1,1,
+2026-11-29,bounty,Alchemy,BYRON,1,0,1,16000042
+2026-11-29,bounty,Alchemy,THUNDER FROGS,2,1,1,16000111
+2026-11-29,bounty,Dry Season,*,4,4,0,
+2026-11-29,bounty,Dry Season,GUS,1,1,0,16000061
+2026-11-29,bounty,Dry Season,NAJIA,2,2,0,16000103
+2026-11-29,bounty,Dry Season,NORI,1,1,0,16000107
+2026-11-29,bounty,Layer Cake,*,2,0,2,
+2026-11-29,bounty,Layer Cake,MR. P,2,0,2,16000031
+2026-11-29,bounty,Shooting Star,*,2,2,0,
+2026-11-29,bounty,Shooting Star,MANDY,2,2,0,16000065
+2026-11-29,bounty,Tasty Berry,*,1,0,1,
+2026-11-29,bounty,Tasty Berry,BYRON,1,0,1,16000042
+2026-11-29,bounty,Tasty Berry,EDGAR,1,0,1,16000043
+2026-11-29,bounty,Tasty Berry,THUNDER FROGS,1,0,1,16000111
+2026-11-29,brawlBall,Backyard Bowl,*,1,1,0,
+2026-11-29,brawlBall,Backyard Bowl,COLETTE,1,1,0,16000039
+2026-11-29,brawlBall,Backyard Bowl,GRIFF,1,1,0,16000050
+2026-11-29,brawlBall,Pinball Dreams,*,3,2,1,
+2026-11-29,brawlBall,Pinball Dreams,SURGE,3,2,1,16000038
+2026-11-29,brawlBall,Sneaky Fields,*,7,2,5,
+2026-11-29,brawlBall,Sneaky Fields,GALE,3,2,1,16000035
+2026-11-29,brawlBall,Sneaky Fields,JACKY,1,0,1,16000034
+2026-11-29,brawlBall,Sneaky Fields,JESSIE,2,0,2,16000007
+2026-11-29,brawlBall,Sneaky Fields,SURGE,1,0,1,16000038
+2026-11-29,brawlBall,Triple Dribble,*,6,0,6,
+2026-11-29,brawlBall,Triple Dribble,BULL,1,0,1,16000002
+2026-11-29,brawlBall,Triple Dribble,GRIFF,1,0,1,16000050
+2026-11-29,brawlBall,Triple Dribble,LOU,2,0,2,16000041
+2026-11-29,brawlBall,Triple Dribble,SHELLY,1,0,1,16000000
+2026-11-29,brawlBall,Triple Dribble,SIRIUS,2,0,2,16000102
+2026-11-29,brawlBall,Triple Dribble,SURGE,1,0,1,16000038
+2026-11-29,gemGrab,Double Swoosh,*,1,1,0,
+2026-11-29,gemGrab,Double Swoosh,BO,1,1,0,16000014
+2026-11-29,gemGrab,Gem Fort,*,1,0,1,
+2026-11-29,gemGrab,Gem Fort,GRIFF,1,0,1,16000050
+2026-11-29,gemGrab,Gem Fort,LOU,1,0,1,16000041
+2026-11-29,gemGrab,Hard Rock Mine,*,6,4,2,
+2026-11-29,gemGrab,Hard Rock Mine,EMZ,2,0,2,16000030
+2026-11-29,gemGrab,Hard Rock Mine,LOU,2,2,0,16000041
+2026-11-29,gemGrab,Hard Rock Mine,SPIKE,2,2,0,16000005
+2026-11-29,gemGrab,On a Roll,*,2,2,0,
+2026-11-29,gemGrab,On a Roll,BERRY,1,1,0,16000082
+2026-11-29,gemGrab,On a Roll,JESSIE,1,1,0,16000007
+2026-11-29,gemGrab,Undermine,*,5,2,3,
+2026-11-29,gemGrab,Undermine,CHESTER,1,1,0,16000063
+2026-11-29,gemGrab,Undermine,LOU,3,1,2,16000041
+2026-11-29,gemGrab,Undermine,MORTIS,1,0,1,16000011
+2026-11-29,gemGrab,Undermine,SURGE,1,1,0,16000038
+2026-11-29,heist,GG 2.0,*,9,2,7,
+2026-11-29,heist,GG 2.0,AMBER,2,1,1,16000040
+2026-11-29,heist,GG 2.0,ANGELO,2,1,1,16000079
+2026-11-29,heist,GG 2.0,CHARLIE,1,0,1,16000074
+2026-11-29,heist,GG 2.0,MELODIE,1,0,1,16000078
+2026-11-29,heist,GG 2.0,NORI,3,0,3,16000107
+2026-11-29,heist,Hot Tubs,*,1,1,0,
+2026-11-29,heist,Hot Tubs,NORI,1,1,0,16000107
+2026-11-29,heist,Jedna,*,1,0,1,
+2026-11-29,heist,Jedna,JESSIE,1,0,1,16000007
+2026-11-29,heist,Kaboom Canyon,*,1,0,1,
+2026-11-29,heist,Kaboom Canyon,GUS,1,0,1,16000061
+2026-11-29,heist,Safe Zone,*,2,0,2,
+2026-11-29,heist,Safe Zone,PIERCE,2,0,2,16000099
+2026-11-29,hotZone,Open Business,*,4,3,1,
+2026-11-29,hotZone,Open Business,BO,3,2,1,16000014
+2026-11-29,hotZone,Open Business,SHADE,1,1,0,16000086
+2026-11-29,hotZone,Parallel Plays,*,1,1,0,
+2026-11-29,hotZone,Parallel Plays,MELODIE,1,1,0,16000078
+2026-11-29,hotZone,Parallel Plays,SIRIUS,1,1,0,16000102
+2026-11-29,hotZone,Ring of Fire,*,1,0,1,
+2026-11-29,hotZone,Ring of Fire,SURGE,1,0,1,16000038
+2026-11-29,knockout,Flaring Phoenix,*,4,0,4,
+2026-11-29,knockout,Flaring Phoenix,MANDY,4,0,4,16000065
+2026-11-29,knockout,New Horizons,*,3,1,2,
+2026-11-29,knockout,New Horizons,OTIS,3,1,2,16000059
+2026-11-29,knockout,New Perspective,*,1,0,1,
+2026-11-29,knockout,New Perspective,PIPER,1,0,1,16000015
+2026-11-29,knockout,Out in the Open,*,1,0,1,
+2026-11-29,knockout,Out in the Open,PIPER,1,0,1,16000015
+2026-11-29,knockout,Stroke of Luck,*,6,4,2,
+2026-11-29,knockout,Stroke of Luck,AMBER,6,4,2,16000040
