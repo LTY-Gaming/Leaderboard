@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LTY|GAMING 🇿🇦 Wrapped</title>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#05060d;color:#fff;font-family:'Rubik',sans-serif;overflow:hidden}
+#app{position:fixed;inset:0;display:flex;justify-content:center}
+#frame{position:relative;width:100%;max-width:480px;height:100%;overflow:hidden;background:#0B0D17}
+#bars{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);left:12px;right:12px;display:flex;gap:3px;z-index:5}
+.seg{flex:1;height:3px;background:rgba(255,255,255,.3);border-radius:3px;overflow:hidden}
+.seg i{display:block;height:100%;width:0;background:#fff}
+.seg.done i,.seg.on i{width:100%}
+.tap{position:absolute;top:0;bottom:0;z-index:2}.tap.l{left:0;width:30%}.tap.r{right:0;width:70%}
+#stage{position:absolute;inset:0;z-index:3;pointer-events:none}
+.slide{position:absolute;inset:0;padding:64px 26px 44px;display:flex;flex-direction:column;justify-content:center;gap:12px;overflow:hidden;animation:in .5s ease both}
+.slide>*{position:relative;z-index:1}
+.slide::before,.slide::after{content:'';position:absolute;border-radius:50%;background:#fff;opacity:.16;filter:blur(36px);z-index:0;animation:float 9s ease-in-out infinite}
+.slide::before{width:240px;height:240px;top:-70px;left:-80px}
+.slide::after{width:300px;height:300px;bottom:-110px;right:-120px;animation-delay:-4s}
+.slide input,.slide button{pointer-events:auto}
+.t-gold{background:linear-gradient(160deg,#f7b733,#fc4a1a)}
+.t-pink{background:linear-gradient(160deg,#ff5c82,#7b2ff7)}
+.t-teal{background:linear-gradient(160deg,#00b8a5,#0f4c81)}
+.t-violet{background:linear-gradient(160deg,#7b2ff7,#2a0845)}
+.t-blue{background:linear-gradient(160deg,#2193b0,#1a2a6c)}
+.t-orange{background:linear-gradient(160deg,#ff9966,#e0305a)}
+.t-green{background:linear-gradient(160deg,#11998e,#0b3d2e)}
+.t-night{background:linear-gradient(160deg,#243b55,#141e30)}
+.kicker{font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:600;opacity:.9}
+h2{font-family:'Lilita One',sans-serif;font-weight:400;font-size:34px;line-height:1.05}
+.big{font-family:'Lilita One',sans-serif;font-size:clamp(60px,21vw,104px);line-height:1;word-break:break-word}
+.big.txt{font-size:clamp(40px,13vw,68px)}
+.sub{font-size:18px;line-height:1.35;font-weight:500}
+.note{font-size:13px;opacity:.9}
+.hero{width:96px;height:96px;border-radius:22px;animation:pop .6s ease both}
+ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:6px}
+li{display:flex;align-items:center;gap:10px;background:rgba(0,0,0,.2);border-radius:14px;padding:10px 12px;font-size:15px;animation:in .5s ease both}
+li .lead{min-width:30px;font-weight:700;opacity:.85}
+li .txt{flex:1;font-weight:500}
+li b{font-weight:700;text-align:right}
+.ic{width:34px;height:34px;border-radius:8px}
+.spark{width:100%;height:70px;margin-top:4px}
+.spark path{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.5s .2s ease forwards}
+.bars{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.bar{display:grid;grid-template-columns:96px 1fr 28px;align-items:center;gap:8px;font-size:14px}
+.track{height:12px;background:rgba(0,0,0,.25);border-radius:99px;overflow:hidden}
+.fill{height:100%;width:0;background:#fff;border-radius:99px;animation:grow .9s .3s ease forwards}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.tile{background:rgba(0,0,0,.22);border-radius:14px;padding:10px 12px}
+.tile b{display:block;font-family:'Lilita One',sans-serif;font-weight:400;font-size:21px;line-height:1.15}
+.tile span{font-size:12px;opacity:.85}
+.hint{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-size:12px;letter-spacing:1px;opacity:.7;z-index:4;animation:pulse 2s infinite;pointer-events:none}
+input{width:100%;padding:12px 14px;border-radius:12px;border:0;font:500 16px 'Rubik',sans-serif;color:#1a1030}
+button.go{padding:12px 14px;border-radius:12px;border:0;background:#fff;color:#2a0845;font:700 16px 'Rubik',sans-serif;cursor:pointer}
+@keyframes in{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.5) rotate(-8deg)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,24px)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes grow{to{width:var(--w)}}
+@keyframes pulse{50%{opacity:.25}}
+</style>
+</head>
+<body>
+<div id="app"><div id="frame">
+  <div id="bars"></div><div id="stage"></div>
+  <div class="tap l" id="left"></div><div class="tap r" id="right"></div>
+  <div class="hint">TAP TO CONTINUE</div>
+</div></div>
+<script>
+const W = {"club": "LTY|GAMING 🇿🇦", "first": "26 Oct 2026", "last": "3 Dec 2026", "days": 39, "slides": [{"id": "club", "theme": "gold", "kicker": "Club trophies", "title": "The big one", "big": {"value": 2538840}, "sub": "Up 324,862 since 26 Oct 2026.", "spark": [2213978, 2215312, 2221026, 2225360, 2338186, 2342442, 2345002, 2349742, 2353133, 2357432, 2362537, 2366277, 2361444, 2371080, 2378687, 2334465, 2338986, 2415511, 2423879, 2428908, 2432526, 2361926, 2464076, 2471323, 2503839, 2505907, 2509249, 2512886, 2415750, 2417879, 2476987, 2480695, 2481384, 2483680, 2485992, 2532205, 2533533, 2535898, 2538840], "list": [{"lead": "", "text": "Best 7 days (ending 3 Nov 2026)", "value": "+137,821"}, {"lead": "", "text": "Longest growth run", "value": "11 updates in a row"}]}, {"id": "champion", "theme": "pink", "kicker": "Most trophies earned", "title": "Trophy champion", "big": {"value": 19085, "prefix": "+"}, "sub": "LTY | Z3RØ climbed the most since 26 Oct 2026.", "list": [{"lead": "1st", "text": "LTY | Z3RØ", "value": "+19,085"}, {"lead": "2nd", "text": "LTY|Hollow", "value": "+17,144"}, {"lead": "3rd", "text": "vanz", "value": "+15,775"}]}, {"id": "rocket", "theme": "teal", "kicker": "Fastest growth", "title": "Rocket", "big": {"value": 31.6, "prefix": "+", "suffix": "%", "dec": 1}, "sub": "LTY | Z3RØ went from 60,487 to 79,572 trophies."}, {"id": "week", "theme": "orange", "kicker": "Best single week", "title": "One big week", "big": {"value": 6805, "prefix": "+"}, "sub": "LTY|Hollow, week ending 13 Nov 2026."}, {"id": "months", "theme": "blue", "kicker": "Monthly champions", "title": "Month by month", "list": [{"lead": "Oct", "text": "TOXIN", "value": "+3,157"}, {"lead": "Nov", "text": "LTY|Hollow", "value": "+15,929"}, {"lead": "Dec", "text": "LTY|Ouroboros♈️ (so far)", "value": "+1,446"}], "note": "Most monthly titles: TOXIN (1)"}, {"id": "twins", "theme": "violet", "kicker": "Closest pair", "title": "Trophy twins", "big": {"value": 46, "suffix": " apart"}, "sub": "LTY | Z3RØ and Sajikarr are neck and neck."}, {"id": "ranked", "theme": "night", "kicker": "Ranked royalty", "title": "Top of the ladder", "big": {"text": "LEGENDARY I"}, "sub": "ĐⱥɍҟꝊꝟēɍłꝋɍđ leads on 6,278 Elo.", "bars": [{"label": "LEGENDARY I", "value": 3}, {"label": "MYTHIC III", "value": 4}, {"label": "MYTHIC II", "value": 5}, {"label": "MYTHIC I", "value": 8}, {"label": "DIAMOND III", "value": 2}, {"label": "DIAMOND II", "value": 2}, {"label": "DIAMOND I", "value": 4}, {"label": "GOLD II", "value": 2}], "note": "Season 51"}, {"id": "elo", "theme": "green", "kicker": "Most Elo gained", "title": "Elo grinder", "big": {"value": 5762, "prefix": "+"}, "sub": "i love you racked up the most Elo.", "list": [{"lead": "1st", "text": "i love you", "value": "+5,762"}, {"lead": "2nd", "text": "d.nna", "value": "+5,543"}, {"lead": "3rd", "text": "ĐⱥɍҟꝊꝟēɍłꝋɍđ", "value": "+5,526"}], "note": "Biggest single jump: +1,662 by ĐⱥɍҟꝊꝟēɍłꝋɍđ on 31 Oct 2026"}, {"id": "rankups", "theme": "pink", "kicker": "Ranked progress", "title": "Moving on up", "big": {"value": 17}, "sub": "members moved up a tier this season.", "list": [{"lead": "", "text": "ĐⱥɍҟꝊꝟēɍłꝋɍđ", "value": "DIAMOND II to LEGENDARY I"}, {"lead": "", "text": "PØ€$ MÜŅĊĦĘŘ", "value": "DIAMOND II to MYTHIC III"}, {"lead": "", "text": "𝑆𝑝𝑎𝑟𝑥𝑠♛", "value": "GOLD III to MYTHIC I"}]}, {"id": "fav", "theme": "gold", "kicker": "Most played brawler", "title": "Club favourite", "icon": "16000065", "big": {"text": "Mandy"}, "sub": "Picked 179 times by our crew.", "list": [{"lead": "1", "icon": "16000065", "text": "Mandy", "value": "179 picks"}, {"lead": "2", "icon": "16000040", "text": "Amber", "value": "165 picks"}, {"lead": "3", "icon": "16000031", "text": "Mr. P", "value": "152 picks"}, {"lead": "4", "icon": "16000004", "text": "Rico", "value": "149 picks"}, {"lead": "5", "icon": "16000003", "text": "Brock", "value": "148 picks"}], "note": "Our crew played 105 different brawlers."}, {"id": "winrate", "theme": "teal", "kicker": "Highest win rate", "title": "Winning machine", "icon": "16000058", "big": {"value": 100, "suffix": "%"}, "sub": "Bonnie, over 5 games.", "list": [{"lead": "1", "icon": "16000058", "text": "Bonnie", "value": "100% · 5 games"}, {"lead": "2", "icon": "16000034", "text": "Jacky", "value": "83% · 24 games"}, {"lead": "3", "icon": "16000016", "text": "Pam", "value": "83% · 6 games"}]}, {"id": "banned", "theme": "violet", "kicker": "Most banned brawler", "title": "Public enemy no. 1", "icon": "16000043", "big": {"text": "Edgar"}, "sub": "Took 6% of all bans in our games.", "list": [{"lead": "1", "icon": "16000043", "text": "Edgar", "value": "1,135 bans"}, {"lead": "2", "icon": "16000075", "text": "Mico", "value": "563 bans"}, {"lead": "3", "icon": "16000022", "text": "Tick", "value": "505 bans"}]}, {"id": "nemesis", "theme": "orange", "kicker": "Toughest opponent", "title": "Our nemesis", "icon": "16000084", "big": {"value": 73, "suffix": "%"}, "sub": "Moe beat us in that share of 11 games.", "list": [{"lead": "1", "icon": "16000084", "text": "Moe", "value": "73% · 11 games"}, {"lead": "2", "icon": "16000031", "text": "Mr. P", "value": "69% · 81 games"}, {"lead": "3", "icon": "16000089", "text": "Meeple", "value": "68% · 22 games"}]}, {"id": "turf", "theme": "green", "kicker": "Best map", "title": "Home turf", "big": {"value": 100, "suffix": "%"}, "sub": "The Smackdome (Brawl Arena), 5 games.", "list": [{"lead": "1", "text": "The Smackdome", "value": "100% · 5 games"}, {"lead": "2", "text": "Triple-Double", "value": "89% · 9 games"}, {"lead": "3", "text": "Alchemy", "value": "83% · 6 games"}], "note": "Best mode: Basket Brawl (89% over 9 games)"}, {"id": "marathon", "theme": "blue", "kicker": "Most played map", "title": "Map marathon", "big": {"text": "Pinball Dreams"}, "sub": "109 games there, our busiest map.", "list": [{"lead": "1", "text": "Pinball Dreams", "value": "109 games · 62% won"}, {"lead": "2", "text": "Sneaky Fields", "value": "94 games · 57% won"}, {"lead": "3", "text": "Spiraling Out", "value": "92 games · 77% won"}, {"lead": "4", "text": "Belle's Rock", "value": "89 games · 58% won"}, {"lead": "5", "text": "Hot Potato", "value": "86 games · 50% won"}], "note": "3,433 ranked games analysed in total"}, {"id": "sa", "theme": "pink", "kicker": "South Africa", "title": "Climbing the table", "big": {"text": "#11"}, "sub": "We started at #17.", "spark": [-17, -17, -16, -17, -15, -15, -15, -14, -12, -15, -14, -15, -15, -15, -14, -17, -18, -15, -13, -13, -12, -18, -13, -14, -12, -12, -12, -11, -13, -14, -12, -12, -12, -12, -12, -11, -11, -11, -11], "list": [{"lead": "", "text": "Best rank (22 Nov 2026)", "value": "#11"}, {"lead": "", "text": "Places climbed", "value": "+6"}, {"lead": "", "text": "Clubs we left behind", "value": "7"}]}, {"id": "shadow", "theme": "teal", "kicker": "Closest club", "title": "Your shadow", "big": {"value": 61587, "suffix": " trophies"}, "sub": "IMPULSE has stayed this close, on average, just ahead of us."}, {"id": "sap", "theme": "gold", "kicker": "SA top 200 players", "title": "Made the big board", "big": {"value": 3}, "sub": "of our members reached the SA top 200.", "list": [{"lead": "#17", "text": "vanz", "value": "146,186 trophies"}, {"lead": "#46", "text": "🤡(⁠^⁠_⁠^⁠メ⁠)🤡", "value": "130,217 trophies"}, {"lead": "#175", "text": "我|Dragon🐉", "value": "116,066 trophies"}]}, {"id": "crew", "theme": "orange", "kicker": "The crew", "title": "Who's in the club", "big": {"value": 30}, "sub": "members right now.", "list": [{"lead": "", "text": "President", "value": "1"}, {"lead": "", "text": "Vice presidents", "value": "7"}, {"lead": "", "text": "Seniors", "value": "12"}, {"lead": "", "text": "Members", "value": "10"}], "note": "8 joined and 8 moved on since 26 Oct 2026."}], "members": {"#2RYQ8YQ2J": {"label": "vanz", "now": 146580, "gain": 15775, "gainRank": 3, "of": 30, "clubRank": 1, "week": 5313, "tier": "MYTHIC II", "elo": 5187, "eloGain": 3780, "titles": null, "sa": 17}, "#2URRY28PLG": {"label": "🤡(⁠^⁠_⁠^⁠メ⁠)🤡", "now": 131164, "gain": 2825, "gainRank": 19, "of": 30, "clubRank": 2, "week": 957, "tier": "DIAMOND III", "elo": 4215, "eloGain": 2392, "titles": null, "sa": 46}, "#9QR8U0202": {"label": "ĐⱥɍҟꝊꝟēɍłꝋɍđ", "now": 130161, "gain": 2645, "gainRank": 20, "of": 30, "clubRank": 3, "week": 1021, "tier": "LEGENDARY I", "elo": 6278, "eloGain": 5526, "titles": null, "sa": null}, "#QLYG8QU": {"label": "Пюрешка", "now": 119809, "gain": 2856, "gainRank": 18, "of": 30, "clubRank": 4, "week": 828, "tier": "DIAMOND I", "elo": 3104, "eloGain": 2753, "titles": null, "sa": null}, "#92JVC89Y2": {"label": "我|Dragon🐉", "now": 116066, "gain": 4191, "gainRank": 12, "of": 30, "clubRank": 5, "week": 1492, "tier": "MYTHIC I", "elo": 4825, "eloGain": 2117, "titles": null, "sa": 175}, "#GLYJ990VU": {"label": "LTY|BOUNCY", "now": 103764, "gain": 10606, "gainRank": 5, "of": 30, "clubRank": 6, "week": 3985, "tier": "MYTHIC II", "elo": 5412, "eloGain": 3717, "titles": null, "sa": null}, "#8QCV8JV9L": {"label": "aky", "now": 102631, "gain": 9809, "gainRank": 7, "of": 30, "clubRank": 7, "week": 3644, "tier": "MYTHIC I", "elo": 4849, "eloGain": 4497, "titles": null, "sa": null}, "#P8U20LLJ": {"label": "LTY|Hollow", "now": 99458, "gain": 17144, "gainRank": 2, "of": 30, "clubRank": 8, "week": 6805, "tier": "MYTHIC III", "elo": 5609, "eloGain": 3819, "titles": 1, "sa": null}, "#8VRL2PVP": {"label": "Lee", "now": 98215, "gain": 1209, "gainRank": 25, "of": 30, "clubRank": 9, "week": 630, "tier": "MYTHIC II", "elo": 5084, "eloGain": 1395, "titles": null, "sa": null}, "#LVU9QYQJ9": {"label": "𝗠𝗮𝗴𝗶𝗰™", "now": 96078, "gain": 395, "gainRank": 27, "of": 30, "clubRank": 10, "week": 244, "tier": "MYTHIC III", "elo": 5808, "eloGain": 1721, "titles": null, "sa": null}, "#2YUQU0PCU": {"label": "LTY|Ouroboros♈️", "now": 87610, "gain": 3945, "gainRank": 13, "of": 30, "clubRank": 11, "week": 1617, "tier": "MYTHIC I", "elo": 4682, "eloGain": 1943, "titles": null, "sa": null}, "#2RVP0V0RP": {"label": "MJK | 𝓨𝓷𝓽𝓼", "now": 85174, "gain": 6064, "gainRank": 10, "of": 30, "clubRank": 12, "week": 4506, "tier": "DIAMOND III", "elo": 4206, "eloGain": 357, "titles": null, "sa": null}, "#2P2YGJGJR": {"label": "PØ€$ MÜŅĊĦĘŘ", "now": 84214, "gain": 12095, "gainRank": 4, "of": 30, "clubRank": 13, "week": 4656, "tier": "MYTHIC III", "elo": 5600, "eloGain": 2971, "titles": null, "sa": null}, "#Q2P8GJ8JQ": {"label": "d.nna", "now": 80675, "gain": 3891, "gainRank": 14, "of": 30, "clubRank": 14, "week": 1683, "tier": "LEGENDARY I", "elo": 6000, "eloGain": 5543, "titles": null, "sa": null}, "#8QRURY0CJ": {"label": "LTY | Z3RØ", "now": 79572, "gain": 19085, "gainRank": 1, "of": 30, "clubRank": 15, "week": 4625, "tier": "DIAMOND II", "elo": 3732, "eloGain": 2256, "titles": null, "sa": null}, "#2YLPRQV0LV": {"label": "Sajikarr", "now": 79526, "gain": 3826, "gainRank": 15, "of": 30, "clubRank": 16, "week": 1777, "tier": "DIAMOND II", "elo": 3757, "eloGain": 3908, "titles": null, "sa": null}, "#PY8JCP898": {"label": "LTY|Roddle", "now": 77857, "gain": 9002, "gainRank": 8, "of": 30, "clubRank": 17, "week": 4162, "tier": "LEGENDARY I", "elo": 6000, "eloGain": 4360, "titles": null, "sa": null}, "#2RYLP0UCP": {"label": "i love you", "now": 76538, "gain": 1706, "gainRank": 22, "of": 30, "clubRank": 18, "week": 511, "tier": "MYTHIC II", "elo": 5127, "eloGain": 5762, "titles": null, "sa": null}, "#8RV2PGJVR": {"label": "LTY|CHEF G", "now": 76202, "gain": 2144, "gainRank": 21, "of": 30, "clubRank": 19, "week": 1058, "tier": "MYTHIC III", "elo": 5785, "eloGain": 5477, "titles": null, "sa": null}, "#QLPJGGJQV": {"label": "TheRECCEman1", "now": 74605, "gain": 145, "gainRank": 29, "of": 30, "clubRank": 20, "week": null, "tier": "MYTHIC I", "elo": 4796, "eloGain": null, "titles": null, "sa": null}, "#2GL80JYQ08": {"label": "LTY|blue52🇿🇦", "now": 70460, "gain": 10034, "gainRank": 6, "of": 30, "clubRank": 21, "week": 6198, "tier": "MYTHIC II", "elo": 5080, "eloGain": 4864, "titles": null, "sa": null}, "#8Q2CY2RVV": {"label": "TOXIN", "now": 66438, "gain": 6912, "gainRank": 9, "of": 30, "clubRank": 22, "week": 3245, "tier": "DIAMOND I", "elo": 3470, "eloGain": 2344, "titles": 1, "sa": null}, "#LP0U92L8": {"label": "꡴ ωανє ˢ", "now": 64636, "gain": 717, "gainRank": 26, "of": 30, "clubRank": 23, "week": 512, "tier": "GOLD II", "elo": 2000, "eloGain": 1193, "titles": null, "sa": null}, "#2VLLCRJJJ9": {"label": "ꜱᴛʀᴏᴋᴇMYᴡᴏᴏᴅ♡", "now": 63489, "gain": 4829, "gainRank": 11, "of": 30, "clubRank": 24, "week": 1514, "tier": "GOLD II", "elo": 2000, "eloGain": null, "titles": null, "sa": null}, "#8GLVR9GYY": {"label": "🇿🇦LTY|KARELEZ", "now": 62513, "gain": 306, "gainRank": 28, "of": 30, "clubRank": 25, "week": 301, "tier": "DIAMOND I", "elo": 3059, "eloGain": 691, "titles": null, "sa": null}, "#28Q0999VUG": {"label": "LTY|Agxny", "now": 59552, "gain": 1554, "gainRank": 23, "of": 30, "clubRank": 26, "week": 635, "tier": "MYTHIC I", "elo": 4766, "eloGain": 2653, "titles": null, "sa": null}, "#2JQLGPYG8R": {"label": "shackzac", "now": 55096, "gain": 3072, "gainRank": 16, "of": 30, "clubRank": 27, "week": 1359, "tier": "MYTHIC I", "elo": 4500, "eloGain": 4011, "titles": null, "sa": null}, "#PQGJRCU2V": {"label": "TwistinJ", "now": 52836, "gain": -1, "gainRank": 30, "of": 30, "clubRank": 28, "week": null, "tier": "DIAMOND I", "elo": 3376, "eloGain": 451, "titles": null, "sa": null}, "#2PCVC0RJJ2": {"label": "八柄剣神将_Noodle", "now": 50039, "gain": 2946, "gainRank": 17, "of": 30, "clubRank": 29, "week": 1423, "tier": "MYTHIC I", "elo": 4593, "eloGain": 2995, "titles": null, "sa": null}, "#2GCYCJLQL9": {"label": "𝑆𝑝𝑎𝑟𝑥𝑠♛", "now": 47882, "gain": 1260, "gainRank": 24, "of": 30, "clubRank": 30, "week": 614, "tier": "MYTHIC I", "elo": 4500, "eloGain": 3081, "titles": null, "sa": null}}, "recap": [{"label": "Club trophies", "value": "2,538,840"}, {"label": "Trophy champion", "value": "LTY | Z3RØ"}, {"label": "Club favourite", "value": "Mandy"}, {"label": "Top win rate", "value": "Bonnie"}, {"label": "Home turf", "value": "The Smackdome"}, {"label": "SA rank", "value": "#11"}, {"label": "Ranked leader", "value": "ĐⱥɍҟꝊꝟēɍłꝋɍđ"}, {"label": "Games analysed", "value": "3,433"}]};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const fmt = n => Math.round(n).toLocaleString('en-ZA');
+const icon = (id, cls) => `<img class="${cls}" src="https://cdn.brawlify.com/brawlers/borderless/${esc(id)}.png" alt="" onerror="this.remove()">`;
+let saved = null;
+try { saved = localStorage.getItem('lty_wrapped_tag'); } catch (e) {}
+
+const slides = [
+  {id: 'intro', theme: 'gold', kind: 'intro'},
+  ...W.slides,
+  {id: 'you', theme: 'violet', kind: 'you'},
+  {id: 'recap', theme: 'pink', kind: 'recap'}
+];
+
+function sparkSvg(vals) {
+  const lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
+  const d = vals.map((v, i) => `${i ? 'L' : 'M'}${(i / (vals.length - 1) * 300).toFixed(1)},${(72 - (v - lo) / span * 62).toFixed(1)}`).join('');
+  return `<svg class="spark" viewBox="0 0 300 80"><path pathLength="1" d="${d}"/></svg>`;
+}
+const barsHtml = list => { const mx = Math.max(...list.map(b => b.value), 1);
+  return '<div class="bars">' + list.map(b => `<div class="bar"><span>${esc(b.label)}</span><div class="track"><div class="fill" style="--w:${(b.value / mx * 100).toFixed(0)}%"></div></div><b>${b.value}</b></div>`).join('') + '</div>'; };
+const rowsHtml = list => '<ul>' + list.map((x, i) => `<li style="animation-delay:${(0.25 + i * 0.12).toFixed(2)}s"><span class="lead">${esc(x.lead || '')}</span>${x.icon ? icon(x.icon, 'ic') : ''}<span class="txt">${esc(x.text)}</span><b>${esc(x.value || '')}</b></li>`).join('') + '</ul>';
+
+function slideHtml(s) {
+  let h = `<div class="slide t-${s.theme}">`;
+  if (s.icon) h += icon(s.icon, 'hero');
+  h += `<div class="kicker">${esc(s.kicker || '')}</div>`;
+  if (s.title) h += `<h2>${esc(s.title)}</h2>`;
+  if (s.big) h += s.big.text != null ? `<div class="big txt">${esc(s.big.text)}</div>`
+    : `<div class="big" data-count="${s.big.value}" data-dec="${s.big.dec || 0}" data-prefix="${esc(s.big.prefix || '')}" data-suffix="${esc(s.big.suffix || '')}">0</div>`;
+  if (s.sub) h += `<p class="sub">${esc(s.sub)}</p>`;
+  if (s.spark) h += sparkSvg(s.spark);
+  if (s.bars) h += barsHtml(s.bars);
+  if (s.list) h += rowsHtml(s.list);
+  if (s.note) h += `<p class="note">${esc(s.note)}</p>`;
+  return h + '</div>';
+}
+const introHtml = () => `<div class="slide t-gold"><div class="kicker">Club wrapped</div><h2>${esc(W.club)}</h2>` +
+  `<div class="big" data-count="${W.days}" data-dec="0" data-prefix="" data-suffix="">0</div><p class="sub">days of tracking, from ${esc(W.first)} to ${esc(W.last)}. Here's how we did.</p></div>`;
+const recapHtml = () => `<div class="slide t-pink"><div class="kicker">That's a wrap</div><h2>${esc(W.club)}</h2><div class="grid">` +
+  W.recap.map(r => `<div class="tile"><b>${esc(r.value)}</b><span>${esc(r.label)}</span></div>`).join('') + `</div><p class="note">Thanks for playing, see you on the leaderboard.</p></div>`;
+const youHtml = () => `<div class="slide t-violet"><div class="kicker">Your turn</div><h2>Find your wrapped</h2><p class="sub">Type your player tag to see your own highlights.</p>` +
+  `<input id="tag" placeholder="#ABC123" autocomplete="off" value="${esc(saved || '')}"><button class="go" id="go">Show me</button><div id="out"></div></div>`;
+
+function youCard(m) {
+  const t = (v, l) => v == null ? '' : `<div class="tile"><b>${esc(v)}</b><span>${esc(l)}</span></div>`;
+  return `<h2 style="margin-top:6px">${esc(m.label)}</h2><div class="grid">` +
+    t(m.gain != null ? (m.gain >= 0 ? '+' : '') + fmt(m.gain) : null, 'trophies gained') + t(m.gainRank ? `#${m.gainRank} of ${m.of}` : null, 'for trophies gained') +
+    t(fmt(m.now), 'trophies now') + t(`#${m.clubRank}`, 'in the club') + t(m.week ? '+' + fmt(m.week) : null, 'best week') +
+    t(m.tier ? `${m.tier} (${fmt(m.elo)})` : null, 'ranked now') + t(m.eloGain ? '+' + fmt(m.eloGain) : null, 'Elo gained') +
+    t(m.titles, 'monthly titles') + t(m.sa ? '#' + m.sa : null, 'best SA player rank') + '</div>';
+}
+function bindYou() {
+  const go = () => {
+    const raw = $('tag').value.trim().toUpperCase().replace(/O/g, '0'), tag = raw.startsWith('#') ? raw : '#' + raw, m = W.members[tag];
+    if (!m) { $('out').innerHTML = `<p class="note">That tag isn't in the club snapshot. Check it and try again.</p>`; return; }
+    saved = tag; try { localStorage.setItem('lty_wrapped_tag', tag); } catch (e) {}
+    $('out').innerHTML = youCard(m);
+  };
+  $('go').onclick = go;
+  if (saved && W.members[saved]) go();
+}
+
+function countUp(el) {
+  const to = Number(el.dataset.count), dec = Number(el.dataset.dec || 0), pre = el.dataset.prefix || '', suf = el.dataset.suffix || '', t0 = performance.now();
+  const step = now => {
+    const p = Math.min(1, (now - t0) / 1000), v = to * (1 - Math.pow(1 - p, 3));
+    el.textContent = pre + (dec ? v.toFixed(dec) : fmt(v)) + suf;
+    if (p < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+let at = 0;
+function show(k) {
+  at = Math.max(0, Math.min(slides.length - 1, k));
+  const s = slides[at];
+  $('stage').innerHTML = s.kind === 'intro' ? introHtml() : s.kind === 'you' ? youHtml() : s.kind === 'recap' ? recapHtml() : slideHtml(s);
+  $('bars').innerHTML = slides.map((_, j) => `<div class="seg ${j < at ? 'done' : j === at ? 'on' : ''}"><i></i></div>`).join('');
+  $('stage').querySelectorAll('[data-count]').forEach(countUp);
+  if (s.kind === 'you') bindYou();
+}
+$('right').onclick = () => show(at + 1);
+$('left').onclick = () => show(at - 1);
+document.addEventListener('keydown', e => {
+  if (e.target && e.target.tagName === 'INPUT') return;
+  if (['ArrowRight', ' ', 'Enter'].includes(e.key)) show(at + 1);
+  if (e.key === 'ArrowLeft') show(at - 1);
+});
+let x0 = null;
+document.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; });
+document.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 60) show(at + (dx < 0 ? 1 : -1)); });
+show(0);
+</script>
+</body>
+</html>
