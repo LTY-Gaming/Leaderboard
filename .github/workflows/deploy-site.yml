@@ -1,0 +1,55 @@
+# lives in .github/workflows/
+# One place that publishes the site. The data workflows only update files in the repo.
+name: Deploy Site
+
+on:
+  # after any of these finish
+  workflow_run:
+    workflows: ["Track Club Stats", "Collect Ranked Battles", "Make Club Wrapped"]
+    types: [completed]
+  # when you edit or delete these by hand (pushes made by the bot don't trigger this, workflow_run covers those)
+  push:
+    branches: [main]
+    paths: ["dashboard.html", "wrapped.html"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# only the newest deploy matters
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    # skip if the workflow that triggered us failed
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # need this or it deploys the old commit and misses the new data
+
+      - name: Assemble the site
+        run: |
+          mkdir -p _site
+          cp dashboard.html _site/index.html
+          # every csv and json in the repo root is published, so new data files need no changes here
+          cp *.csv *.json _site/ 2>/dev/null || true
+          # any other html page in the root (like wrapped.html) is published as it is
+          for f in *.html; do
+            [ "$f" = "dashboard.html" ] || cp "$f" _site/
+          done
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

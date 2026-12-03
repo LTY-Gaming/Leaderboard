@@ -1,0 +1,47 @@
+# lives in .github/workflows/
+# Run this by hand from the Actions tab to build the one-off club wrapped page.
+name: Make Club Wrapped
+
+on:
+  workflow_dispatch:
+    inputs:
+      show_names:
+        description: "Show real member names on the page (leave off to keep them hidden)"
+        type: boolean
+        default: false
+
+# same group as the other workflows so they never push at the same time
+concurrency:
+  group: club-tracker
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build wrapped.html from the latest data
+        run: python make_wrapped.py ${{ inputs.show_names && '--names' || '' }}
+      - name: Commit and push the page
+        run: |
+          git config user.name "club-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add wrapped.html
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Build club wrapped $(date -u +'%Y-%m-%d %H:%M UTC')"
+            for i in 1 2 3 4 5; do
+              git pull --rebase && git push && exit 0
+              echo "Push failed (attempt $i of 5); retrying in $((i * 20))s"
+              sleep $((i * 20))
+            done
+            echo "Push failed after 5 attempts"
+            exit 1
+          fi
