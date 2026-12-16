@@ -3590,12 +3590,43 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-15,knockout2v2,Blocky Blockade,R-T,2,1,1,16000066
 2026-12-15,knockout2v2,Blocky Blockade,REY,6,3,3,16000112
 2026-12-15,knockout2v2,Blocky Blockade,STU,1,0,1,16000045
+2026-12-16,airHockey,Raging Ocean,*,1,1,0,
+2026-12-16,airHockey,Raging Ocean,GALE,1,1,0,16000035
+2026-12-16,brawlArena,Brawler's Rift,*,6,4,2,
+2026-12-16,brawlArena,Brawler's Rift,BROCK,1,1,0,16000003
+2026-12-16,brawlArena,Brawler's Rift,GENE,2,1,1,16000021
+2026-12-16,brawlArena,Brawler's Rift,MANDY,1,0,1,16000065
+2026-12-16,brawlArena,Brawler's Rift,NORI,2,2,0,16000107
+2026-12-16,brawlArena,Mirage Arena,*,2,2,0,
+2026-12-16,brawlArena,Mirage Arena,GENE,2,2,0,16000021
 2026-12-16,brawlBall,Human Nature,*,24,19,5,
 2026-12-16,brawlBall,Human Nature,VINCE,24,19,5,16000110
-2026-12-16,brawlBall,Pinball Dreams,*,2,2,0,
+2026-12-16,brawlBall,Pinball Dreams,*,66,46,20,
+2026-12-16,brawlBall,Pinball Dreams,ALLI,2,2,0,16000095
 2026-12-16,brawlBall,Pinball Dreams,AMBER,2,2,0,16000040
+2026-12-16,brawlBall,Pinball Dreams,BELLE,1,1,0,16000046
+2026-12-16,brawlBall,Pinball Dreams,CARL,7,4,3,16000025
+2026-12-16,brawlBall,Pinball Dreams,CHESTER,16,11,5,16000063
+2026-12-16,brawlBall,Pinball Dreams,CORDELIUS,7,6,1,16000070
+2026-12-16,brawlBall,Pinball Dreams,EDGAR,1,0,1,16000043
+2026-12-16,brawlBall,Pinball Dreams,FRANK,8,6,2,16000020
+2026-12-16,brawlBall,Pinball Dreams,GALE,5,4,1,16000035
+2026-12-16,brawlBall,Pinball Dreams,MELODIE,1,0,1,16000078
+2026-12-16,brawlBall,Pinball Dreams,MORTIS,11,9,2,16000011
+2026-12-16,brawlBall,Pinball Dreams,POCO,2,1,1,16000013
+2026-12-16,brawlBall,Pinball Dreams,SQUEAK,8,4,4,16000047
+2026-12-16,brawlBall,Pinball Dreams,SURGE,2,2,0,16000038
+2026-12-16,brawlBall,Pinball Dreams,VINCE,2,2,0,16000110
 2026-12-16,brawlBall,Sneaky Fields,*,2,0,2,
 2026-12-16,brawlBall,Sneaky Fields,GRIFF,2,0,2,16000050
+2026-12-16,deathmatch,Palette Hangout,*,13,7,6,
+2026-12-16,deathmatch,Palette Hangout,CARL,9,4,5,16000025
+2026-12-16,deathmatch,Palette Hangout,MANDY,4,3,1,16000065
+2026-12-16,gemGrab,Deathcap Trap,*,12,6,6,
+2026-12-16,gemGrab,Deathcap Trap,CARL,1,1,0,16000025
+2026-12-16,gemGrab,Deathcap Trap,KENJI,3,2,1,16000085
+2026-12-16,gemGrab,Deathcap Trap,MANDY,7,3,4,16000065
+2026-12-16,gemGrab,Deathcap Trap,SURGE,1,0,1,16000038
 2026-12-16,gemGrab,Undermine,*,6,2,4,
 2026-12-16,gemGrab,Undermine,LOLA,3,1,2,16000053
 2026-12-16,gemGrab,Undermine,RICO,3,1,2,16000004
@@ -3609,13 +3640,30 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-16,hotZone,Dueling Beetles,SPIKE,2,2,0,16000005
 2026-12-16,hotZone,Open Business,*,2,2,0,
 2026-12-16,hotZone,Open Business,BARLEY,2,2,0,16000006
-2026-12-16,hotZone,Sectioned,*,11,8,3,
+2026-12-16,hotZone,Sectioned,*,25,18,7,
+2026-12-16,hotZone,Sectioned,BARLEY,1,1,0,16000006
 2026-12-16,hotZone,Sectioned,BO,11,8,3,16000014
-2026-12-16,hotZone2v2,Mirror Point,*,18,11,7,
-2026-12-16,hotZone2v2,Mirror Point,VINCE,18,11,7,16000110
+2026-12-16,hotZone,Sectioned,CARL,3,1,2,16000025
+2026-12-16,hotZone,Sectioned,CLANCY,2,1,1,16000083
+2026-12-16,hotZone,Sectioned,PEARL,3,3,0,16000072
+2026-12-16,hotZone,Sectioned,THUNDER FROGS,3,2,1,16000111
+2026-12-16,hotZone,Sectioned,TICK,2,2,0,16000022
+2026-12-16,hotZone2v2,Mirror Point,*,57,37,20,
+2026-12-16,hotZone2v2,Mirror Point,BO,14,11,3,16000014
+2026-12-16,hotZone2v2,Mirror Point,VINCE,43,26,17,16000110
 2026-12-16,knockout,Belle's Rock,*,3,1,2,
 2026-12-16,knockout,Belle's Rock,SURGE,3,1,2,16000038
-2026-12-16,knockout2v2,Blocky Blockade,*,26,15,11,
-2026-12-16,knockout2v2,Blocky Blockade,GLOWY,2,0,2,16000101
-2026-12-16,knockout2v2,Blocky Blockade,GRAY,19,10,9,16000064
+2026-12-16,knockout,Think Ahead,*,14,10,4,
+2026-12-16,knockout,Think Ahead,BELLE,7,6,1,16000046
+2026-12-16,knockout,Think Ahead,BYRON,5,4,1,16000042
+2026-12-16,knockout,Think Ahead,MANDY,3,2,1,16000065
+2026-12-16,knockout,Think Ahead,MOE,2,2,0,16000084
+2026-12-16,knockout,Think Ahead,MORTIS,2,0,2,16000011
+2026-12-16,knockout,Think Ahead,MR. P,1,1,0,16000031
+2026-12-16,knockout2v2,Blocky Blockade,*,70,39,31,
+2026-12-16,knockout2v2,Blocky Blockade,CARL,9,6,3,16000025
+2026-12-16,knockout2v2,Blocky Blockade,GLOWY,11,3,8,16000101
+2026-12-16,knockout2v2,Blocky Blockade,GRAY,42,20,22,16000064
+2026-12-16,knockout2v2,Blocky Blockade,GUS,4,2,2,16000061
+2026-12-16,knockout2v2,Blocky Blockade,REY,8,6,2,16000112
 2026-12-16,knockout2v2,Blocky Blockade,VINCE,7,5,2,16000110
