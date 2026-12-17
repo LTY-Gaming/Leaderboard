@@ -3601,10 +3601,11 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-16,brawlArena,Mirage Arena,GENE,2,2,0,16000021
 2026-12-16,brawlBall,Human Nature,*,24,19,5,
 2026-12-16,brawlBall,Human Nature,VINCE,24,19,5,16000110
-2026-12-16,brawlBall,Pinball Dreams,*,66,46,20,
+2026-12-16,brawlBall,Pinball Dreams,*,80,54,26,
 2026-12-16,brawlBall,Pinball Dreams,ALLI,2,2,0,16000095
 2026-12-16,brawlBall,Pinball Dreams,AMBER,2,2,0,16000040
 2026-12-16,brawlBall,Pinball Dreams,BELLE,1,1,0,16000046
+2026-12-16,brawlBall,Pinball Dreams,BUZZ,10,6,4,16000049
 2026-12-16,brawlBall,Pinball Dreams,CARL,7,4,3,16000025
 2026-12-16,brawlBall,Pinball Dreams,CHESTER,16,11,5,16000063
 2026-12-16,brawlBall,Pinball Dreams,CORDELIUS,7,6,1,16000070
@@ -3612,8 +3613,9 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-16,brawlBall,Pinball Dreams,FRANK,8,6,2,16000020
 2026-12-16,brawlBall,Pinball Dreams,GALE,5,4,1,16000035
 2026-12-16,brawlBall,Pinball Dreams,MELODIE,1,0,1,16000078
-2026-12-16,brawlBall,Pinball Dreams,MORTIS,11,9,2,16000011
+2026-12-16,brawlBall,Pinball Dreams,MORTIS,14,11,3,16000011
 2026-12-16,brawlBall,Pinball Dreams,POCO,2,1,1,16000013
+2026-12-16,brawlBall,Pinball Dreams,SHADE,1,0,1,16000086
 2026-12-16,brawlBall,Pinball Dreams,SQUEAK,8,4,4,16000047
 2026-12-16,brawlBall,Pinball Dreams,SURGE,2,2,0,16000038
 2026-12-16,brawlBall,Pinball Dreams,VINCE,2,2,0,16000110
@@ -3622,10 +3624,12 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-16,deathmatch,Palette Hangout,*,13,7,6,
 2026-12-16,deathmatch,Palette Hangout,CARL,9,4,5,16000025
 2026-12-16,deathmatch,Palette Hangout,MANDY,4,3,1,16000065
-2026-12-16,gemGrab,Deathcap Trap,*,12,6,6,
+2026-12-16,gemGrab,Deathcap Trap,*,15,8,7,
+2026-12-16,gemGrab,Deathcap Trap,ALLI,1,0,1,16000095
 2026-12-16,gemGrab,Deathcap Trap,CARL,1,1,0,16000025
 2026-12-16,gemGrab,Deathcap Trap,KENJI,3,2,1,16000085
 2026-12-16,gemGrab,Deathcap Trap,MANDY,7,3,4,16000065
+2026-12-16,gemGrab,Deathcap Trap,REY,2,2,0,16000112
 2026-12-16,gemGrab,Deathcap Trap,SURGE,1,0,1,16000038
 2026-12-16,gemGrab,Undermine,*,6,2,4,
 2026-12-16,gemGrab,Undermine,LOLA,3,1,2,16000053
@@ -3648,8 +3652,9 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-16,hotZone,Sectioned,PEARL,3,3,0,16000072
 2026-12-16,hotZone,Sectioned,THUNDER FROGS,3,2,1,16000111
 2026-12-16,hotZone,Sectioned,TICK,2,2,0,16000022
-2026-12-16,hotZone2v2,Mirror Point,*,57,37,20,
-2026-12-16,hotZone2v2,Mirror Point,BO,14,11,3,16000014
+2026-12-16,hotZone2v2,Mirror Point,*,68,42,26,
+2026-12-16,hotZone2v2,Mirror Point,BO,16,13,3,16000014
+2026-12-16,hotZone2v2,Mirror Point,RUBY,9,3,6,16000113
 2026-12-16,hotZone2v2,Mirror Point,VINCE,43,26,17,16000110
 2026-12-16,knockout,Belle's Rock,*,3,1,2,
 2026-12-16,knockout,Belle's Rock,SURGE,3,1,2,16000038
@@ -3667,3 +3672,18 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-16,knockout2v2,Blocky Blockade,GUS,4,2,2,16000061
 2026-12-16,knockout2v2,Blocky Blockade,REY,8,6,2,16000112
 2026-12-16,knockout2v2,Blocky Blockade,VINCE,7,5,2,16000110
+2026-12-17,brawlBall,Pinball Dreams,*,13,8,5,
+2026-12-17,brawlBall,Pinball Dreams,BARLEY,2,1,1,16000006
+2026-12-17,brawlBall,Pinball Dreams,EDGAR,1,0,1,16000043
+2026-12-17,brawlBall,Pinball Dreams,SHELLY,5,5,0,16000000
+2026-12-17,brawlBall,Pinball Dreams,SPROUT,2,0,2,16000037
+2026-12-17,brawlBall,Pinball Dreams,VINCE,3,2,1,16000110
+2026-12-17,gemGrab,Dungeon Train,*,4,3,1,
+2026-12-17,gemGrab,Dungeon Train,CHESTER,3,2,1,16000063
+2026-12-17,gemGrab,Dungeon Train,MEG,1,1,0,16000052
+2026-12-17,heist,On the Lookout,*,15,11,4,
+2026-12-17,heist,On the Lookout,MELODIE,15,11,4,16000078
+2026-12-17,knockout2v2,Blocky Blockade,*,18,10,8,
+2026-12-17,knockout2v2,Blocky Blockade,MANDY,6,3,3,16000065
+2026-12-17,knockout2v2,Blocky Blockade,PIPER,8,3,5,16000015
+2026-12-17,knockout2v2,Blocky Blockade,RUBY,4,4,0,16000113
