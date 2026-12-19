@@ -4122,30 +4122,76 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-18,presentPlunder,Maze Creep,*,3,3,0,
 2026-12-18,presentPlunder,Maze Creep,GENE,1,1,0,16000021
 2026-12-18,presentPlunder,Maze Creep,R-T,2,2,0,16000066
+2026-12-19,bounty,Dry Season,*,5,2,3,
+2026-12-19,bounty,Dry Season,CHESTER,3,1,2,16000063
+2026-12-19,bounty,Dry Season,EDGAR,1,0,1,16000043
+2026-12-19,bounty,Dry Season,VINCE,1,1,0,16000110
+2026-12-19,bounty,Hideout,*,2,1,1,
+2026-12-19,bounty,Hideout,MANDY,1,0,1,16000065
+2026-12-19,bounty,Hideout,TICK,1,1,0,16000022
+2026-12-19,bounty,Layer Cake,*,4,1,3,
+2026-12-19,bounty,Layer Cake,MORTIS,2,0,2,16000011
+2026-12-19,bounty,Layer Cake,TICK,2,1,1,16000022
 2026-12-19,brawlBall,Bustling Business,*,2,1,1,
 2026-12-19,brawlBall,Bustling Business,BIBI,1,0,1,16000026
 2026-12-19,brawlBall,Bustling Business,KIT,1,1,0,16000076
+2026-12-19,brawlBall,Center Stage,*,1,0,1,
+2026-12-19,brawlBall,Center Stage,RICO,1,0,1,16000004
+2026-12-19,brawlBall,In Demand,*,9,7,2,
+2026-12-19,brawlBall,In Demand,BIBI,4,3,1,16000026
+2026-12-19,brawlBall,In Demand,MEG,2,2,0,16000052
+2026-12-19,brawlBall,In Demand,MOE,3,2,1,16000084
+2026-12-19,brawlBall,Pinball Dreams,*,2,2,0,
+2026-12-19,brawlBall,Pinball Dreams,CHESTER,2,2,0,16000063
 2026-12-19,brawlBall,Sneaky Fields,*,1,0,1,
 2026-12-19,brawlBall,Sneaky Fields,DOUG,1,0,1,16000071
 2026-12-19,brawlBall,Triple Dribble,*,1,1,0,
 2026-12-19,brawlBall,Triple Dribble,GRIFF,1,1,0,16000050
-2026-12-19,gemGrab,Hard Rock Mine,*,5,3,2,
+2026-12-19,gemGrab,Gem Fort,*,2,2,0,
+2026-12-19,gemGrab,Gem Fort,CHESTER,2,2,0,16000063
+2026-12-19,gemGrab,Hard Rock Mine,*,10,4,6,
+2026-12-19,gemGrab,Hard Rock Mine,ALLI,2,0,2,16000095
+2026-12-19,gemGrab,Hard Rock Mine,LILY,1,1,0,16000081
+2026-12-19,gemGrab,Hard Rock Mine,MANDY,1,0,1,16000065
+2026-12-19,gemGrab,Hard Rock Mine,PEARL,1,0,1,16000072
 2026-12-19,gemGrab,Hard Rock Mine,STARR NOVA,5,3,2,16000105
-2026-12-19,gemGrab,Undermine,*,1,0,1,
-2026-12-19,gemGrab,Undermine,BO,1,0,1,16000014
+2026-12-19,gemGrab,Undermine,*,3,2,1,
+2026-12-19,gemGrab,Undermine,BO,2,1,1,16000014
+2026-12-19,gemGrab,Undermine,EMZ,1,1,0,16000030
 2026-12-19,heist,Bridge Too Far,*,3,2,1,
 2026-12-19,heist,Bridge Too Far,NORI,3,2,1,16000107
-2026-12-19,heist,Kaboom Canyon,*,2,1,1,
+2026-12-19,heist,Hot Potato,*,5,3,2,
+2026-12-19,heist,Hot Potato,8-BIT,1,0,1,16000027
+2026-12-19,heist,Hot Potato,CARL,1,1,0,16000025
+2026-12-19,heist,Hot Potato,EDGAR,3,2,1,16000043
+2026-12-19,heist,Kaboom Canyon,*,8,4,4,
+2026-12-19,heist,Kaboom Canyon,COLETTE,6,3,3,16000039
 2026-12-19,heist,Kaboom Canyon,COLT,2,1,1,16000001
-2026-12-19,hotZone,Ring of Fire,*,3,2,1,
+2026-12-19,heist,Printstream,*,1,1,0,
+2026-12-19,heist,Printstream,CHUCK,1,1,0,16000073
+2026-12-19,hotZone,Dueling Beetles,*,4,2,2,
+2026-12-19,hotZone,Dueling Beetles,GRIFF,2,2,0,16000050
+2026-12-19,hotZone,Dueling Beetles,LOU,1,0,1,16000041
+2026-12-19,hotZone,Dueling Beetles,TICK,1,0,1,16000022
+2026-12-19,hotZone,Ring of Fire,*,5,2,3,
 2026-12-19,hotZone,Ring of Fire,EMZ,2,2,0,16000030
+2026-12-19,hotZone,Ring of Fire,MR. P,2,0,2,16000031
 2026-12-19,hotZone,Ring of Fire,VINCE,1,0,1,16000110
+2026-12-19,knockout,Belle's Rock,*,2,1,1,
+2026-12-19,knockout,Belle's Rock,NORI,1,0,1,16000107
+2026-12-19,knockout,Belle's Rock,OTIS,1,1,0,16000059
 2026-12-19,knockout,Flaring Phoenix,*,1,1,0,
 2026-12-19,knockout,Flaring Phoenix,VINCE,1,1,0,16000110
-2026-12-19,knockout,New Horizons,*,2,0,2,
+2026-12-19,knockout,New Horizons,*,8,1,7,
 2026-12-19,knockout,New Horizons,BELLE,1,0,1,16000046
-2026-12-19,knockout,New Horizons,MANDY,1,0,1,16000065
-2026-12-19,knockout,Out in the Open,*,6,3,3,
+2026-12-19,knockout,New Horizons,EDGAR,1,0,1,16000043
+2026-12-19,knockout,New Horizons,GRIFF,1,1,0,16000050
+2026-12-19,knockout,New Horizons,MANDY,3,0,3,16000065
+2026-12-19,knockout,New Horizons,SQUEAK,2,0,2,16000047
+2026-12-19,knockout,Out in the Open,*,20,10,10,
+2026-12-19,knockout,Out in the Open,BROCK,1,1,0,16000003
 2026-12-19,knockout,Out in the Open,JUJU,3,2,1,16000087
+2026-12-19,knockout,Out in the Open,MAX,2,1,1,16000032
 2026-12-19,knockout,Out in the Open,MINA,2,0,2,16000097
+2026-12-19,knockout,Out in the Open,PIERCE,11,5,6,16000099
 2026-12-19,knockout,Out in the Open,PIPER,1,1,0,16000015
