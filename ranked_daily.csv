@@ -4598,3 +4598,81 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-21,knockout,Stroke of Luck,*,1,1,0,
 2026-12-21,knockout,Stroke of Luck,REY,1,1,0,16000112
 2026-12-21,knockout,Stroke of Luck,RUBY,1,1,0,16000113
+2026-12-22,airHockey,H is for Holiday,*,1,1,0,
+2026-12-22,airHockey,H is for Holiday,EDGAR,1,1,0,16000043
+2026-12-22,basketBrawl,Turnover,*,6,5,1,
+2026-12-22,basketBrawl,Turnover,FRANK,4,3,1,16000020
+2026-12-22,basketBrawl,Turnover,THUNDER FROGS,2,2,0,16000111
+2026-12-22,bounty,Dry Season,*,4,1,3,
+2026-12-22,bounty,Dry Season,BROCK,1,0,1,16000003
+2026-12-22,bounty,Dry Season,GUS,1,1,0,16000061
+2026-12-22,bounty,Dry Season,REY,1,0,1,16000112
+2026-12-22,bounty,Dry Season,VINCE,1,0,1,16000110
+2026-12-22,bounty,Layer Cake,*,2,1,1,
+2026-12-22,bounty,Layer Cake,GUS,1,0,1,16000061
+2026-12-22,bounty,Layer Cake,NAJIA,1,1,0,16000103
+2026-12-22,bounty,Shooting Star,*,10,4,6,
+2026-12-22,bounty,Shooting Star,ANGELO,3,2,1,16000079
+2026-12-22,bounty,Shooting Star,MANDY,2,0,2,16000065
+2026-12-22,bounty,Shooting Star,NANI,3,1,2,16000036
+2026-12-22,bounty,Shooting Star,PIPER,2,1,1,16000015
+2026-12-22,brawlBall,Match 1123581321,*,14,10,4,
+2026-12-22,brawlBall,Match 1123581321,MAISIE,4,2,2,16000068
+2026-12-22,brawlBall,Match 1123581321,MANDY,10,8,2,16000065
+2026-12-22,brawlBall,Sneaky Fields,*,5,3,2,
+2026-12-22,brawlBall,Sneaky Fields,BIBI,3,2,1,16000026
+2026-12-22,brawlBall,Sneaky Fields,EMZ,2,1,1,16000030
+2026-12-22,brawlBall,Sunny Soccer,*,5,5,0,
+2026-12-22,brawlBall,Sunny Soccer,RUBY,2,2,0,16000113
+2026-12-22,brawlBall,Sunny Soccer,THUNDER FROGS,3,3,0,16000111
+2026-12-22,brawlBall,Super Beach,*,2,2,0,
+2026-12-22,brawlBall,Super Beach,BIBI,1,1,0,16000026
+2026-12-22,brawlBall,Super Beach,DYNAMIKE,1,1,0,16000009
+2026-12-22,gemGrab,Crystal Arcade,*,2,0,2,
+2026-12-22,gemGrab,Crystal Arcade,EDGAR,1,0,1,16000043
+2026-12-22,gemGrab,Crystal Arcade,MEG,1,0,1,16000052
+2026-12-22,gemGrab,Don't Leaf Me,*,8,6,2,
+2026-12-22,gemGrab,Don't Leaf Me,MAISIE,8,6,2,16000068
+2026-12-22,gemGrab,Double Swoosh,*,1,1,0,
+2026-12-22,gemGrab,Double Swoosh,COLETTE,1,1,0,16000039
+2026-12-22,gemGrab,Hard Rock Mine,*,2,1,1,
+2026-12-22,gemGrab,Hard Rock Mine,GRIFF,1,0,1,16000050
+2026-12-22,gemGrab,Hard Rock Mine,STARR NOVA,1,1,0,16000105
+2026-12-22,gemGrab,Undermine,*,3,2,1,
+2026-12-22,gemGrab,Undermine,EDGAR,1,0,1,16000043
+2026-12-22,gemGrab,Undermine,TARA,2,2,0,16000017
+2026-12-22,heist,Kaboom Canyon,*,2,2,0,
+2026-12-22,heist,Kaboom Canyon,BROCK,2,2,0,16000003
+2026-12-22,heist,Safe Zone,*,3,0,3,
+2026-12-22,heist,Safe Zone,COLETTE,2,0,2,16000039
+2026-12-22,heist,Safe Zone,RUBY,1,0,1,16000113
+2026-12-22,hotZone,Dueling Beetles,*,3,3,0,
+2026-12-22,hotZone,Dueling Beetles,EDGAR,1,1,0,16000043
+2026-12-22,hotZone,Dueling Beetles,MORTIS,2,2,0,16000011
+2026-12-22,hotZone,Open Business,*,4,1,3,
+2026-12-22,hotZone,Open Business,AMBER,1,0,1,16000040
+2026-12-22,hotZone,Open Business,CHESTER,1,0,1,16000063
+2026-12-22,hotZone,Open Business,GRIFF,1,0,1,16000050
+2026-12-22,hotZone,Open Business,MORTIS,1,1,0,16000011
+2026-12-22,hotZone,Parallel Plays,*,3,1,2,
+2026-12-22,hotZone,Parallel Plays,MICO,1,1,0,16000075
+2026-12-22,hotZone,Parallel Plays,SURGE,2,0,2,16000038
+2026-12-22,hotZone,Ring of Fire,*,3,3,0,
+2026-12-22,hotZone,Ring of Fire,BROCK,1,1,0,16000003
+2026-12-22,hotZone,Ring of Fire,TICK,2,2,0,16000022
+2026-12-22,hotZone,Tread Carefully,*,2,2,0,
+2026-12-22,hotZone,Tread Carefully,JESSIE,1,1,0,16000007
+2026-12-22,hotZone,Tread Carefully,KENJI,1,1,0,16000085
+2026-12-22,knockout,Belle's Rock,*,2,0,2,
+2026-12-22,knockout,Belle's Rock,BROCK,1,0,1,16000003
+2026-12-22,knockout,Belle's Rock,DYNAMIKE,1,0,1,16000009
+2026-12-22,knockout,Chivalry,*,8,7,1,
+2026-12-22,knockout,Chivalry,NAJIA,8,7,1,16000103
+2026-12-22,knockout,New Horizons,*,4,4,0,
+2026-12-22,knockout,New Horizons,BROCK,2,2,0,16000003
+2026-12-22,knockout,New Horizons,NANI,1,1,0,16000036
+2026-12-22,knockout,New Horizons,REY,1,1,0,16000112
+2026-12-22,knockout,Out in the Open,*,2,0,2,
+2026-12-22,knockout,Out in the Open,TICK,2,0,2,16000022
+2026-12-22,treasureHunt,Brawl Starrgate,*,1,0,1,
+2026-12-22,treasureHunt,Brawl Starrgate,COLT,1,0,1,16000001
