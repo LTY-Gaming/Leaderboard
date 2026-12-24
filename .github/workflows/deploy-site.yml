@@ -18,19 +18,16 @@ permissions:
   pages: write
   id-token: write
 
-# only the newest deploy matters
+# let a running deploy finish, a newer one waits its turn (cancelling halfway can break the next one)
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     # skip if the workflow that triggered us failed
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -51,5 +48,24 @@ jobs:
         with:
           path: _site
 
+  # separate job on purpose. when the upload and the deploy sat in one job, GitHub sometimes
+  # looked for the artifact a split second too early and reported "0 artifacts found"
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # one more go if GitHub's side hiccuped
+      - name: Wait before retrying
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 20
+
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
