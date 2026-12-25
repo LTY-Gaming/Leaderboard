@@ -5287,8 +5287,36 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-24,searchAndDestroy,Brawlidays Miracle,FINX,2,1,1,16000092
 2026-12-24,treasureHunt,Brawl Starrgate,*,1,0,1,
 2026-12-24,treasureHunt,Brawl Starrgate,EDGAR,1,0,1,16000043
+2026-12-25,bombHeist,Fuseyard,*,1,1,0,
+2026-12-25,bombHeist,Fuseyard,COLETTE,1,1,0,16000039
+2026-12-25,bounty,Hideout,*,3,1,2,
+2026-12-25,bounty,Hideout,MORTIS,3,1,2,16000011
 2026-12-25,bounty,Side by Side,*,3,1,2,
 2026-12-25,bounty,Side by Side,NAJIA,2,0,2,16000103
 2026-12-25,bounty,Side by Side,NITA,1,1,0,16000008
+2026-12-25,brawlBall,Pump It Up,*,13,9,4,
+2026-12-25,brawlBall,Pump It Up,FANG,5,3,2,16000054
+2026-12-25,brawlBall,Pump It Up,MELODIE,5,4,1,16000078
+2026-12-25,brawlBall,Pump It Up,VINCE,3,2,1,16000110
+2026-12-25,gemGrab,Undermine,*,11,4,7,
+2026-12-25,gemGrab,Undermine,BEA,1,0,1,16000029
+2026-12-25,gemGrab,Undermine,CORDELIUS,3,1,2,16000070
+2026-12-25,gemGrab,Undermine,MAISIE,3,1,2,16000068
+2026-12-25,gemGrab,Undermine,MORTIS,1,0,1,16000011
+2026-12-25,gemGrab,Undermine,NITA,3,2,1,16000008
+2026-12-25,heist,Hot Potato,*,33,24,9,
+2026-12-25,heist,Hot Potato,BROCK,2,1,1,16000003
+2026-12-25,heist,Hot Potato,CARL,1,0,1,16000025
+2026-12-25,heist,Hot Potato,COLETTE,2,1,1,16000039
+2026-12-25,heist,Hot Potato,DYNAMIKE,2,1,1,16000009
+2026-12-25,heist,Hot Potato,GLOWY,2,2,0,16000101
+2026-12-25,heist,Hot Potato,JESSIE,9,8,1,16000007
+2026-12-25,heist,Hot Potato,LILY,2,1,1,16000081
+2026-12-25,heist,Hot Potato,MELODIE,13,10,3,16000078
+2026-12-25,killConfirmed,Paperback Pond,*,2,1,1,
+2026-12-25,killConfirmed,Paperback Pond,BEA,1,0,1,16000029
+2026-12-25,killConfirmed,Paperback Pond,PIPER,1,1,0,16000015
+2026-12-25,knockout,Flaring Phoenix,*,2,0,2,
+2026-12-25,knockout,Flaring Phoenix,MANDY,2,0,2,16000065
 2026-12-25,searchAndDestroy,Brawlidays Miracle,*,2,1,1,
 2026-12-25,searchAndDestroy,Brawlidays Miracle,PEARL,2,1,1,16000072
