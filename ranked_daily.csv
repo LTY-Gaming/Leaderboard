@@ -4622,20 +4622,23 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-22,bounty,Dry Season,R-T,3,2,1,16000066
 2026-12-22,bounty,Dry Season,REY,3,2,1,16000112
 2026-12-22,bounty,Dry Season,VINCE,1,0,1,16000110
-2026-12-22,bounty,Hideout,*,2,0,2,
+2026-12-22,bounty,Hideout,*,3,0,3,
+2026-12-22,bounty,Hideout,GUS,1,0,1,16000061
 2026-12-22,bounty,Hideout,SPIKE,2,0,2,16000005
-2026-12-22,bounty,Layer Cake,*,15,6,9,
+2026-12-22,bounty,Layer Cake,*,16,7,9,
 2026-12-22,bounty,Layer Cake,DRACO,3,1,2,16000080
+2026-12-22,bounty,Layer Cake,EDGAR,1,1,0,16000043
 2026-12-22,bounty,Layer Cake,GUS,5,1,4,16000061
 2026-12-22,bounty,Layer Cake,LILY,1,1,0,16000081
 2026-12-22,bounty,Layer Cake,NAJIA,1,1,0,16000103
 2026-12-22,bounty,Layer Cake,REY,1,0,1,16000112
 2026-12-22,bounty,Layer Cake,SPIKE,2,0,2,16000005
 2026-12-22,bounty,Layer Cake,SPROUT,2,2,0,16000037
-2026-12-22,bounty,Shooting Star,*,23,12,11,
+2026-12-22,bounty,Shooting Star,*,24,13,11,
 2026-12-22,bounty,Shooting Star,ANGELO,3,2,1,16000079
 2026-12-22,bounty,Shooting Star,BROCK,1,0,1,16000003
 2026-12-22,bounty,Shooting Star,BYRON,3,2,1,16000042
+2026-12-22,bounty,Shooting Star,GUS,1,1,0,16000061
 2026-12-22,bounty,Shooting Star,LOU,3,1,2,16000041
 2026-12-22,bounty,Shooting Star,MANDY,2,0,2,16000065
 2026-12-22,bounty,Shooting Star,NAJIA,2,2,0,16000103
@@ -4657,8 +4660,9 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-22,brawlBall,Pinball Dreams,*,4,2,2,
 2026-12-22,brawlBall,Pinball Dreams,GRIFF,2,2,0,16000050
 2026-12-22,brawlBall,Pinball Dreams,NORI,2,0,2,16000107
-2026-12-22,brawlBall,Pinhole Punt,*,3,2,1,
+2026-12-22,brawlBall,Pinhole Punt,*,4,2,2,
 2026-12-22,brawlBall,Pinhole Punt,EMZ,1,1,0,16000030
+2026-12-22,brawlBall,Pinhole Punt,POCO,1,0,1,16000013
 2026-12-22,brawlBall,Pinhole Punt,SURGE,1,1,0,16000038
 2026-12-22,brawlBall,Pinhole Punt,VINCE,1,0,1,16000110
 2026-12-22,brawlBall,Sneaky Fields,*,11,6,5,
@@ -4667,21 +4671,23 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-22,brawlBall,Sneaky Fields,EMZ,2,1,1,16000030
 2026-12-22,brawlBall,Sneaky Fields,GIGI,3,2,1,16000100
 2026-12-22,brawlBall,Sneaky Fields,GRIFF,2,0,2,16000050
-2026-12-22,brawlBall,Sunny Soccer,*,23,17,6,
+2026-12-22,brawlBall,Sunny Soccer,*,25,18,7,
 2026-12-22,brawlBall,Sunny Soccer,8-BIT,2,2,0,16000027
 2026-12-22,brawlBall,Sunny Soccer,BIBI,9,7,2,16000026
 2026-12-22,brawlBall,Sunny Soccer,BUZZ,2,1,1,16000049
 2026-12-22,brawlBall,Sunny Soccer,GALE,3,1,2,16000035
 2026-12-22,brawlBall,Sunny Soccer,GIGI,2,1,1,16000100
 2026-12-22,brawlBall,Sunny Soccer,RUBY,2,2,0,16000113
+2026-12-22,brawlBall,Sunny Soccer,SQUEAK,2,1,1,16000047
 2026-12-22,brawlBall,Sunny Soccer,THUNDER FROGS,12,10,2,16000111
-2026-12-22,brawlBall,Super Beach,*,7,5,2,
+2026-12-22,brawlBall,Super Beach,*,8,5,3,
 2026-12-22,brawlBall,Super Beach,BIBI,1,1,0,16000026
 2026-12-22,brawlBall,Super Beach,DYNAMIKE,1,1,0,16000009
 2026-12-22,brawlBall,Super Beach,EDGAR,1,1,0,16000043
 2026-12-22,brawlBall,Super Beach,GRIFF,1,0,1,16000050
 2026-12-22,brawlBall,Super Beach,JESSIE,1,1,0,16000007
 2026-12-22,brawlBall,Super Beach,MORTIS,1,0,1,16000011
+2026-12-22,brawlBall,Super Beach,RICO,1,0,1,16000004
 2026-12-22,brawlBall,Super Beach,SURGE,1,1,0,16000038
 2026-12-22,brawlBall,Triple Dribble,*,7,4,3,
 2026-12-22,brawlBall,Triple Dribble,CHESTER,3,2,1,16000063
@@ -4700,26 +4706,31 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-22,gemGrab,Don't Leaf Me,*,9,6,3,
 2026-12-22,gemGrab,Don't Leaf Me,MAISIE,8,6,2,16000068
 2026-12-22,gemGrab,Don't Leaf Me,REY,1,0,1,16000112
-2026-12-22,gemGrab,Double Swoosh,*,12,7,5,
+2026-12-22,gemGrab,Double Swoosh,*,13,7,6,
 2026-12-22,gemGrab,Double Swoosh,BIBI,1,1,0,16000026
 2026-12-22,gemGrab,Double Swoosh,COLETTE,1,1,0,16000039
 2026-12-22,gemGrab,Double Swoosh,EDGAR,5,1,4,16000043
+2026-12-22,gemGrab,Double Swoosh,EMZ,1,0,1,16000030
 2026-12-22,gemGrab,Double Swoosh,JANET,3,1,2,16000057
 2026-12-22,gemGrab,Double Swoosh,LOU,2,2,0,16000041
 2026-12-22,gemGrab,Double Swoosh,PEARL,3,2,1,16000072
 2026-12-22,gemGrab,Gem Fort,*,3,0,3,
 2026-12-22,gemGrab,Gem Fort,CHESTER,2,0,2,16000063
 2026-12-22,gemGrab,Gem Fort,SURGE,1,0,1,16000038
-2026-12-22,gemGrab,Hard Rock Mine,*,9,5,4,
+2026-12-22,gemGrab,Hard Rock Mine,*,12,8,4,
+2026-12-22,gemGrab,Hard Rock Mine,BYRON,1,1,0,16000042
 2026-12-22,gemGrab,Hard Rock Mine,EMZ,3,2,1,16000030
+2026-12-22,gemGrab,Hard Rock Mine,GALE,1,1,0,16000035
 2026-12-22,gemGrab,Hard Rock Mine,GRIFF,3,2,1,16000050
 2026-12-22,gemGrab,Hard Rock Mine,JACKY,1,0,1,16000034
+2026-12-22,gemGrab,Hard Rock Mine,JANET,1,1,0,16000057
 2026-12-22,gemGrab,Hard Rock Mine,STARR NOVA,1,1,0,16000105
 2026-12-22,gemGrab,Hard Rock Mine,THUNDER FROGS,1,0,1,16000111
-2026-12-22,gemGrab,Undermine,*,7,4,3,
+2026-12-22,gemGrab,Undermine,*,8,4,4,
 2026-12-22,gemGrab,Undermine,CLANCY,1,1,0,16000083
 2026-12-22,gemGrab,Undermine,COLT,3,1,2,16000001
 2026-12-22,gemGrab,Undermine,EDGAR,1,0,1,16000043
+2026-12-22,gemGrab,Undermine,MORTIS,1,0,1,16000011
 2026-12-22,gemGrab,Undermine,TARA,2,2,0,16000017
 2026-12-22,heist,Bridge Too Far,*,17,10,7,
 2026-12-22,heist,Bridge Too Far,ALLI,2,2,0,16000095
@@ -4735,13 +4746,15 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-22,heist,Hot Potato,COLETTE,2,0,2,16000039
 2026-12-22,heist,Hot Potato,EMZ,2,0,2,16000030
 2026-12-22,heist,Hot Potato,NORI,2,2,0,16000107
-2026-12-22,heist,Kaboom Canyon,*,10,5,5,
+2026-12-22,heist,Kaboom Canyon,*,12,7,5,
 2026-12-22,heist,Kaboom Canyon,AMBER,3,2,1,16000040
 2026-12-22,heist,Kaboom Canyon,ANGELO,2,1,1,16000079
 2026-12-22,heist,Kaboom Canyon,BROCK,2,2,0,16000003
 2026-12-22,heist,Kaboom Canyon,BULL,2,0,2,16000002
+2026-12-22,heist,Kaboom Canyon,COLETTE,1,1,0,16000039
 2026-12-22,heist,Kaboom Canyon,CROW,2,0,2,16000012
 2026-12-22,heist,Kaboom Canyon,GRIFF,1,0,1,16000050
+2026-12-22,heist,Kaboom Canyon,MANDY,1,1,0,16000065
 2026-12-22,heist,Safe Zone,*,14,6,8,
 2026-12-22,heist,Safe Zone,BROCK,3,1,2,16000003
 2026-12-22,heist,Safe Zone,COLETTE,2,0,2,16000039
@@ -4750,20 +4763,22 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-22,heist,Safe Zone,PENNY,2,2,0,16000019
 2026-12-22,heist,Safe Zone,RICO,1,0,1,16000004
 2026-12-22,heist,Safe Zone,RUBY,1,0,1,16000113
-2026-12-22,hotZone,Dueling Beetles,*,11,8,3,
+2026-12-22,hotZone,Dueling Beetles,*,12,9,3,
 2026-12-22,hotZone,Dueling Beetles,AMBER,2,2,0,16000040
 2026-12-22,hotZone,Dueling Beetles,BO,2,0,2,16000014
 2026-12-22,hotZone,Dueling Beetles,CHESTER,3,3,0,16000063
 2026-12-22,hotZone,Dueling Beetles,EDGAR,1,1,0,16000043
 2026-12-22,hotZone,Dueling Beetles,EMZ,1,0,1,16000030
+2026-12-22,hotZone,Dueling Beetles,GALE,1,1,0,16000035
 2026-12-22,hotZone,Dueling Beetles,MORTIS,2,2,0,16000011
-2026-12-22,hotZone,Open Business,*,10,5,5,
+2026-12-22,hotZone,Open Business,*,12,6,6,
 2026-12-22,hotZone,Open Business,AMBER,1,0,1,16000040
 2026-12-22,hotZone,Open Business,BO,1,1,0,16000014
 2026-12-22,hotZone,Open Business,CHESTER,1,0,1,16000063
 2026-12-22,hotZone,Open Business,CHUCK,2,0,2,16000073
 2026-12-22,hotZone,Open Business,GRAY,2,0,2,16000064
 2026-12-22,hotZone,Open Business,GRIFF,1,0,1,16000050
+2026-12-22,hotZone,Open Business,HANK,2,1,1,16000069
 2026-12-22,hotZone,Open Business,JESSIE,1,1,0,16000007
 2026-12-22,hotZone,Open Business,LOU,1,1,0,16000041
 2026-12-22,hotZone,Open Business,MORTIS,1,1,0,16000011
@@ -4798,14 +4813,15 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-22,knockout,Chivalry,GUS,17,15,2,16000061
 2026-12-22,knockout,Chivalry,MANDY,3,2,1,16000065
 2026-12-22,knockout,Chivalry,NAJIA,8,7,1,16000103
-2026-12-22,knockout,Flaring Phoenix,*,7,4,3,
+2026-12-22,knockout,Flaring Phoenix,*,8,4,4,
 2026-12-22,knockout,Flaring Phoenix,LEON,1,0,1,16000023
 2026-12-22,knockout,Flaring Phoenix,MANDY,2,2,0,16000065
+2026-12-22,knockout,Flaring Phoenix,MORTIS,1,0,1,16000011
 2026-12-22,knockout,Flaring Phoenix,NAJIA,3,1,2,16000103
 2026-12-22,knockout,Flaring Phoenix,SQUEAK,1,1,0,16000047
-2026-12-22,knockout,New Horizons,*,10,9,1,
+2026-12-22,knockout,New Horizons,*,12,11,1,
 2026-12-22,knockout,New Horizons,BROCK,2,2,0,16000003
-2026-12-22,knockout,New Horizons,GUS,1,1,0,16000061
+2026-12-22,knockout,New Horizons,GUS,3,3,0,16000061
 2026-12-22,knockout,New Horizons,MANDY,3,3,0,16000065
 2026-12-22,knockout,New Horizons,MR. P,1,1,0,16000031
 2026-12-22,knockout,New Horizons,NANI,1,1,0,16000036
@@ -5488,45 +5504,96 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-25,searchAndDestroy,de_brawl2,FRANK,1,1,0,16000020
 2026-12-25,searchAndDestroy,de_brawl2,JESSIE,1,1,0,16000007
 2026-12-25,searchAndDestroy,de_brawl2,ZIGGY,1,1,0,16000098
-2026-12-26,bounty,Dry Season,*,4,2,2,
+2026-12-26,bounty,Dry Season,*,5,2,3,
 2026-12-26,bounty,Dry Season,EDGAR,2,2,0,16000043
+2026-12-26,bounty,Dry Season,GLOWY,1,0,1,16000101
 2026-12-26,bounty,Dry Season,MR. P,2,0,2,16000031
-2026-12-26,bounty,Hideout,*,4,1,3,
-2026-12-26,bounty,Hideout,LILY,1,0,1,16000081
+2026-12-26,bounty,Hideout,*,5,1,4,
+2026-12-26,bounty,Hideout,LILY,2,0,2,16000081
 2026-12-26,bounty,Hideout,MORTIS,3,1,2,16000011
 2026-12-26,bounty,Layer Cake,*,2,0,2,
 2026-12-26,bounty,Layer Cake,NORI,2,0,2,16000107
-2026-12-26,bounty,Shooting Star,*,4,2,2,
+2026-12-26,bounty,Shooting Star,*,10,5,5,
 2026-12-26,bounty,Shooting Star,BERRY,2,0,2,16000082
+2026-12-26,bounty,Shooting Star,MANDY,3,2,1,16000065
 2026-12-26,bounty,Shooting Star,MORTIS,2,2,0,16000011
+2026-12-26,bounty,Shooting Star,TICK,3,1,2,16000022
 2026-12-26,brawlArena,Silver Highlands,*,1,0,1,
 2026-12-26,brawlArena,Silver Highlands,RICO,1,0,1,16000004
 2026-12-26,brawlBall,Pinball Dreams,*,3,2,1,
 2026-12-26,brawlBall,Pinball Dreams,GRIFF,3,2,1,16000050
-2026-12-26,brawlBall,Sneaky Fields,*,6,4,2,
+2026-12-26,brawlBall,Pinhole Punt,*,3,2,1,
+2026-12-26,brawlBall,Pinhole Punt,BERRY,1,1,0,16000082
+2026-12-26,brawlBall,Pinhole Punt,TARA,2,1,1,16000017
+2026-12-26,brawlBall,Sneaky Fields,*,15,10,5,
 2026-12-26,brawlBall,Sneaky Fields,CHESTER,2,2,0,16000063
+2026-12-26,brawlBall,Sneaky Fields,CLANCY,4,2,2,16000083
 2026-12-26,brawlBall,Sneaky Fields,COLETTE,2,2,0,16000039
+2026-12-26,brawlBall,Sneaky Fields,EMZ,2,2,0,16000030
+2026-12-26,brawlBall,Sneaky Fields,PAM,1,0,1,16000016
+2026-12-26,brawlBall,Sneaky Fields,POCO,1,1,0,16000013
+2026-12-26,brawlBall,Sneaky Fields,RUFFS,1,1,0,16000044
 2026-12-26,brawlBall,Sneaky Fields,STU,2,0,2,16000045
-2026-12-26,brawlBall,Triple Dribble,*,13,12,1,
-2026-12-26,brawlBall,Triple Dribble,EL PRIMO,1,1,0,16000010
-2026-12-26,brawlBall,Triple Dribble,THUNDER FROGS,3,3,0,16000111
+2026-12-26,brawlBall,Triple Dribble,*,22,16,6,
+2026-12-26,brawlBall,Triple Dribble,EL PRIMO,3,1,2,16000010
+2026-12-26,brawlBall,Triple Dribble,NITA,3,2,1,16000008
+2026-12-26,brawlBall,Triple Dribble,THUNDER FROGS,7,5,2,16000111
 2026-12-26,brawlBall,Triple Dribble,TRUNK,3,2,1,16000096
 2026-12-26,brawlBall,Triple Dribble,VINCE,6,6,0,16000110
-2026-12-26,gemGrab,Double Swoosh,*,1,0,1,
+2026-12-26,gemGrab,Double Swoosh,*,6,1,5,
+2026-12-26,gemGrab,Double Swoosh,CHESTER,2,0,2,16000063
+2026-12-26,gemGrab,Double Swoosh,GRIFF,2,0,2,16000050
 2026-12-26,gemGrab,Double Swoosh,MAISIE,1,0,1,16000068
+2026-12-26,gemGrab,Double Swoosh,STARR NOVA,1,1,0,16000105
+2026-12-26,gemGrab,Gem Fort,*,5,3,2,
+2026-12-26,gemGrab,Gem Fort,COLETTE,3,1,2,16000039
+2026-12-26,gemGrab,Gem Fort,JANET,2,2,0,16000057
 2026-12-26,gemGrab,Undermine,*,1,0,1,
 2026-12-26,gemGrab,Undermine,CHARLIE,1,0,1,16000074
 2026-12-26,heist,Bridge Too Far,*,2,2,0,
 2026-12-26,heist,Bridge Too Far,NORI,2,2,0,16000107
-2026-12-26,heist,Kaboom Canyon,*,1,1,0,
+2026-12-26,heist,Hot Potato,*,2,2,0,
+2026-12-26,heist,Hot Potato,NORI,2,2,0,16000107
+2026-12-26,heist,Kaboom Canyon,*,2,1,1,
+2026-12-26,heist,Kaboom Canyon,EVE,1,0,1,16000056
 2026-12-26,heist,Kaboom Canyon,NORI,1,1,0,16000107
-2026-12-26,hotZone,Dueling Beetles,*,5,3,2,
+2026-12-26,heist,Safe Zone,*,1,1,0,
+2026-12-26,heist,Safe Zone,BERRY,1,1,0,16000082
+2026-12-26,hotZone,Dueling Beetles,*,6,4,2,
 2026-12-26,hotZone,Dueling Beetles,EDGAR,3,1,2,16000043
 2026-12-26,hotZone,Dueling Beetles,EMZ,2,2,0,16000030
-2026-12-26,hotZone,Open Business,*,2,2,0,
+2026-12-26,hotZone,Dueling Beetles,SURGE,1,1,0,16000038
+2026-12-26,hotZone,Open Business,*,6,5,1,
 2026-12-26,hotZone,Open Business,BERRY,2,2,0,16000082
-2026-12-26,hotZone,Reach for the Stars,*,3,2,1,
+2026-12-26,hotZone,Open Business,EMZ,3,2,1,16000030
+2026-12-26,hotZone,Open Business,SURGE,1,1,0,16000038
+2026-12-26,hotZone,Parallel Plays,*,11,6,5,
+2026-12-26,hotZone,Parallel Plays,BUZZ,3,2,1,16000049
+2026-12-26,hotZone,Parallel Plays,COLETTE,3,1,2,16000039
+2026-12-26,hotZone,Parallel Plays,EDGAR,2,1,1,16000043
+2026-12-26,hotZone,Parallel Plays,KENJI,2,2,0,16000085
+2026-12-26,hotZone,Parallel Plays,PAM,1,0,1,16000016
+2026-12-26,hotZone,Parallel Plays,SIRIUS,3,1,2,16000102
+2026-12-26,hotZone,Reach for the Stars,*,12,5,7,
+2026-12-26,hotZone,Reach for the Stars,BARLEY,4,1,3,16000006
+2026-12-26,hotZone,Reach for the Stars,KENJI,2,1,1,16000085
 2026-12-26,hotZone,Reach for the Stars,LUMI,2,2,0,16000091
 2026-12-26,hotZone,Reach for the Stars,RICO,1,0,1,16000004
-2026-12-26,knockout,New Horizons,*,2,0,2,
+2026-12-26,hotZone,Reach for the Stars,THUNDER FROGS,2,0,2,16000111
+2026-12-26,hotZone,Reach for the Stars,VINCE,1,1,0,16000110
+2026-12-26,hotZone,Ring of Fire,*,7,2,5,
+2026-12-26,hotZone,Ring of Fire,AMBER,2,0,2,16000040
+2026-12-26,hotZone,Ring of Fire,GRAY,3,2,1,16000064
+2026-12-26,hotZone,Ring of Fire,PIERCE,2,0,2,16000099
+2026-12-26,knockout,Belle's Rock,*,2,0,2,
+2026-12-26,knockout,Belle's Rock,PEARL,2,0,2,16000072
+2026-12-26,knockout,Deep End,*,1,1,0,
+2026-12-26,knockout,Deep End,NAJIA,1,1,0,16000103
+2026-12-26,knockout,Flaring Phoenix,*,4,0,4,
+2026-12-26,knockout,Flaring Phoenix,MANDY,2,0,2,16000065
+2026-12-26,knockout,Flaring Phoenix,SQUEAK,2,0,2,16000047
+2026-12-26,knockout,New Horizons,*,3,1,2,
 2026-12-26,knockout,New Horizons,ALLI,2,0,2,16000095
+2026-12-26,knockout,New Horizons,GUS,1,1,0,16000061
+2026-12-26,searchAndDestroy,de_brawl2,*,2,1,1,
+2026-12-26,searchAndDestroy,de_brawl2,GRIFF,2,1,1,16000050
