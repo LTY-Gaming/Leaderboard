@@ -106,19 +106,50 @@ diamond,airHockey,Net Presence,STU,0,1,1,0,0,0,0,0,0,0,16000045
 diamond,airHockey,Net Presence,SURGE,0,5,2,3,0,0,0,0,3,0,16000038
 diamond,airHockey,Net Presence,THUNDER FROGS,0,3,2,1,0,0,3,2,0,0,16000111
 diamond,airHockey,Net Presence,TICK,0,3,1,2,0,0,0,0,3,1,16000022
-diamond,airHockey,Nullscapes,*,2,0,0,0,0,0,0,0,0,0,
+diamond,airHockey,Nullscapes,*,12,0,0,0,0,0,0,0,0,0,
 diamond,airHockey,Nullscapes,BARLEY,0,1,0,1,0,0,0,0,1,0,16000006
 diamond,airHockey,Nullscapes,BELLE,0,1,0,1,0,0,0,0,1,0,16000046
+diamond,airHockey,Nullscapes,BERRY,0,2,0,2,0,0,0,0,2,0,16000082
+diamond,airHockey,Nullscapes,BIBI,0,2,1,1,0,0,0,0,1,0,16000026
 diamond,airHockey,Nullscapes,BOLT,0,1,1,0,0,0,0,0,0,0,16000106
-diamond,airHockey,Nullscapes,CARL,0,1,1,0,0,0,1,1,0,0,16000025
-diamond,airHockey,Nullscapes,COLT,0,1,0,1,0,0,0,0,1,0,16000001
-diamond,airHockey,Nullscapes,EL PRIMO,0,1,0,1,0,0,0,0,1,0,16000010
+diamond,airHockey,Nullscapes,BULL,0,1,0,1,0,0,0,0,1,0,16000002
+diamond,airHockey,Nullscapes,BUSTER,0,1,0,1,0,0,0,0,1,0,16000062
+diamond,airHockey,Nullscapes,BUZZ,0,2,1,1,0,0,0,0,1,0,16000049
+diamond,airHockey,Nullscapes,CARL,0,4,3,1,0,0,4,3,0,0,16000025
+diamond,airHockey,Nullscapes,CLANCY,0,1,0,1,0,0,0,0,1,0,16000083
+diamond,airHockey,Nullscapes,COLT,0,2,1,1,0,0,0,0,1,0,16000001
+diamond,airHockey,Nullscapes,CORDELIUS,0,1,0,1,0,0,0,0,1,0,16000070
+diamond,airHockey,Nullscapes,DARRYL,0,1,1,0,0,0,0,0,1,1,16000018
+diamond,airHockey,Nullscapes,DYNAMIKE,0,2,1,1,0,0,0,0,2,1,16000009
+diamond,airHockey,Nullscapes,EDGAR,0,2,0,2,0,0,0,0,2,0,16000043
+diamond,airHockey,Nullscapes,EL PRIMO,0,2,1,1,0,0,0,0,1,0,16000010
+diamond,airHockey,Nullscapes,FANG,0,2,0,2,0,0,0,0,2,0,16000054
+diamond,airHockey,Nullscapes,FRANK,0,1,0,1,0,0,0,0,1,0,16000020
+diamond,airHockey,Nullscapes,GLOWY,0,1,1,0,0,0,1,1,0,0,16000101
 diamond,airHockey,Nullscapes,JAE-YONG,0,1,1,0,0,0,0,0,0,0,16000093
+diamond,airHockey,Nullscapes,JESSIE,0,1,0,1,0,0,0,0,1,0,16000007
+diamond,airHockey,Nullscapes,KENJI,0,1,1,0,0,0,0,0,1,1,16000085
+diamond,airHockey,Nullscapes,LEON,0,2,2,0,0,0,0,0,0,0,16000023
 diamond,airHockey,Nullscapes,MANDY,0,1,1,0,0,0,1,1,0,0,16000065
+diamond,airHockey,Nullscapes,MAX,0,1,0,1,0,0,0,0,1,0,16000032
 diamond,airHockey,Nullscapes,MEG,0,1,0,1,0,0,0,0,1,0,16000052
-diamond,airHockey,Nullscapes,SPIKE,0,1,0,1,0,0,0,0,1,0,16000005
+diamond,airHockey,Nullscapes,MELODIE,0,9,7,2,0,0,0,0,1,0,16000078
+diamond,airHockey,Nullscapes,MORTIS,0,2,1,1,0,0,0,0,1,0,16000011
+diamond,airHockey,Nullscapes,NITA,0,2,0,2,0,0,0,0,2,0,16000008
+diamond,airHockey,Nullscapes,NORI,0,1,1,0,0,0,0,0,0,0,16000107
+diamond,airHockey,Nullscapes,OTIS,0,1,0,1,0,0,0,0,1,0,16000059
+diamond,airHockey,Nullscapes,PEARL,0,1,0,1,0,0,0,0,1,0,16000072
+diamond,airHockey,Nullscapes,PIERCE,0,2,1,1,0,0,0,0,1,0,16000099
+diamond,airHockey,Nullscapes,POCO,0,1,1,0,0,0,0,0,0,0,16000013
+diamond,airHockey,Nullscapes,RICO,0,1,0,1,0,0,0,0,1,0,16000004
+diamond,airHockey,Nullscapes,RUBY,0,1,1,0,0,0,0,0,0,0,16000113
+diamond,airHockey,Nullscapes,SHADE,0,1,0,1,0,0,0,0,0,0,16000086
+diamond,airHockey,Nullscapes,SPIKE,0,2,0,2,0,0,0,0,2,0,16000005
 diamond,airHockey,Nullscapes,SQUEAK,0,1,1,0,0,0,0,0,0,0,16000047
 diamond,airHockey,Nullscapes,STU,0,1,1,0,0,0,0,0,0,0,16000045
+diamond,airHockey,Nullscapes,SURGE,0,6,6,0,0,0,6,6,0,0,16000038
+diamond,airHockey,Nullscapes,THUNDER FROGS,0,1,0,1,0,0,0,0,1,0,16000111
+diamond,airHockey,Nullscapes,TICK,0,1,0,1,0,0,0,0,1,0,16000022
 diamond,airHockey,Raging Ocean,*,27,0,0,0,0,0,0,0,0,0,
 diamond,airHockey,Raging Ocean,AMBER,0,1,1,0,0,0,0,0,0,0,16000040
 diamond,airHockey,Raging Ocean,ASH,0,1,1,0,0,0,0,0,0,0,16000051
@@ -3361,27 +3392,27 @@ diamond,knockout,Double Decker,SIRIUS,0,1,1,0,0,0,0,0,1,1,16000102
 diamond,knockout,Double Decker,SPIKE,0,1,0,1,0,0,0,0,1,0,16000005
 diamond,knockout,Double Decker,STU,0,1,1,0,0,0,0,0,1,1,16000045
 diamond,knockout,Double Decker,TICK,0,2,2,0,0,0,1,1,0,0,16000022
-diamond,knockout,Dry Run,*,54,0,0,0,0,0,0,0,0,0,
-diamond,knockout,Dry Run,8-BIT,0,3,1,2,0,0,0,0,2,0,16000027
+diamond,knockout,Dry Run,*,59,0,0,0,0,0,0,0,0,0,
+diamond,knockout,Dry Run,8-BIT,0,4,1,3,0,0,0,0,3,0,16000027
 diamond,knockout,Dry Run,AMBER,0,1,1,0,0,0,0,0,1,1,16000040
 diamond,knockout,Dry Run,BARLEY,0,3,0,3,0,0,0,0,3,0,16000006
 diamond,knockout,Dry Run,BERRY,0,1,1,0,0,0,0,0,0,0,16000082
 diamond,knockout,Dry Run,BIBI,0,5,1,4,0,0,0,0,4,1,16000026
-diamond,knockout,Dry Run,BO,0,1,0,1,0,0,0,0,1,0,16000014
+diamond,knockout,Dry Run,BO,0,2,1,1,0,0,0,0,2,1,16000014
 diamond,knockout,Dry Run,BOLT,0,1,1,0,0,0,0,0,0,0,16000106
-diamond,knockout,Dry Run,BROCK,0,15,6,9,0,0,6,6,9,0,16000003
+diamond,knockout,Dry Run,BROCK,0,16,6,10,0,0,6,6,10,0,16000003
 diamond,knockout,Dry Run,BUZZ,0,1,0,1,0,0,0,0,1,0,16000049
 diamond,knockout,Dry Run,BYRON,0,5,5,0,0,0,0,0,0,0,16000042
 diamond,knockout,Dry Run,CARL,0,1,0,1,0,0,0,0,1,0,16000025
 diamond,knockout,Dry Run,CHESTER,0,1,1,0,0,0,0,0,1,1,16000063
-diamond,knockout,Dry Run,COLETTE,0,3,0,3,0,0,0,0,3,0,16000039
-diamond,knockout,Dry Run,COLT,0,12,4,8,0,0,0,0,7,0,16000001
+diamond,knockout,Dry Run,COLETTE,0,4,0,4,0,0,0,0,4,0,16000039
+diamond,knockout,Dry Run,COLT,0,16,5,11,0,0,0,0,11,1,16000001
 diamond,knockout,Dry Run,CROW,0,7,2,5,0,0,0,0,7,2,16000012
 diamond,knockout,Dry Run,DYNAMIKE,0,5,3,2,0,0,1,0,2,1,16000009
-diamond,knockout,Dry Run,EDGAR,0,16,1,15,0,0,0,0,15,0,16000043
+diamond,knockout,Dry Run,EDGAR,0,18,2,16,0,0,0,0,17,1,16000043
 diamond,knockout,Dry Run,EL PRIMO,0,5,3,2,0,0,0,0,1,0,16000010
-diamond,knockout,Dry Run,EMZ,0,6,0,6,0,0,0,0,6,0,16000030
-diamond,knockout,Dry Run,FANG,0,2,1,1,0,0,0,0,1,0,16000054
+diamond,knockout,Dry Run,EMZ,0,7,0,7,0,0,0,0,7,0,16000030
+diamond,knockout,Dry Run,FANG,0,3,1,2,0,0,0,0,2,0,16000054
 diamond,knockout,Dry Run,FRANK,0,3,0,3,0,0,0,0,2,0,16000020
 diamond,knockout,Dry Run,GALE,0,1,0,1,0,0,0,0,1,0,16000035
 diamond,knockout,Dry Run,GIGI,0,2,0,2,0,0,0,0,2,0,16000100
@@ -3393,44 +3424,47 @@ diamond,knockout,Dry Run,GUS,0,1,1,0,0,0,0,0,0,0,16000061
 diamond,knockout,Dry Run,HANK,0,5,3,2,0,0,2,1,2,1,16000069
 diamond,knockout,Dry Run,JACKY,0,14,10,4,0,0,13,10,1,0,16000034
 diamond,knockout,Dry Run,JANET,0,24,19,5,0,0,0,0,0,0,16000057
-diamond,knockout,Dry Run,JESSIE,0,1,0,1,0,0,0,0,1,0,16000007
+diamond,knockout,Dry Run,JESSIE,0,2,1,1,0,0,0,0,1,0,16000007
 diamond,knockout,Dry Run,KENJI,0,4,2,2,0,0,0,0,3,1,16000085
 diamond,knockout,Dry Run,KIT,0,2,2,0,0,0,0,0,1,1,16000076
 diamond,knockout,Dry Run,LARRY & LAWRIE,0,1,0,1,0,0,0,0,1,0,16000077
 diamond,knockout,Dry Run,LEON,0,2,0,2,0,0,0,0,2,0,16000023
 diamond,knockout,Dry Run,LILY,0,1,1,0,0,0,0,0,0,0,16000081
+diamond,knockout,Dry Run,LOLA,0,1,1,0,0,0,0,0,0,0,16000053
 diamond,knockout,Dry Run,LOU,0,1,0,1,0,0,0,0,1,0,16000041
 diamond,knockout,Dry Run,MANDY,0,34,26,8,0,0,20,19,11,5,16000065
 diamond,knockout,Dry Run,MAX,0,1,0,1,0,0,0,0,1,0,16000032
 diamond,knockout,Dry Run,MEG,0,2,1,1,0,0,0,0,1,0,16000052
-diamond,knockout,Dry Run,MINA,0,2,0,2,0,0,0,0,1,0,16000097
+diamond,knockout,Dry Run,MINA,0,3,1,2,0,0,0,0,1,0,16000097
 diamond,knockout,Dry Run,MORTIS,0,3,0,3,0,0,0,0,3,0,16000011
 diamond,knockout,Dry Run,MR. P,0,8,6,2,0,0,6,5,2,1,16000031
 diamond,knockout,Dry Run,NAJIA,0,1,0,1,0,0,0,0,1,0,16000103
 diamond,knockout,Dry Run,NITA,0,4,0,4,0,0,0,0,4,0,16000008
 diamond,knockout,Dry Run,NORI,0,5,2,3,0,0,0,0,2,0,16000107
-diamond,knockout,Dry Run,OTIS,0,1,1,0,0,0,0,0,0,0,16000059
+diamond,knockout,Dry Run,OTIS,0,3,2,1,0,0,0,0,0,0,16000059
 diamond,knockout,Dry Run,PEARL,0,13,13,0,0,0,0,0,1,1,16000072
 diamond,knockout,Dry Run,PENNY,0,1,0,1,0,0,0,0,0,0,16000019
 diamond,knockout,Dry Run,PIERCE,0,3,1,2,0,0,0,0,3,1,16000099
 diamond,knockout,Dry Run,PIPER,0,16,8,8,0,0,0,0,10,2,16000015
 diamond,knockout,Dry Run,POCO,0,1,0,1,0,0,0,0,1,0,16000013
-diamond,knockout,Dry Run,RICO,0,8,1,7,0,0,1,0,5,0,16000004
+diamond,knockout,Dry Run,REY,0,5,4,1,0,0,5,4,0,0,16000112
+diamond,knockout,Dry Run,RICO,0,9,1,8,0,0,1,0,6,0,16000004
+diamond,knockout,Dry Run,RUBY,0,1,1,0,0,0,0,0,0,0,16000113
 diamond,knockout,Dry Run,RUFFS,0,2,0,2,0,0,1,0,0,0,16000044
 diamond,knockout,Dry Run,SHADE,0,1,1,0,0,0,0,0,0,0,16000086
 diamond,knockout,Dry Run,SHELLY,0,6,3,3,0,0,0,0,3,0,16000000
 diamond,knockout,Dry Run,SIRIUS,0,3,3,0,0,0,0,0,1,1,16000102
-diamond,knockout,Dry Run,SPIKE,0,4,3,1,0,0,0,0,1,0,16000005
+diamond,knockout,Dry Run,SPIKE,0,5,3,2,0,0,0,0,2,0,16000005
 diamond,knockout,Dry Run,SQUEAK,0,6,4,2,0,0,0,0,6,4,16000047
-diamond,knockout,Dry Run,STARR NOVA,0,1,1,0,0,0,0,0,0,0,16000105
+diamond,knockout,Dry Run,STARR NOVA,0,2,2,0,0,0,0,0,0,0,16000105
 diamond,knockout,Dry Run,STU,0,1,0,1,0,0,0,0,1,0,16000045
-diamond,knockout,Dry Run,SURGE,0,7,3,4,0,0,0,0,3,0,16000038
+diamond,knockout,Dry Run,SURGE,0,8,3,5,0,0,0,0,4,0,16000038
 diamond,knockout,Dry Run,TARA,0,2,0,2,0,0,0,0,2,0,16000017
 diamond,knockout,Dry Run,THUNDER FROGS,0,10,7,3,0,0,0,0,5,3,16000111
 diamond,knockout,Dry Run,TICK,0,6,2,4,0,0,0,0,4,1,16000022
 diamond,knockout,Dry Run,WENDY,0,4,3,1,0,0,3,2,1,1,16000108
 diamond,knockout,Dry Run,WILLOW,0,2,1,1,0,0,0,0,1,0,16000067
-diamond,knockout,Dry Run,ZIGGY,0,3,1,2,0,0,0,0,2,1,16000098
+diamond,knockout,Dry Run,ZIGGY,0,6,3,3,0,0,0,0,2,1,16000098
 diamond,knockout,Flaring Phoenix,*,47,0,0,0,0,0,0,0,0,0,
 diamond,knockout,Flaring Phoenix,8-BIT,0,3,2,1,0,2,0,0,0,0,16000027
 diamond,knockout,Flaring Phoenix,ALLI,0,1,1,0,0,2,0,0,1,1,16000095
@@ -7801,7 +7835,7 @@ mythic,airHockey,Net Presence,SHADE,0,1,1,0,0,0,0,0,0,0,16000086
 mythic,airHockey,Net Presence,SPIKE,0,3,1,2,0,0,0,0,2,0,16000005
 mythic,airHockey,Net Presence,SURGE,0,4,3,1,0,0,3,3,1,0,16000038
 mythic,airHockey,Net Presence,TARA,0,1,0,1,0,0,0,0,1,0,16000017
-mythic,airHockey,Nullscapes,*,11,0,0,0,0,0,0,0,0,0,
+mythic,airHockey,Nullscapes,*,12,0,0,0,0,0,0,0,0,0,
 mythic,airHockey,Nullscapes,8-BIT,0,1,0,1,0,0,0,0,1,0,16000027
 mythic,airHockey,Nullscapes,AMBER,0,2,1,1,0,0,1,0,0,0,16000040
 mythic,airHockey,Nullscapes,ANGELO,0,1,0,1,0,0,0,0,0,0,16000079
@@ -7810,14 +7844,16 @@ mythic,airHockey,Nullscapes,BIBI,0,3,2,1,0,0,0,0,3,2,16000026
 mythic,airHockey,Nullscapes,BO,0,1,1,0,0,0,0,0,1,1,16000014
 mythic,airHockey,Nullscapes,BROCK,0,1,0,1,0,0,0,0,1,0,16000003
 mythic,airHockey,Nullscapes,BULL,0,2,0,2,0,0,0,0,1,0,16000002
+mythic,airHockey,Nullscapes,BYRON,0,1,1,0,0,0,0,0,1,1,16000042
 mythic,airHockey,Nullscapes,CARL,0,1,1,0,0,0,0,0,0,0,16000025
 mythic,airHockey,Nullscapes,COLT,0,3,1,2,0,0,0,0,3,1,16000001
 mythic,airHockey,Nullscapes,COSMO,0,1,1,0,0,0,0,0,0,0,16000109
 mythic,airHockey,Nullscapes,DARRYL,0,1,0,1,0,0,0,0,1,0,16000018
+mythic,airHockey,Nullscapes,DOUG,0,1,0,1,0,0,0,0,0,0,16000071
 mythic,airHockey,Nullscapes,DYNAMIKE,0,2,0,2,0,0,0,0,1,0,16000009
 mythic,airHockey,Nullscapes,EDGAR,0,3,0,3,0,0,0,0,1,0,16000043
 mythic,airHockey,Nullscapes,EL PRIMO,0,2,1,1,0,0,0,0,2,1,16000010
-mythic,airHockey,Nullscapes,EMZ,0,2,1,1,0,0,0,0,1,0,16000030
+mythic,airHockey,Nullscapes,EMZ,0,3,1,2,0,0,0,0,1,0,16000030
 mythic,airHockey,Nullscapes,FANG,0,1,0,1,0,0,0,0,0,0,16000054
 mythic,airHockey,Nullscapes,FRANK,0,1,1,0,0,0,0,0,1,1,16000020
 mythic,airHockey,Nullscapes,GIGI,0,1,0,1,0,0,0,0,0,0,16000100
@@ -7829,11 +7865,11 @@ mythic,airHockey,Nullscapes,KENJI,0,2,1,1,0,0,0,0,2,1,16000085
 mythic,airHockey,Nullscapes,KIT,0,2,1,1,0,0,0,0,1,0,16000076
 mythic,airHockey,Nullscapes,LEON,0,3,1,2,0,0,0,0,2,0,16000023
 mythic,airHockey,Nullscapes,LUMI,0,2,1,1,0,0,2,1,0,0,16000091
-mythic,airHockey,Nullscapes,MAISIE,0,3,2,1,0,0,3,2,0,0,16000068
+mythic,airHockey,Nullscapes,MAISIE,0,4,2,2,0,0,4,2,0,0,16000068
 mythic,airHockey,Nullscapes,MANDY,0,4,3,1,0,0,0,0,1,1,16000065
 mythic,airHockey,Nullscapes,MEG,0,1,0,1,0,0,0,0,1,0,16000052
 mythic,airHockey,Nullscapes,MELODIE,0,1,1,0,0,0,0,0,0,0,16000078
-mythic,airHockey,Nullscapes,MORTIS,0,1,0,1,0,0,0,0,1,0,16000011
+mythic,airHockey,Nullscapes,MORTIS,0,2,1,1,0,0,0,0,2,1,16000011
 mythic,airHockey,Nullscapes,NITA,0,1,0,1,0,0,0,0,1,0,16000008
 mythic,airHockey,Nullscapes,NORI,0,1,1,0,0,0,0,0,1,1,16000107
 mythic,airHockey,Nullscapes,PIERCE,0,1,1,0,0,0,0,0,1,1,16000099
@@ -7841,7 +7877,7 @@ mythic,airHockey,Nullscapes,POCO,0,1,1,0,0,0,0,0,0,0,16000013
 mythic,airHockey,Nullscapes,RICO,0,2,2,0,0,0,0,0,1,1,16000004
 mythic,airHockey,Nullscapes,SHADE,0,1,1,0,0,0,0,0,0,0,16000086
 mythic,airHockey,Nullscapes,SPROUT,0,1,1,0,0,0,0,0,0,0,16000037
-mythic,airHockey,Nullscapes,SQUEAK,0,2,0,2,0,0,1,0,1,0,16000047
+mythic,airHockey,Nullscapes,SQUEAK,0,3,1,2,0,0,1,0,2,1,16000047
 mythic,airHockey,Nullscapes,SURGE,0,1,0,1,0,0,0,0,1,0,16000038
 mythic,airHockey,Raging Ocean,*,15,0,0,0,0,0,0,0,0,0,
 mythic,airHockey,Raging Ocean,AMBER,0,2,2,0,0,0,0,0,2,2,16000040
@@ -8018,45 +8054,56 @@ mythic,basketBrawl,Ball Hog,SURGE,0,2,0,2,0,0,0,0,2,0,16000038
 mythic,basketBrawl,Ball Hog,TARA,0,2,1,1,0,0,0,0,2,1,16000017
 mythic,basketBrawl,Ball Hog,THUNDER FROGS,0,4,3,1,0,0,0,0,2,1,16000111
 mythic,basketBrawl,Ball Hog,ZIGGY,0,1,0,1,0,0,0,0,0,0,16000098
-mythic,basketBrawl,Pocket Pass,*,11,0,0,0,0,0,0,0,0,0,
+mythic,basketBrawl,Pocket Pass,*,20,0,0,0,0,0,0,0,0,0,
 mythic,basketBrawl,Pocket Pass,8-BIT,0,2,1,0,1,0,0,0,0,0,16000027
 mythic,basketBrawl,Pocket Pass,BELLE,0,1,0,1,0,0,0,0,1,0,16000046
+mythic,basketBrawl,Pocket Pass,BERRY,0,6,6,0,0,0,0,0,0,0,16000082
 mythic,basketBrawl,Pocket Pass,BIBI,0,6,2,1,3,0,5,2,1,0,16000026
 mythic,basketBrawl,Pocket Pass,BROCK,0,2,2,0,0,0,0,0,0,0,16000003
-mythic,basketBrawl,Pocket Pass,BULL,0,1,0,0,1,0,0,0,0,0,16000002
+mythic,basketBrawl,Pocket Pass,BULL,0,3,0,2,1,0,0,0,2,0,16000002
 mythic,basketBrawl,Pocket Pass,CHARLIE,0,1,1,0,0,0,0,0,0,0,16000074
 mythic,basketBrawl,Pocket Pass,CLANCY,0,1,1,0,0,0,0,0,0,0,16000083
-mythic,basketBrawl,Pocket Pass,COLETTE,0,1,0,1,0,0,0,0,1,0,16000039
+mythic,basketBrawl,Pocket Pass,COLETTE,0,2,0,2,0,0,0,0,2,0,16000039
 mythic,basketBrawl,Pocket Pass,CROW,0,1,0,1,0,0,0,0,1,0,16000012
 mythic,basketBrawl,Pocket Pass,DOUG,0,1,1,0,0,0,0,0,1,1,16000071
-mythic,basketBrawl,Pocket Pass,DYNAMIKE,0,2,0,1,1,0,0,0,1,0,16000009
+mythic,basketBrawl,Pocket Pass,DYNAMIKE,0,3,0,2,1,0,0,0,2,0,16000009
 mythic,basketBrawl,Pocket Pass,EDGAR,0,2,0,1,1,0,0,0,2,0,16000043
-mythic,basketBrawl,Pocket Pass,EL PRIMO,0,1,1,0,0,0,1,1,0,0,16000010
-mythic,basketBrawl,Pocket Pass,EMZ,0,3,1,2,0,0,0,0,2,0,16000030
-mythic,basketBrawl,Pocket Pass,FANG,0,2,0,1,1,0,0,0,2,0,16000054
+mythic,basketBrawl,Pocket Pass,EL PRIMO,0,2,1,1,0,0,1,1,1,0,16000010
+mythic,basketBrawl,Pocket Pass,EMZ,0,4,1,3,0,0,0,0,3,0,16000030
+mythic,basketBrawl,Pocket Pass,FANG,0,13,8,4,1,0,0,0,5,0,16000054
+mythic,basketBrawl,Pocket Pass,FINX,0,1,0,1,0,0,0,0,1,0,16000092
 mythic,basketBrawl,Pocket Pass,FRANK,0,3,2,1,0,0,0,0,2,1,16000020
+mythic,basketBrawl,Pocket Pass,GALE,0,1,0,1,0,0,0,0,1,0,16000035
 mythic,basketBrawl,Pocket Pass,GENE,0,5,3,2,0,0,5,3,0,0,16000021
-mythic,basketBrawl,Pocket Pass,GRIFF,0,3,0,2,1,0,0,0,2,0,16000050
-mythic,basketBrawl,Pocket Pass,JACKY,0,2,2,0,0,0,0,0,2,2,16000034
+mythic,basketBrawl,Pocket Pass,GIGI,0,2,1,1,0,0,0,0,1,0,16000100
+mythic,basketBrawl,Pocket Pass,GRIFF,0,5,0,4,1,0,0,0,4,0,16000050
+mythic,basketBrawl,Pocket Pass,JACKY,0,3,2,1,0,0,0,0,3,2,16000034
 mythic,basketBrawl,Pocket Pass,JUJU,0,1,1,0,0,0,0,0,0,0,16000087
-mythic,basketBrawl,Pocket Pass,KENJI,0,1,1,0,0,0,0,0,0,0,16000085
+mythic,basketBrawl,Pocket Pass,KAZE,0,1,0,1,0,0,0,0,1,0,16000094
+mythic,basketBrawl,Pocket Pass,KENJI,0,2,2,0,0,0,0,0,0,0,16000085
 mythic,basketBrawl,Pocket Pass,LEON,0,3,1,2,0,0,0,0,0,0,16000023
+mythic,basketBrawl,Pocket Pass,LOLA,0,1,0,1,0,0,0,0,1,0,16000053
+mythic,basketBrawl,Pocket Pass,LOU,0,1,0,1,0,0,0,0,1,0,16000041
 mythic,basketBrawl,Pocket Pass,LUMI,0,1,1,0,0,0,0,0,1,1,16000091
+mythic,basketBrawl,Pocket Pass,MAISIE,0,9,9,0,0,0,9,9,0,0,16000068
 mythic,basketBrawl,Pocket Pass,MANDY,0,1,0,0,1,0,0,0,1,0,16000065
 mythic,basketBrawl,Pocket Pass,MEG,0,1,0,1,0,0,0,0,1,0,16000052
-mythic,basketBrawl,Pocket Pass,MELODIE,0,1,0,1,0,0,0,0,1,0,16000078
-mythic,basketBrawl,Pocket Pass,MORTIS,0,2,1,0,1,0,0,0,2,1,16000011
+mythic,basketBrawl,Pocket Pass,MELODIE,0,2,0,2,0,0,0,0,2,0,16000078
+mythic,basketBrawl,Pocket Pass,MORTIS,0,4,1,2,1,0,0,0,4,1,16000011
 mythic,basketBrawl,Pocket Pass,OTIS,0,1,1,0,0,0,0,0,0,0,16000059
 mythic,basketBrawl,Pocket Pass,POCO,0,3,0,3,0,0,0,0,2,0,16000013
 mythic,basketBrawl,Pocket Pass,RICO,0,1,1,0,0,0,0,0,1,1,16000004
 mythic,basketBrawl,Pocket Pass,ROSA,0,1,0,1,0,0,0,0,1,0,16000024
+mythic,basketBrawl,Pocket Pass,RUBY,0,1,1,0,0,0,0,0,0,0,16000113
 mythic,basketBrawl,Pocket Pass,SHADE,0,1,0,1,0,0,0,0,1,0,16000086
 mythic,basketBrawl,Pocket Pass,SHELLY,0,2,0,2,0,0,0,0,1,0,16000000
+mythic,basketBrawl,Pocket Pass,SQUEAK,0,2,1,1,0,0,0,0,1,0,16000047
 mythic,basketBrawl,Pocket Pass,STARR NOVA,0,1,1,0,0,0,0,0,1,1,16000105
 mythic,basketBrawl,Pocket Pass,SURGE,0,2,0,2,0,0,0,0,1,0,16000038
-mythic,basketBrawl,Pocket Pass,TARA,0,1,0,0,1,0,0,0,0,0,16000017
-mythic,basketBrawl,Pocket Pass,THUNDER FROGS,0,1,1,0,0,0,0,0,0,0,16000111
+mythic,basketBrawl,Pocket Pass,TARA,0,2,0,1,1,0,0,0,1,0,16000017
+mythic,basketBrawl,Pocket Pass,THUNDER FROGS,0,4,1,3,0,0,0,0,3,0,16000111
 mythic,basketBrawl,Pocket Pass,TICK,0,1,1,0,0,0,0,0,1,1,16000022
+mythic,basketBrawl,Pocket Pass,VINCE,0,1,0,1,0,0,0,0,1,0,16000110
 mythic,basketBrawl,Triple-Double,*,23,0,0,0,0,0,0,0,0,0,
 mythic,basketBrawl,Triple-Double,8-BIT,0,2,1,1,0,0,0,0,1,0,16000027
 mythic,basketBrawl,Triple-Double,AMBER,0,2,1,1,0,0,0,0,1,1,16000040
@@ -8258,7 +8305,7 @@ mythic,bounty,Brace for Impact,SPIKE,0,1,1,0,0,0,0,0,1,1,16000005
 mythic,bounty,Brace for Impact,STU,0,3,2,1,0,0,2,1,1,1,16000045
 mythic,bounty,Brace for Impact,SURGE,0,1,1,0,0,0,0,0,0,0,16000038
 mythic,bounty,Brace for Impact,VINCE,0,1,0,1,0,0,0,0,0,0,16000110
-mythic,bounty,Dry Season,*,187,0,0,0,0,0,0,0,0,0,
+mythic,bounty,Dry Season,*,191,0,0,0,0,0,0,0,0,0,
 mythic,bounty,Dry Season,8-BIT,0,3,2,1,0,2,0,0,3,2,16000027
 mythic,bounty,Dry Season,AMBER,0,14,5,9,0,14,2,0,11,4,16000040
 mythic,bounty,Dry Season,ANGELO,0,2,0,2,0,0,0,0,2,0,16000079
@@ -8267,10 +8314,10 @@ mythic,bounty,Dry Season,BEA,0,10,9,1,0,11,2,2,3,2,16000029
 mythic,bounty,Dry Season,BELLE,0,13,9,4,0,2,2,2,9,6,16000046
 mythic,bounty,Dry Season,BERRY,0,0,0,0,0,3,0,0,0,0,16000082
 mythic,bounty,Dry Season,BIBI,0,5,4,1,0,3,0,0,4,3,16000026
-mythic,bounty,Dry Season,BO,0,25,6,19,0,20,0,0,13,2,16000014
+mythic,bounty,Dry Season,BO,0,29,9,20,0,20,0,0,16,4,16000014
 mythic,bounty,Dry Season,BOLT,0,2,0,2,0,0,0,0,0,0,16000106
 mythic,bounty,Dry Season,BONNIE,0,8,5,3,0,7,0,0,5,3,16000058
-mythic,bounty,Dry Season,BROCK,0,100,56,44,0,59,29,20,36,20,16000003
+mythic,bounty,Dry Season,BROCK,0,101,57,44,0,62,29,20,36,20,16000003
 mythic,bounty,Dry Season,BULL,0,2,2,0,0,2,0,0,0,0,16000002
 mythic,bounty,Dry Season,BUZZ,0,3,2,1,0,1,0,0,3,2,16000049
 mythic,bounty,Dry Season,BYRON,0,45,22,23,0,11,6,3,29,13,16000042
@@ -8287,7 +8334,7 @@ mythic,bounty,Dry Season,DARRYL,0,3,1,2,0,0,0,0,3,1,16000018
 mythic,bounty,Dry Season,DOUG,0,2,2,0,0,0,0,0,0,0,16000071
 mythic,bounty,Dry Season,DRACO,0,0,0,0,0,3,0,0,0,0,16000080
 mythic,bounty,Dry Season,DYNAMIKE,0,8,2,6,0,2,0,0,7,2,16000009
-mythic,bounty,Dry Season,EDGAR,0,46,30,16,0,120,12,7,16,8,16000043
+mythic,bounty,Dry Season,EDGAR,0,46,30,16,0,123,12,7,16,8,16000043
 mythic,bounty,Dry Season,EL PRIMO,0,2,0,2,0,0,0,0,2,0,16000010
 mythic,bounty,Dry Season,EMZ,0,7,3,4,0,15,0,0,2,0,16000030
 mythic,bounty,Dry Season,EVE,0,2,0,2,0,5,0,0,2,0,16000056
@@ -8297,10 +8344,10 @@ mythic,bounty,Dry Season,GALE,0,0,0,0,0,2,0,0,0,0,16000035
 mythic,bounty,Dry Season,GENE,0,8,4,4,0,7,3,2,5,2,16000021
 mythic,bounty,Dry Season,GIGI,0,4,0,4,0,12,0,0,4,0,16000100
 mythic,bounty,Dry Season,GLOWY,0,1,0,1,0,3,1,0,0,0,16000101
-mythic,bounty,Dry Season,GRAY,0,31,13,18,0,5,3,1,22,8,16000064
-mythic,bounty,Dry Season,GRIFF,0,10,7,3,0,15,2,2,7,4,16000050
+mythic,bounty,Dry Season,GRAY,0,34,15,19,0,5,3,1,25,10,16000064
+mythic,bounty,Dry Season,GRIFF,0,11,7,4,0,15,2,2,8,4,16000050
 mythic,bounty,Dry Season,GROM,0,16,8,8,0,8,0,0,8,3,16000048
-mythic,bounty,Dry Season,GUS,0,24,13,11,0,6,2,2,19,8,16000061
+mythic,bounty,Dry Season,GUS,0,26,14,12,0,6,3,3,20,8,16000061
 mythic,bounty,Dry Season,JANET,0,7,5,2,0,2,1,1,4,2,16000057
 mythic,bounty,Dry Season,JESSIE,0,1,0,1,0,2,0,0,1,0,16000007
 mythic,bounty,Dry Season,JUJU,0,1,1,0,0,5,0,0,0,0,16000087
@@ -8312,7 +8359,7 @@ mythic,bounty,Dry Season,LOLA,0,0,0,0,0,3,0,0,0,0,16000053
 mythic,bounty,Dry Season,LOU,0,6,2,4,0,0,0,0,4,0,16000041
 mythic,bounty,Dry Season,LUMI,0,3,0,3,0,2,0,0,3,0,16000091
 mythic,bounty,Dry Season,MAISIE,0,2,2,0,0,0,2,2,0,0,16000068
-mythic,bounty,Dry Season,MANDY,0,62,32,30,0,91,19,10,29,13,16000065
+mythic,bounty,Dry Season,MANDY,0,62,32,30,0,94,19,10,29,13,16000065
 mythic,bounty,Dry Season,MAX,0,23,7,16,0,5,2,0,10,0,16000032
 mythic,bounty,Dry Season,MEEPLE,0,3,0,3,0,9,1,0,2,0,16000089
 mythic,bounty,Dry Season,MEG,0,1,0,1,0,0,0,0,1,0,16000052
@@ -8320,16 +8367,16 @@ mythic,bounty,Dry Season,MELODIE,0,7,1,6,0,2,0,0,4,0,16000078
 mythic,bounty,Dry Season,MICO,0,9,5,4,0,28,3,1,6,4,16000075
 mythic,bounty,Dry Season,MINA,0,10,3,7,0,7,0,0,10,3,16000097
 mythic,bounty,Dry Season,MORTIS,0,25,13,12,0,41,1,0,22,12,16000011
-mythic,bounty,Dry Season,MR. P,0,47,30,17,0,41,18,11,7,3,16000031
+mythic,bounty,Dry Season,MR. P,0,50,31,19,0,41,18,11,7,3,16000031
 mythic,bounty,Dry Season,NAJIA,0,13,10,3,0,30,6,6,6,4,16000103
-mythic,bounty,Dry Season,NANI,0,19,11,8,0,11,2,2,9,3,16000036
-mythic,bounty,Dry Season,NORI,0,19,2,17,0,27,6,2,11,0,16000107
+mythic,bounty,Dry Season,NANI,0,22,12,10,0,11,5,3,9,3,16000036
+mythic,bounty,Dry Season,NORI,0,20,2,18,0,27,6,2,12,0,16000107
 mythic,bounty,Dry Season,OTIS,0,4,4,0,0,5,2,2,0,0,16000059
 mythic,bounty,Dry Season,PAM,0,0,0,0,0,2,0,0,0,0,16000016
 mythic,bounty,Dry Season,PEARL,0,35,22,13,0,2,17,11,11,6,16000072
 mythic,bounty,Dry Season,PENNY,0,7,3,4,0,4,0,0,0,0,16000019
 mythic,bounty,Dry Season,PIERCE,0,24,9,15,0,9,1,1,17,5,16000099
-mythic,bounty,Dry Season,PIPER,0,51,22,29,0,71,4,2,26,9,16000015
+mythic,bounty,Dry Season,PIPER,0,51,22,29,0,74,4,2,26,9,16000015
 mythic,bounty,Dry Season,R-T,0,3,2,1,0,0,3,2,0,0,16000066
 mythic,bounty,Dry Season,REY,0,10,9,1,0,0,5,5,3,3,16000112
 mythic,bounty,Dry Season,RICO,0,10,2,8,0,13,0,0,8,2,16000004
@@ -8338,14 +8385,14 @@ mythic,bounty,Dry Season,SANDY,0,4,1,3,0,0,0,0,4,1,16000028
 mythic,bounty,Dry Season,SHADE,0,0,0,0,0,8,0,0,0,0,16000086
 mythic,bounty,Dry Season,SHELLY,0,0,0,0,0,3,0,0,0,0,16000000
 mythic,bounty,Dry Season,SIRIUS,0,2,0,2,0,2,0,0,2,0,16000102
-mythic,bounty,Dry Season,SPIKE,0,38,20,18,0,5,8,6,13,6,16000005
+mythic,bounty,Dry Season,SPIKE,0,41,21,20,0,5,8,6,13,6,16000005
 mythic,bounty,Dry Season,SPROUT,0,3,0,3,0,5,0,0,0,0,16000037
-mythic,bounty,Dry Season,SQUEAK,0,39,14,25,0,14,7,1,13,1,16000047
+mythic,bounty,Dry Season,SQUEAK,0,42,16,26,0,14,7,1,16,3,16000047
 mythic,bounty,Dry Season,STARR NOVA,0,2,1,1,0,0,1,0,0,0,16000105
 mythic,bounty,Dry Season,STU,0,7,6,1,0,4,0,0,6,5,16000045
 mythic,bounty,Dry Season,SURGE,0,7,5,2,0,9,4,2,1,1,16000038
 mythic,bounty,Dry Season,TARA,0,2,2,0,0,0,0,0,2,2,16000017
-mythic,bounty,Dry Season,THUNDER FROGS,0,18,13,5,0,49,9,5,6,6,16000111
+mythic,bounty,Dry Season,THUNDER FROGS,0,18,13,5,0,55,9,5,6,6,16000111
 mythic,bounty,Dry Season,TICK,0,25,14,11,0,63,3,2,18,8,16000022
 mythic,bounty,Dry Season,VINCE,0,23,14,9,0,15,16,11,5,3,16000110
 mythic,bounty,Dry Season,WENDY,0,1,0,1,0,3,0,0,1,0,16000108
@@ -8396,17 +8443,17 @@ mythic,bounty,Eye of the Beholder,STU,0,1,1,0,0,0,0,0,0,0,16000045
 mythic,bounty,Eye of the Beholder,THUNDER FROGS,0,2,2,0,0,0,0,0,0,0,16000111
 mythic,bounty,Eye of the Beholder,TICK,0,2,0,2,0,0,0,0,2,0,16000022
 mythic,bounty,Eye of the Beholder,VINCE,0,2,1,1,0,0,0,0,1,0,16000110
-mythic,bounty,Hideout,*,173,0,0,0,0,0,0,0,0,0,
+mythic,bounty,Hideout,*,180,0,0,0,0,0,0,0,0,0,
 mythic,bounty,Hideout,ALLI,0,10,5,5,0,3,0,0,3,1,16000095
-mythic,bounty,Hideout,AMBER,0,3,2,1,0,11,2,2,1,0,16000040
+mythic,bounty,Hideout,AMBER,0,6,4,2,0,11,2,2,4,2,16000040
 mythic,bounty,Hideout,ANGELO,0,11,5,6,0,6,0,0,5,1,16000079
 mythic,bounty,Hideout,BEA,0,21,10,11,0,7,0,0,11,4,16000029
-mythic,bounty,Hideout,BELLE,0,20,10,10,0,8,5,2,11,5,16000046
+mythic,bounty,Hideout,BELLE,0,23,11,12,0,8,5,2,11,5,16000046
 mythic,bounty,Hideout,BERRY,0,0,0,0,0,2,0,0,0,0,16000082
 mythic,bounty,Hideout,BO,0,17,13,4,0,8,0,0,11,7,16000014
 mythic,bounty,Hideout,BOLT,0,8,3,5,0,2,3,0,5,3,16000106
 mythic,bounty,Hideout,BONNIE,0,9,5,4,0,2,0,0,9,5,16000058
-mythic,bounty,Hideout,BROCK,0,87,48,39,0,68,19,10,42,22,16000003
+mythic,bounty,Hideout,BROCK,0,90,49,41,0,72,19,10,42,22,16000003
 mythic,bounty,Hideout,BUSTER,0,0,0,0,0,7,0,0,0,0,16000062
 mythic,bounty,Hideout,BUZZ,0,5,4,1,0,0,0,0,0,0,16000049
 mythic,bounty,Hideout,BYRON,0,32,13,19,0,10,0,0,23,10,16000042
@@ -8422,7 +8469,7 @@ mythic,bounty,Hideout,DARRYL,0,3,1,2,0,0,0,0,0,0,16000018
 mythic,bounty,Hideout,DOUG,0,2,0,2,0,0,0,0,0,0,16000071
 mythic,bounty,Hideout,DRACO,0,1,1,0,0,0,0,0,1,1,16000080
 mythic,bounty,Hideout,DYNAMIKE,0,10,2,8,0,13,0,0,6,1,16000009
-mythic,bounty,Hideout,EDGAR,0,39,24,15,0,92,0,0,16,10,16000043
+mythic,bounty,Hideout,EDGAR,0,39,24,15,0,97,0,0,16,10,16000043
 mythic,bounty,Hideout,EL PRIMO,0,2,0,2,0,0,0,0,1,0,16000010
 mythic,bounty,Hideout,EMZ,0,4,1,3,0,0,0,0,4,1,16000030
 mythic,bounty,Hideout,FANG,0,7,6,1,0,7,2,2,2,2,16000054
@@ -8431,7 +8478,7 @@ mythic,bounty,Hideout,GALE,0,2,0,2,0,0,0,0,2,0,16000035
 mythic,bounty,Hideout,GENE,0,8,4,4,0,0,0,0,4,4,16000021
 mythic,bounty,Hideout,GIGI,0,5,0,5,0,9,0,0,3,0,16000100
 mythic,bounty,Hideout,GLOWY,0,1,0,1,0,2,0,0,1,0,16000101
-mythic,bounty,Hideout,GRAY,0,11,6,5,0,8,6,4,0,0,16000064
+mythic,bounty,Hideout,GRAY,0,11,6,5,0,10,6,4,0,0,16000064
 mythic,bounty,Hideout,GRIFF,0,12,7,5,0,0,0,0,8,4,16000050
 mythic,bounty,Hideout,GROM,0,12,5,7,0,17,2,0,7,2,16000048
 mythic,bounty,Hideout,GUS,0,26,14,12,0,11,0,0,17,9,16000061
@@ -8444,29 +8491,29 @@ mythic,bounty,Hideout,JUJU,0,0,0,0,0,2,0,0,0,0,16000087
 mythic,bounty,Hideout,KAZE,0,0,0,0,0,2,0,0,0,0,16000094
 mythic,bounty,Hideout,KENJI,0,3,1,2,0,0,0,0,3,1,16000085
 mythic,bounty,Hideout,KIT,0,8,3,5,0,7,0,0,4,1,16000076
-mythic,bounty,Hideout,LEON,0,37,21,16,0,14,8,5,15,10,16000023
+mythic,bounty,Hideout,LEON,0,41,23,18,0,14,10,7,17,10,16000023
 mythic,bounty,Hideout,LILY,0,14,1,13,0,4,5,1,6,0,16000081
 mythic,bounty,Hideout,LOLA,0,1,0,1,0,0,0,0,1,0,16000053
 mythic,bounty,Hideout,LOU,0,0,0,0,0,4,0,0,0,0,16000041
 mythic,bounty,Hideout,MAISIE,0,0,0,0,0,2,0,0,0,0,16000068
-mythic,bounty,Hideout,MANDY,0,52,26,26,0,78,27,13,16,7,16000065
+mythic,bounty,Hideout,MANDY,0,56,30,26,0,81,31,17,16,7,16000065
 mythic,bounty,Hideout,MAX,0,14,11,3,0,17,3,1,10,9,16000032
 mythic,bounty,Hideout,MEEPLE,0,1,1,0,0,0,0,0,1,1,16000089
 mythic,bounty,Hideout,MELODIE,0,10,5,5,0,6,0,0,5,3,16000078
 mythic,bounty,Hideout,MICO,0,10,0,10,0,31,0,0,8,0,16000075
 mythic,bounty,Hideout,MINA,0,5,2,3,0,8,0,0,5,2,16000097
-mythic,bounty,Hideout,MORTIS,0,21,14,7,0,29,6,2,11,8,16000011
-mythic,bounty,Hideout,MR. P,0,28,21,7,0,38,10,9,15,9,16000031
-mythic,bounty,Hideout,NAJIA,0,20,11,9,0,27,6,4,10,5,16000103
-mythic,bounty,Hideout,NANI,0,33,14,19,0,21,5,5,19,8,16000036
-mythic,bounty,Hideout,NORI,0,13,4,9,0,21,8,2,0,0,16000107
+mythic,bounty,Hideout,MORTIS,0,21,14,7,0,31,6,2,11,8,16000011
+mythic,bounty,Hideout,MR. P,0,33,25,8,0,38,10,9,18,11,16000031
+mythic,bounty,Hideout,NAJIA,0,20,11,9,0,30,6,4,10,5,16000103
+mythic,bounty,Hideout,NANI,0,35,14,21,0,21,5,5,21,8,16000036
+mythic,bounty,Hideout,NORI,0,13,4,9,0,23,8,2,0,0,16000107
 mythic,bounty,Hideout,OTIS,0,3,2,1,0,0,0,0,1,0,16000059
-mythic,bounty,Hideout,PEARL,0,14,8,6,0,2,7,3,2,2,16000072
+mythic,bounty,Hideout,PEARL,0,18,12,6,0,2,11,7,2,2,16000072
 mythic,bounty,Hideout,PENNY,0,2,0,2,0,0,0,0,0,0,16000019
-mythic,bounty,Hideout,PIERCE,0,26,9,17,0,22,8,3,11,2,16000099
-mythic,bounty,Hideout,PIPER,0,73,29,44,0,63,11,2,35,18,16000015
+mythic,bounty,Hideout,PIERCE,0,26,9,17,0,25,8,3,11,2,16000099
+mythic,bounty,Hideout,PIPER,0,75,29,46,0,65,11,2,37,18,16000015
 mythic,bounty,Hideout,POCO,0,1,0,1,0,3,0,0,1,0,16000013
-mythic,bounty,Hideout,RICO,0,18,8,10,0,5,0,0,12,4,16000004
+mythic,bounty,Hideout,RICO,0,20,8,12,0,5,0,0,14,4,16000004
 mythic,bounty,Hideout,SAM,0,0,0,0,0,1,0,0,0,0,16000060
 mythic,bounty,Hideout,SANDY,0,0,0,0,0,4,0,0,0,0,16000028
 mythic,bounty,Hideout,SHADE,0,0,0,0,0,4,0,0,0,0,16000086
@@ -8474,16 +8521,16 @@ mythic,bounty,Hideout,SHELLY,0,1,0,1,0,0,0,0,1,0,16000000
 mythic,bounty,Hideout,SIRIUS,0,3,1,2,0,0,2,0,0,0,16000102
 mythic,bounty,Hideout,SPIKE,0,41,16,25,0,7,5,2,19,8,16000005
 mythic,bounty,Hideout,SPROUT,0,6,5,1,0,6,2,2,4,3,16000037
-mythic,bounty,Hideout,SQUEAK,0,14,7,7,0,16,0,0,9,3,16000047
-mythic,bounty,Hideout,STARR NOVA,0,1,1,0,0,10,0,0,0,0,16000105
+mythic,bounty,Hideout,SQUEAK,0,19,9,10,0,16,0,0,14,5,16000047
+mythic,bounty,Hideout,STARR NOVA,0,4,2,2,0,10,3,1,0,0,16000105
 mythic,bounty,Hideout,STU,0,10,4,6,0,6,0,0,8,4,16000045
-mythic,bounty,Hideout,SURGE,0,7,5,2,0,6,0,0,3,3,16000038
-mythic,bounty,Hideout,THUNDER FROGS,0,24,16,8,0,57,5,4,14,10,16000111
-mythic,bounty,Hideout,TICK,0,40,26,14,0,56,4,4,25,15,16000022
-mythic,bounty,Hideout,VINCE,0,25,14,11,0,13,14,7,4,2,16000110
+mythic,bounty,Hideout,SURGE,0,7,5,2,0,9,0,0,3,3,16000038
+mythic,bounty,Hideout,THUNDER FROGS,0,24,16,8,0,66,5,4,14,10,16000111
+mythic,bounty,Hideout,TICK,0,40,26,14,0,60,4,4,25,15,16000022
+mythic,bounty,Hideout,VINCE,0,27,14,13,0,13,14,7,6,2,16000110
 mythic,bounty,Hideout,WENDY,0,0,0,0,0,2,0,0,0,0,16000108
 mythic,bounty,Hideout,WILLOW,0,2,2,0,0,0,0,0,0,0,16000067
-mythic,bounty,Layer Cake,*,215,0,0,0,0,0,0,0,0,0,
+mythic,bounty,Layer Cake,*,219,0,0,0,0,0,0,0,0,0,
 mythic,bounty,Layer Cake,8-BIT,0,1,0,1,0,5,0,0,0,0,16000027
 mythic,bounty,Layer Cake,ALLI,0,11,5,6,0,18,3,1,2,0,16000095
 mythic,bounty,Layer Cake,AMBER,0,28,16,12,0,19,2,0,18,10,16000040
@@ -8501,21 +8548,21 @@ mythic,bounty,Layer Cake,BULL,0,9,7,2,0,6,0,0,6,6,16000002
 mythic,bounty,Layer Cake,BUSTER,0,3,1,2,0,0,0,0,0,0,16000062
 mythic,bounty,Layer Cake,BUZZ,0,5,1,4,0,3,0,0,0,0,16000049
 mythic,bounty,Layer Cake,BYRON,0,3,2,1,0,2,0,0,3,2,16000042
-mythic,bounty,Layer Cake,CARL,0,9,3,6,0,2,5,1,4,2,16000025
+mythic,bounty,Layer Cake,CARL,0,11,3,8,0,2,5,1,4,2,16000025
 mythic,bounty,Layer Cake,CHESTER,0,10,4,6,0,13,3,2,7,2,16000063
 mythic,bounty,Layer Cake,CHUCK,0,2,2,0,0,0,0,0,2,2,16000073
 mythic,bounty,Layer Cake,CLANCY,0,3,2,1,0,3,0,0,3,2,16000083
 mythic,bounty,Layer Cake,COLETTE,0,8,1,7,0,7,0,0,1,0,16000039
 mythic,bounty,Layer Cake,COLT,0,10,2,8,0,0,2,0,5,2,16000001
 mythic,bounty,Layer Cake,CORDELIUS,0,9,3,6,0,4,0,0,5,2,16000070
-mythic,bounty,Layer Cake,COSMO,0,0,0,0,0,5,0,0,0,0,16000109
+mythic,bounty,Layer Cake,COSMO,0,0,0,0,0,7,0,0,0,0,16000109
 mythic,bounty,Layer Cake,CROW,0,3,0,3,0,4,0,0,1,0,16000012
 mythic,bounty,Layer Cake,DAMIAN,0,0,0,0,0,3,0,0,0,0,16000104
 mythic,bounty,Layer Cake,DARRYL,0,2,0,2,0,0,0,0,2,0,16000018
 mythic,bounty,Layer Cake,DOUG,0,7,6,1,0,4,0,0,5,4,16000071
 mythic,bounty,Layer Cake,DRACO,0,3,1,2,0,0,3,1,0,0,16000080
 mythic,bounty,Layer Cake,DYNAMIKE,0,16,6,10,0,10,2,2,11,3,16000009
-mythic,bounty,Layer Cake,EDGAR,0,57,35,22,0,153,3,3,20,12,16000043
+mythic,bounty,Layer Cake,EDGAR,0,57,35,22,0,159,3,3,20,12,16000043
 mythic,bounty,Layer Cake,EMZ,0,13,7,6,0,0,0,0,10,6,16000030
 mythic,bounty,Layer Cake,EVE,0,2,2,0,0,3,0,0,2,2,16000056
 mythic,bounty,Layer Cake,FANG,0,1,0,1,0,7,0,0,1,0,16000054
@@ -8526,36 +8573,36 @@ mythic,bounty,Layer Cake,GENE,0,2,2,0,0,0,0,0,2,2,16000021
 mythic,bounty,Layer Cake,GIGI,0,12,4,8,0,9,2,0,4,2,16000100
 mythic,bounty,Layer Cake,GLOWY,0,0,0,0,0,2,0,0,0,0,16000101
 mythic,bounty,Layer Cake,GRAY,0,25,14,11,0,5,6,3,9,5,16000064
-mythic,bounty,Layer Cake,GRIFF,0,46,22,24,0,11,6,3,26,12,16000050
+mythic,bounty,Layer Cake,GRIFF,0,48,24,24,0,11,6,3,28,14,16000050
 mythic,bounty,Layer Cake,GROM,0,34,17,17,0,21,3,1,13,7,16000048
-mythic,bounty,Layer Cake,GUS,0,22,12,10,0,12,4,1,11,8,16000061
+mythic,bounty,Layer Cake,GUS,0,24,12,12,0,12,4,1,13,8,16000061
 mythic,bounty,Layer Cake,HANK,0,4,2,2,0,8,2,0,2,2,16000069
 mythic,bounty,Layer Cake,JACKY,0,0,0,0,0,3,0,0,0,0,16000034
-mythic,bounty,Layer Cake,JANET,0,6,5,1,0,5,0,0,5,4,16000057
+mythic,bounty,Layer Cake,JANET,0,8,5,3,0,5,0,0,7,4,16000057
 mythic,bounty,Layer Cake,JESSIE,0,0,0,0,0,5,0,0,0,0,16000007
-mythic,bounty,Layer Cake,JUJU,0,11,6,5,0,0,3,1,8,5,16000087
+mythic,bounty,Layer Cake,JUJU,0,11,6,5,0,2,3,1,8,5,16000087
 mythic,bounty,Layer Cake,KAZE,0,5,1,4,0,2,0,0,1,1,16000094
 mythic,bounty,Layer Cake,KENJI,0,9,2,7,0,5,0,0,4,1,16000085
-mythic,bounty,Layer Cake,KIT,0,11,4,7,0,3,0,0,9,4,16000076
+mythic,bounty,Layer Cake,KIT,0,11,4,7,0,5,0,0,9,4,16000076
 mythic,bounty,Layer Cake,LARRY & LAWRIE,0,4,2,2,0,2,0,0,4,2,16000077
 mythic,bounty,Layer Cake,LEON,0,13,5,8,0,3,0,0,9,5,16000023
-mythic,bounty,Layer Cake,LILY,0,42,19,23,0,19,10,3,24,11,16000081
+mythic,bounty,Layer Cake,LILY,0,42,19,23,0,21,10,3,24,11,16000081
 mythic,bounty,Layer Cake,LOU,0,11,3,8,0,6,3,1,4,2,16000041
-mythic,bounty,Layer Cake,LUMI,0,1,1,0,0,4,0,0,0,0,16000091
+mythic,bounty,Layer Cake,LUMI,0,1,1,0,0,6,0,0,0,0,16000091
 mythic,bounty,Layer Cake,MAISIE,0,0,0,0,0,3,0,0,0,0,16000068
 mythic,bounty,Layer Cake,MANDY,0,54,37,17,0,31,17,11,32,24,16000065
 mythic,bounty,Layer Cake,MAX,0,7,3,4,0,12,0,0,0,0,16000032
 mythic,bounty,Layer Cake,MEEPLE,0,5,1,4,0,0,0,0,5,1,16000089
 mythic,bounty,Layer Cake,MEG,0,2,0,2,0,2,0,0,0,0,16000052
 mythic,bounty,Layer Cake,MELODIE,0,6,3,3,0,15,0,0,6,3,16000078
-mythic,bounty,Layer Cake,MICO,0,21,12,9,0,85,1,0,15,10,16000075
+mythic,bounty,Layer Cake,MICO,0,21,12,9,0,89,1,0,15,10,16000075
 mythic,bounty,Layer Cake,MINA,0,9,5,4,0,2,0,0,3,2,16000097
 mythic,bounty,Layer Cake,MOE,0,5,3,2,0,5,0,0,2,2,16000084
 mythic,bounty,Layer Cake,MORTIS,0,40,24,16,0,25,8,3,25,18,16000011
 mythic,bounty,Layer Cake,MR. P,0,43,29,14,0,64,17,10,15,12,16000031
 mythic,bounty,Layer Cake,NAJIA,0,14,2,12,0,23,5,1,4,0,16000103
 mythic,bounty,Layer Cake,NANI,0,8,2,6,0,3,3,1,0,0,16000036
-mythic,bounty,Layer Cake,NORI,0,22,5,17,0,23,7,1,5,2,16000107
+mythic,bounty,Layer Cake,NORI,0,26,7,19,0,23,9,1,5,2,16000107
 mythic,bounty,Layer Cake,OTIS,0,3,3,0,0,8,0,0,3,3,16000059
 mythic,bounty,Layer Cake,PAM,0,4,2,2,0,0,0,0,4,2,16000016
 mythic,bounty,Layer Cake,PEARL,0,40,18,22,0,3,14,6,10,5,16000072
@@ -8572,44 +8619,44 @@ mythic,bounty,Layer Cake,RUFFS,0,2,0,2,0,0,0,0,2,0,16000044
 mythic,bounty,Layer Cake,SHADE,0,9,1,8,0,59,2,0,2,0,16000086
 mythic,bounty,Layer Cake,SHELLY,0,1,1,0,0,0,0,0,0,0,16000000
 mythic,bounty,Layer Cake,SIRIUS,0,14,8,6,0,2,2,0,7,4,16000102
-mythic,bounty,Layer Cake,SPIKE,0,51,21,30,0,6,9,4,25,12,16000005
+mythic,bounty,Layer Cake,SPIKE,0,53,23,30,0,6,11,6,25,12,16000005
 mythic,bounty,Layer Cake,SPROUT,0,20,13,7,0,13,6,4,9,7,16000037
 mythic,bounty,Layer Cake,SQUEAK,0,33,15,18,0,12,8,2,13,7,16000047
 mythic,bounty,Layer Cake,STARR NOVA,0,11,4,7,0,5,3,1,5,3,16000105
 mythic,bounty,Layer Cake,STU,0,4,2,2,0,0,0,0,1,1,16000045
-mythic,bounty,Layer Cake,SURGE,0,53,30,23,0,17,6,1,33,19,16000038
+mythic,bounty,Layer Cake,SURGE,0,55,32,23,0,17,6,1,35,21,16000038
 mythic,bounty,Layer Cake,TARA,0,0,0,0,0,2,0,0,0,0,16000017
-mythic,bounty,Layer Cake,THUNDER FROGS,0,22,13,9,0,71,7,4,9,8,16000111
-mythic,bounty,Layer Cake,TICK,0,43,25,18,0,104,10,6,18,13,16000022
+mythic,bounty,Layer Cake,THUNDER FROGS,0,24,15,9,0,75,7,4,11,10,16000111
+mythic,bounty,Layer Cake,TICK,0,47,25,22,0,104,10,6,20,13,16000022
 mythic,bounty,Layer Cake,TRUNK,0,0,0,0,0,3,0,0,0,0,16000096
-mythic,bounty,Layer Cake,VINCE,0,18,9,9,0,24,7,1,11,8,16000110
+mythic,bounty,Layer Cake,VINCE,0,20,11,9,0,24,7,1,11,8,16000110
 mythic,bounty,Layer Cake,WENDY,0,0,0,0,0,2,0,0,0,0,16000108
 mythic,bounty,Layer Cake,WILLOW,0,8,4,4,0,6,0,0,6,2,16000067
 mythic,bounty,Layer Cake,ZIGGY,0,4,3,1,0,2,0,0,4,3,16000098
-mythic,bounty,Shooting Star,*,169,0,0,0,0,0,0,0,0,0,
+mythic,bounty,Shooting Star,*,175,0,0,0,0,0,0,0,0,0,
 mythic,bounty,Shooting Star,8-BIT,0,16,11,5,0,2,6,3,7,6,16000027
 mythic,bounty,Shooting Star,ALLI,0,1,1,0,0,2,0,0,0,0,16000095
 mythic,bounty,Shooting Star,AMBER,0,13,7,6,0,2,0,0,7,2,16000040
 mythic,bounty,Shooting Star,ANGELO,0,27,13,14,0,24,15,6,9,6,16000079
 mythic,bounty,Shooting Star,BARLEY,0,1,0,1,0,2,0,0,1,0,16000006
 mythic,bounty,Shooting Star,BEA,0,21,9,12,0,2,0,0,8,3,16000029
-mythic,bounty,Shooting Star,BELLE,0,36,19,17,0,4,7,1,21,13,16000046
+mythic,bounty,Shooting Star,BELLE,0,38,21,17,0,6,7,1,23,15,16000046
 mythic,bounty,Shooting Star,BERRY,0,2,0,2,0,2,2,0,0,0,16000082
 mythic,bounty,Shooting Star,BIBI,0,1,0,1,0,0,0,0,1,0,16000026
 mythic,bounty,Shooting Star,BO,0,10,6,4,0,2,0,0,2,0,16000014
 mythic,bounty,Shooting Star,BOLT,0,11,7,4,0,2,6,4,4,2,16000106
 mythic,bounty,Shooting Star,BONNIE,0,12,8,4,0,2,0,0,9,6,16000058
-mythic,bounty,Shooting Star,BROCK,0,67,29,38,0,86,11,4,32,18,16000003
+mythic,bounty,Shooting Star,BROCK,0,71,29,42,0,88,11,4,34,18,16000003
 mythic,bounty,Shooting Star,BULL,0,2,1,1,0,2,1,1,1,0,16000002
 mythic,bounty,Shooting Star,BUZZ,0,0,0,0,0,2,0,0,0,0,16000049
-mythic,bounty,Shooting Star,BYRON,0,35,12,23,0,14,5,3,13,4,16000042
+mythic,bounty,Shooting Star,BYRON,0,37,14,23,0,14,5,3,15,6,16000042
 mythic,bounty,Shooting Star,CARL,0,17,10,7,0,8,9,6,6,2,16000025
 mythic,bounty,Shooting Star,CHARLIE,0,3,1,2,0,0,0,0,3,1,16000074
 mythic,bounty,Shooting Star,CHESTER,0,7,3,4,0,0,2,2,5,1,16000063
 mythic,bounty,Shooting Star,CHUCK,0,2,0,2,0,0,0,0,0,0,16000073
 mythic,bounty,Shooting Star,CLANCY,0,0,0,0,0,2,0,0,0,0,16000083
-mythic,bounty,Shooting Star,COLETTE,0,14,8,6,0,13,4,2,4,4,16000039
-mythic,bounty,Shooting Star,COLT,0,25,13,12,0,10,0,0,13,6,16000001
+mythic,bounty,Shooting Star,COLETTE,0,14,8,6,0,15,4,2,4,4,16000039
+mythic,bounty,Shooting Star,COLT,0,27,15,12,0,10,2,2,13,6,16000001
 mythic,bounty,Shooting Star,CORDELIUS,0,2,0,2,0,0,0,0,2,0,16000070
 mythic,bounty,Shooting Star,COSMO,0,0,0,0,0,9,0,0,0,0,16000109
 mythic,bounty,Shooting Star,CROW,0,7,3,4,0,0,0,0,6,2,16000012
@@ -8617,7 +8664,7 @@ mythic,bounty,Shooting Star,DAMIAN,0,0,0,0,0,2,0,0,0,0,16000104
 mythic,bounty,Shooting Star,DARRYL,0,0,0,0,0,3,0,0,0,0,16000018
 mythic,bounty,Shooting Star,DOUG,0,0,0,0,0,1,0,0,0,0,16000071
 mythic,bounty,Shooting Star,DYNAMIKE,0,1,0,1,0,7,0,0,1,0,16000009
-mythic,bounty,Shooting Star,EDGAR,0,20,10,10,0,94,4,2,9,5,16000043
+mythic,bounty,Shooting Star,EDGAR,0,22,10,12,0,96,6,2,9,5,16000043
 mythic,bounty,Shooting Star,EL PRIMO,0,2,0,2,0,0,0,0,2,0,16000010
 mythic,bounty,Shooting Star,EMZ,0,1,1,0,0,0,0,0,1,1,16000030
 mythic,bounty,Shooting Star,EVE,0,11,4,7,0,2,0,0,5,2,16000056
@@ -8626,10 +8673,10 @@ mythic,bounty,Shooting Star,FRANK,0,4,2,2,0,0,0,0,4,2,16000020
 mythic,bounty,Shooting Star,GALE,0,0,0,0,0,5,0,0,0,0,16000035
 mythic,bounty,Shooting Star,GENE,0,19,8,11,0,2,9,4,3,2,16000021
 mythic,bounty,Shooting Star,GIGI,0,0,0,0,0,3,0,0,0,0,16000100
-mythic,bounty,Shooting Star,GLOWY,0,4,4,0,0,0,0,0,1,1,16000101
+mythic,bounty,Shooting Star,GLOWY,0,6,4,2,0,0,2,0,1,1,16000101
 mythic,bounty,Shooting Star,GRAY,0,14,10,4,0,5,2,0,10,8,16000064
-mythic,bounty,Shooting Star,GRIFF,0,8,4,4,0,2,0,0,5,3,16000050
-mythic,bounty,Shooting Star,GROM,0,15,7,8,0,7,0,0,11,7,16000048
+mythic,bounty,Shooting Star,GRIFF,0,10,6,4,0,4,0,0,7,5,16000050
+mythic,bounty,Shooting Star,GROM,0,17,9,8,0,9,0,0,13,9,16000048
 mythic,bounty,Shooting Star,GUS,0,20,10,10,0,8,2,0,10,6,16000061
 mythic,bounty,Shooting Star,HANK,0,0,0,0,0,6,0,0,0,0,16000069
 mythic,bounty,Shooting Star,JACKY,0,0,0,0,0,3,0,0,0,0,16000034
@@ -8643,24 +8690,24 @@ mythic,bounty,Shooting Star,LEON,0,22,10,12,0,6,0,0,15,6,16000023
 mythic,bounty,Shooting Star,LILY,0,18,9,9,0,2,11,5,7,4,16000081
 mythic,bounty,Shooting Star,LOU,0,7,1,6,0,2,3,1,2,0,16000041
 mythic,bounty,Shooting Star,LUMI,0,2,0,2,0,0,0,0,2,0,16000091
-mythic,bounty,Shooting Star,MANDY,0,65,40,25,0,89,22,13,30,21,16000065
+mythic,bounty,Shooting Star,MANDY,0,67,42,25,0,95,22,13,32,23,16000065
 mythic,bounty,Shooting Star,MAX,0,21,10,11,0,11,2,0,19,10,16000032
 mythic,bounty,Shooting Star,MEEPLE,0,5,3,2,0,2,0,0,5,3,16000089
-mythic,bounty,Shooting Star,MELODIE,0,13,5,8,0,0,5,1,8,4,16000078
+mythic,bounty,Shooting Star,MELODIE,0,15,7,8,0,2,5,1,10,6,16000078
 mythic,bounty,Shooting Star,MICO,0,5,4,1,0,17,0,0,2,2,16000075
-mythic,bounty,Shooting Star,MINA,0,2,2,0,0,0,0,0,2,2,16000097
+mythic,bounty,Shooting Star,MINA,0,4,2,2,0,0,0,0,2,2,16000097
 mythic,bounty,Shooting Star,MOE,0,0,0,0,0,2,0,0,0,0,16000084
 mythic,bounty,Shooting Star,MORTIS,0,24,18,6,0,17,2,2,7,6,16000011
 mythic,bounty,Shooting Star,MR. P,0,31,15,16,0,42,6,2,13,4,16000031
 mythic,bounty,Shooting Star,NAJIA,0,27,16,11,0,27,7,2,11,7,16000103
-mythic,bounty,Shooting Star,NANI,0,29,14,15,0,25,3,1,15,8,16000036
+mythic,bounty,Shooting Star,NANI,0,31,16,15,0,25,3,1,15,8,16000036
 mythic,bounty,Shooting Star,NITA,0,1,0,1,0,0,0,0,1,0,16000008
 mythic,bounty,Shooting Star,NORI,0,13,5,8,0,6,2,0,8,4,16000107
 mythic,bounty,Shooting Star,OTIS,0,4,0,4,0,2,0,0,2,0,16000059
 mythic,bounty,Shooting Star,PEARL,0,17,11,6,0,5,10,6,2,2,16000072
 mythic,bounty,Shooting Star,PENNY,0,5,4,1,0,6,0,0,3,2,16000019
 mythic,bounty,Shooting Star,PIERCE,0,24,11,13,0,14,2,0,16,9,16000099
-mythic,bounty,Shooting Star,PIPER,0,66,29,37,0,94,10,3,36,17,16000015
+mythic,bounty,Shooting Star,PIPER,0,70,29,41,0,96,10,3,38,17,16000015
 mythic,bounty,Shooting Star,POCO,0,1,0,1,0,4,0,0,1,0,16000013
 mythic,bounty,Shooting Star,R-T,0,5,4,1,0,4,0,0,5,4,16000066
 mythic,bounty,Shooting Star,REY,0,9,3,6,0,0,2,1,3,1,16000112
@@ -8669,15 +8716,15 @@ mythic,bounty,Shooting Star,ROSA,0,0,0,0,0,2,0,0,0,0,16000024
 mythic,bounty,Shooting Star,RUBY,0,2,1,1,0,0,1,1,1,0,16000113
 mythic,bounty,Shooting Star,SHADE,0,0,0,0,0,4,0,0,0,0,16000086
 mythic,bounty,Shooting Star,SIRIUS,0,0,0,0,0,9,0,0,0,0,16000102
-mythic,bounty,Shooting Star,SPIKE,0,18,13,5,0,2,5,4,9,7,16000005
+mythic,bounty,Shooting Star,SPIKE,0,18,13,5,0,4,5,4,9,7,16000005
 mythic,bounty,Shooting Star,SPROUT,0,0,0,0,0,6,0,0,0,0,16000037
-mythic,bounty,Shooting Star,SQUEAK,0,12,7,5,0,7,0,0,8,5,16000047
-mythic,bounty,Shooting Star,STARR NOVA,0,1,0,1,0,0,0,0,0,0,16000105
+mythic,bounty,Shooting Star,SQUEAK,0,14,7,7,0,9,0,0,8,5,16000047
+mythic,bounty,Shooting Star,STARR NOVA,0,1,0,1,0,2,0,0,0,0,16000105
 mythic,bounty,Shooting Star,STU,0,5,2,3,0,11,0,0,1,0,16000045
-mythic,bounty,Shooting Star,SURGE,0,10,3,7,0,0,0,0,10,3,16000038
+mythic,bounty,Shooting Star,SURGE,0,12,3,9,0,2,0,0,12,3,16000038
 mythic,bounty,Shooting Star,TARA,0,2,1,1,0,0,0,0,2,1,16000017
-mythic,bounty,Shooting Star,THUNDER FROGS,0,10,8,2,0,47,7,6,3,2,16000111
-mythic,bounty,Shooting Star,TICK,0,30,13,17,0,36,9,3,17,9,16000022
+mythic,bounty,Shooting Star,THUNDER FROGS,0,10,8,2,0,53,7,6,3,2,16000111
+mythic,bounty,Shooting Star,TICK,0,32,15,17,0,36,9,3,17,9,16000022
 mythic,bounty,Shooting Star,VINCE,0,19,11,8,0,21,3,2,3,2,16000110
 mythic,bounty,Shooting Star,WENDY,0,0,0,0,0,4,0,0,0,0,16000108
 mythic,bounty,Shooting Star,ZIGGY,0,1,0,1,0,3,0,0,1,0,16000098
@@ -8726,6 +8773,13 @@ mythic,bounty,Side by Side,SPROUT,0,1,0,1,0,0,0,0,1,0,16000037
 mythic,bounty,Side by Side,SQUEAK,0,1,0,1,0,0,0,0,0,0,16000047
 mythic,bounty,Side by Side,TICK,0,1,1,0,0,0,0,0,1,1,16000022
 mythic,bounty,Side by Side,WENDY,0,1,0,1,0,0,0,0,1,0,16000108
+mythic,bounty,Starrburst,*,1,0,0,0,0,0,0,0,0,0,
+mythic,bounty,Starrburst,8-BIT,0,1,1,0,0,0,1,1,0,0,16000027
+mythic,bounty,Starrburst,COLETTE,0,1,0,1,0,0,0,0,1,0,16000039
+mythic,bounty,Starrburst,GUS,0,1,1,0,0,0,0,0,0,0,16000061
+mythic,bounty,Starrburst,MEEPLE,0,1,0,1,0,0,0,0,1,0,16000089
+mythic,bounty,Starrburst,MR. P,0,1,1,0,0,0,0,0,0,0,16000031
+mythic,bounty,Starrburst,PENNY,0,1,0,1,0,0,0,0,1,0,16000019
 mythic,bounty,Sudden Movements,*,38,0,0,0,0,0,0,0,0,0,
 mythic,bounty,Sudden Movements,ANGELO,0,1,1,0,0,0,0,0,1,1,16000079
 mythic,bounty,Sudden Movements,BARLEY,0,1,1,0,0,0,0,0,0,0,16000006
@@ -9184,45 +9238,47 @@ mythic,brawlArena,Triple Threat,SQUEAK,0,1,1,0,0,0,0,0,1,1,16000047
 mythic,brawlArena,Triple Threat,SURGE,0,1,1,0,0,0,0,0,1,1,16000038
 mythic,brawlArena,Triple Threat,TICK,0,3,2,1,0,0,0,0,2,2,16000022
 mythic,brawlArena,Triple Threat,VINCE,0,2,1,1,0,0,0,0,2,1,16000110
-mythic,brawlBall,Backyard Bowl,*,84,0,0,0,0,0,0,0,0,0,
-mythic,brawlBall,Backyard Bowl,8-BIT,0,3,2,1,0,0,0,0,2,1,16000027
+mythic,brawlBall,Backyard Bowl,*,95,0,0,0,0,0,0,0,0,0,
+mythic,brawlBall,Backyard Bowl,8-BIT,0,4,2,2,0,0,0,0,3,1,16000027
 mythic,brawlBall,Backyard Bowl,ALLI,0,1,0,1,0,0,0,0,1,0,16000095
 mythic,brawlBall,Backyard Bowl,AMBER,0,2,1,1,0,0,0,0,1,1,16000040
 mythic,brawlBall,Backyard Bowl,ANGELO,0,1,0,1,0,0,0,0,0,0,16000079
 mythic,brawlBall,Backyard Bowl,ASH,0,1,1,0,0,0,1,1,0,0,16000051
 mythic,brawlBall,Backyard Bowl,BARLEY,0,2,1,1,0,0,0,0,1,0,16000006
-mythic,brawlBall,Backyard Bowl,BEA,0,3,1,2,0,0,0,0,3,1,16000029
+mythic,brawlBall,Backyard Bowl,BEA,0,6,2,4,0,0,0,0,3,1,16000029
 mythic,brawlBall,Backyard Bowl,BELLE,0,1,1,0,0,0,0,0,1,1,16000046
-mythic,brawlBall,Backyard Bowl,BIBI,0,10,1,9,0,0,2,0,4,1,16000026
+mythic,brawlBall,Backyard Bowl,BIBI,0,11,2,9,0,0,2,0,5,2,16000026
 mythic,brawlBall,Backyard Bowl,BO,0,2,2,0,0,0,0,0,0,0,16000014
 mythic,brawlBall,Backyard Bowl,BOLT,0,1,1,0,0,0,0,0,0,0,16000106
+mythic,brawlBall,Backyard Bowl,BONNIE,0,6,3,3,0,0,0,0,0,0,16000058
 mythic,brawlBall,Backyard Bowl,BROCK,0,21,5,16,0,0,0,0,16,4,16000003
-mythic,brawlBall,Backyard Bowl,BULL,0,1,0,1,0,0,1,0,0,0,16000002
+mythic,brawlBall,Backyard Bowl,BULL,0,2,0,2,0,0,1,0,1,0,16000002
 mythic,brawlBall,Backyard Bowl,BUSTER,0,2,2,0,0,0,0,0,0,0,16000062
 mythic,brawlBall,Backyard Bowl,BUZZ,0,1,1,0,0,0,0,0,0,0,16000049
-mythic,brawlBall,Backyard Bowl,BYRON,0,3,1,2,0,0,0,0,3,1,16000042
+mythic,brawlBall,Backyard Bowl,BYRON,0,4,2,2,0,0,0,0,4,2,16000042
 mythic,brawlBall,Backyard Bowl,CARL,0,7,2,5,0,0,4,1,2,0,16000025
 mythic,brawlBall,Backyard Bowl,CHESTER,0,3,2,1,0,0,0,0,1,1,16000063
-mythic,brawlBall,Backyard Bowl,CLANCY,0,10,7,2,1,0,10,7,0,0,16000083
-mythic,brawlBall,Backyard Bowl,COLETTE,0,10,6,4,0,0,0,0,5,3,16000039
-mythic,brawlBall,Backyard Bowl,COLT,0,16,4,11,1,0,0,0,11,2,16000001
+mythic,brawlBall,Backyard Bowl,CLANCY,0,11,7,3,1,0,10,7,1,0,16000083
+mythic,brawlBall,Backyard Bowl,COLETTE,0,11,6,5,0,0,0,0,5,3,16000039
+mythic,brawlBall,Backyard Bowl,COLT,0,17,5,11,1,0,0,0,12,3,16000001
 mythic,brawlBall,Backyard Bowl,COSMO,0,3,3,0,0,0,0,0,2,2,16000109
 mythic,brawlBall,Backyard Bowl,CROW,0,3,1,2,0,0,0,0,2,0,16000012
-mythic,brawlBall,Backyard Bowl,DAMIAN,0,1,0,1,0,0,0,0,1,0,16000104
+mythic,brawlBall,Backyard Bowl,DAMIAN,0,3,1,2,0,0,0,0,2,0,16000104
 mythic,brawlBall,Backyard Bowl,DARRYL,0,2,2,0,0,0,0,0,0,0,16000018
 mythic,brawlBall,Backyard Bowl,DOUG,0,3,1,2,0,0,0,0,1,0,16000071
-mythic,brawlBall,Backyard Bowl,DYNAMIKE,0,14,6,8,0,0,1,1,9,2,16000009
-mythic,brawlBall,Backyard Bowl,EDGAR,0,21,8,13,0,0,1,0,14,5,16000043
-mythic,brawlBall,Backyard Bowl,EL PRIMO,0,10,5,5,0,0,0,0,8,4,16000010
-mythic,brawlBall,Backyard Bowl,EMZ,0,11,5,6,0,0,0,0,8,4,16000030
-mythic,brawlBall,Backyard Bowl,FANG,0,11,7,3,1,0,0,0,7,4,16000054
+mythic,brawlBall,Backyard Bowl,DRACO,0,1,1,0,0,0,0,0,1,1,16000080
+mythic,brawlBall,Backyard Bowl,DYNAMIKE,0,15,6,9,0,0,1,1,10,2,16000009
+mythic,brawlBall,Backyard Bowl,EDGAR,0,22,9,13,0,0,1,0,15,6,16000043
+mythic,brawlBall,Backyard Bowl,EL PRIMO,0,11,5,6,0,0,0,0,9,4,16000010
+mythic,brawlBall,Backyard Bowl,EMZ,0,12,6,6,0,0,0,0,8,4,16000030
+mythic,brawlBall,Backyard Bowl,FANG,0,12,8,3,1,0,0,0,8,5,16000054
 mythic,brawlBall,Backyard Bowl,FINX,0,1,1,0,0,0,0,0,1,1,16000092
-mythic,brawlBall,Backyard Bowl,FRANK,0,15,9,6,0,0,4,3,7,4,16000020
+mythic,brawlBall,Backyard Bowl,FRANK,0,16,10,6,0,0,4,3,8,5,16000020
 mythic,brawlBall,Backyard Bowl,GALE,0,6,4,2,0,0,6,4,0,0,16000035
 mythic,brawlBall,Backyard Bowl,GLOWY,0,1,1,0,0,0,1,1,0,0,16000101
-mythic,brawlBall,Backyard Bowl,GRAY,0,7,3,4,0,0,4,3,1,0,16000064
-mythic,brawlBall,Backyard Bowl,GRIFF,0,15,8,7,0,0,1,0,11,7,16000050
-mythic,brawlBall,Backyard Bowl,GROM,0,1,0,1,0,0,0,0,1,0,16000048
+mythic,brawlBall,Backyard Bowl,GRAY,0,8,4,4,0,0,4,3,1,0,16000064
+mythic,brawlBall,Backyard Bowl,GRIFF,0,17,8,9,0,0,1,0,12,7,16000050
+mythic,brawlBall,Backyard Bowl,GROM,0,2,0,2,0,0,0,0,2,0,16000048
 mythic,brawlBall,Backyard Bowl,GUS,0,1,0,1,0,0,1,0,0,0,16000061
 mythic,brawlBall,Backyard Bowl,JACKY,0,2,1,1,0,0,1,1,1,0,16000034
 mythic,brawlBall,Backyard Bowl,JESSIE,0,2,1,1,0,0,0,0,1,0,16000007
@@ -9233,48 +9289,49 @@ mythic,brawlBall,Backyard Bowl,LARRY & LAWRIE,0,3,2,1,0,0,0,0,1,0,16000077
 mythic,brawlBall,Backyard Bowl,LEON,0,1,0,1,0,0,0,0,1,0,16000023
 mythic,brawlBall,Backyard Bowl,LOLA,0,4,3,1,0,0,0,0,0,0,16000053
 mythic,brawlBall,Backyard Bowl,LOU,0,10,7,3,0,0,7,6,1,0,16000041
-mythic,brawlBall,Backyard Bowl,LUMI,0,2,1,1,0,0,1,0,0,0,16000091
+mythic,brawlBall,Backyard Bowl,LUMI,0,3,1,2,0,0,1,0,1,0,16000091
 mythic,brawlBall,Backyard Bowl,MAISIE,0,1,0,1,0,0,0,0,1,0,16000068
-mythic,brawlBall,Backyard Bowl,MANDY,0,9,4,3,2,0,0,0,8,4,16000065
+mythic,brawlBall,Backyard Bowl,MANDY,0,10,5,3,2,0,0,0,8,4,16000065
 mythic,brawlBall,Backyard Bowl,MAX,0,4,0,4,0,0,0,0,3,0,16000032
-mythic,brawlBall,Backyard Bowl,MEEPLE,0,1,1,0,0,0,0,0,1,1,16000089
+mythic,brawlBall,Backyard Bowl,MEEPLE,0,3,2,1,0,0,2,1,1,1,16000089
 mythic,brawlBall,Backyard Bowl,MEG,0,12,2,10,0,0,5,2,7,0,16000052
 mythic,brawlBall,Backyard Bowl,MELODIE,0,5,3,2,0,0,2,1,1,1,16000078
-mythic,brawlBall,Backyard Bowl,MINA,0,5,4,1,0,0,1,1,1,1,16000097
+mythic,brawlBall,Backyard Bowl,MICO,0,1,1,0,0,0,0,0,0,0,16000075
+mythic,brawlBall,Backyard Bowl,MINA,0,6,5,1,0,0,1,1,2,2,16000097
 mythic,brawlBall,Backyard Bowl,MOE,0,1,0,1,0,0,0,0,1,0,16000084
 mythic,brawlBall,Backyard Bowl,MORTIS,0,16,8,8,0,0,2,2,10,4,16000011
-mythic,brawlBall,Backyard Bowl,MR. P,0,2,2,0,0,0,2,2,0,0,16000031
-mythic,brawlBall,Backyard Bowl,NAJIA,0,1,1,0,0,0,0,0,0,0,16000103
+mythic,brawlBall,Backyard Bowl,MR. P,0,3,2,1,0,0,2,2,1,0,16000031
+mythic,brawlBall,Backyard Bowl,NAJIA,0,2,1,1,0,0,0,0,1,0,16000103
 mythic,brawlBall,Backyard Bowl,NANI,0,2,1,1,0,0,0,0,2,1,16000036
 mythic,brawlBall,Backyard Bowl,NITA,0,5,2,3,0,0,0,0,5,2,16000008
-mythic,brawlBall,Backyard Bowl,NORI,0,10,6,4,0,0,3,2,3,1,16000107
+mythic,brawlBall,Backyard Bowl,NORI,0,19,12,7,0,0,12,8,3,1,16000107
 mythic,brawlBall,Backyard Bowl,OLLIE,0,1,0,1,0,0,0,0,1,0,16000090
 mythic,brawlBall,Backyard Bowl,OTIS,0,1,0,1,0,0,1,0,0,0,16000059
 mythic,brawlBall,Backyard Bowl,PAM,0,5,4,1,0,0,0,0,0,0,16000016
-mythic,brawlBall,Backyard Bowl,PEARL,0,1,0,1,0,0,0,0,0,0,16000072
+mythic,brawlBall,Backyard Bowl,PEARL,0,2,0,2,0,0,0,0,1,0,16000072
 mythic,brawlBall,Backyard Bowl,PENNY,0,1,1,0,0,0,0,0,1,1,16000019
 mythic,brawlBall,Backyard Bowl,PIERCE,0,3,1,2,0,0,1,0,1,0,16000099
 mythic,brawlBall,Backyard Bowl,PIPER,0,5,2,3,0,0,0,0,1,1,16000015
-mythic,brawlBall,Backyard Bowl,POCO,0,7,3,4,0,0,0,0,7,3,16000013
+mythic,brawlBall,Backyard Bowl,POCO,0,8,4,4,0,0,0,0,8,4,16000013
 mythic,brawlBall,Backyard Bowl,R-T,0,1,1,0,0,0,0,0,0,0,16000066
 mythic,brawlBall,Backyard Bowl,REY,0,20,13,7,0,0,11,6,5,4,16000112
-mythic,brawlBall,Backyard Bowl,RICO,0,15,7,8,0,0,2,1,9,3,16000004
+mythic,brawlBall,Backyard Bowl,RICO,0,16,7,9,0,0,2,1,10,3,16000004
 mythic,brawlBall,Backyard Bowl,ROSA,0,2,0,2,0,0,0,0,2,0,16000024
 mythic,brawlBall,Backyard Bowl,RUBY,0,5,4,1,0,0,0,0,3,3,16000113
 mythic,brawlBall,Backyard Bowl,SANDY,0,1,0,1,0,0,0,0,1,0,16000028
-mythic,brawlBall,Backyard Bowl,SHELLY,0,15,4,11,0,0,0,0,9,0,16000000
+mythic,brawlBall,Backyard Bowl,SHELLY,0,16,4,12,0,0,0,0,10,0,16000000
 mythic,brawlBall,Backyard Bowl,SIRIUS,0,2,1,1,0,0,0,0,2,1,16000102
 mythic,brawlBall,Backyard Bowl,SPIKE,0,3,1,2,0,0,0,0,1,1,16000005
 mythic,brawlBall,Backyard Bowl,SPROUT,0,5,3,2,0,0,3,2,1,0,16000037
 mythic,brawlBall,Backyard Bowl,SQUEAK,0,3,3,0,0,0,0,0,2,2,16000047
-mythic,brawlBall,Backyard Bowl,STARR NOVA,0,5,4,1,0,0,0,0,4,3,16000105
-mythic,brawlBall,Backyard Bowl,STU,0,8,4,4,0,0,1,0,2,0,16000045
+mythic,brawlBall,Backyard Bowl,STARR NOVA,0,12,8,4,0,0,0,0,8,5,16000105
+mythic,brawlBall,Backyard Bowl,STU,0,10,5,5,0,0,1,0,4,1,16000045
 mythic,brawlBall,Backyard Bowl,SURGE,0,15,7,7,1,0,2,0,10,6,16000038
 mythic,brawlBall,Backyard Bowl,TARA,0,3,2,1,0,0,0,0,1,1,16000017
-mythic,brawlBall,Backyard Bowl,THUNDER FROGS,0,25,15,10,0,0,9,6,3,3,16000111
+mythic,brawlBall,Backyard Bowl,THUNDER FROGS,0,30,17,13,0,0,9,6,6,3,16000111
 mythic,brawlBall,Backyard Bowl,TICK,0,5,3,2,0,0,0,0,1,0,16000022
 mythic,brawlBall,Backyard Bowl,TRUNK,0,1,1,0,0,0,0,0,0,0,16000096
-mythic,brawlBall,Backyard Bowl,VINCE,0,6,4,2,0,0,0,0,4,3,16000110
+mythic,brawlBall,Backyard Bowl,VINCE,0,8,5,3,0,0,0,0,5,3,16000110
 mythic,brawlBall,Backyard Bowl,WENDY,0,1,0,1,0,0,0,0,1,0,16000108
 mythic,brawlBall,Backyard Bowl,WILLOW,0,1,1,0,0,0,0,0,1,1,16000067
 mythic,brawlBall,Bustling Business,*,98,0,0,0,0,0,0,0,0,0,
@@ -9360,7 +9417,7 @@ mythic,brawlBall,Bustling Business,THUNDER FROGS,0,11,10,1,0,0,0,0,1,0,16000111
 mythic,brawlBall,Bustling Business,TICK,0,3,1,2,0,0,0,0,3,1,16000022
 mythic,brawlBall,Bustling Business,VINCE,0,32,21,11,0,0,0,0,1,0,16000110
 mythic,brawlBall,Bustling Business,ZIGGY,0,1,1,0,0,0,0,0,1,1,16000098
-mythic,brawlBall,Center Stage,*,140,0,0,0,0,0,0,0,0,0,
+mythic,brawlBall,Center Stage,*,141,0,0,0,0,0,0,0,0,0,
 mythic,brawlBall,Center Stage,8-BIT,0,6,3,3,0,3,0,0,5,2,16000027
 mythic,brawlBall,Center Stage,ALLI,0,0,0,0,0,8,0,0,0,0,16000095
 mythic,brawlBall,Center Stage,AMBER,0,48,15,32,1,15,25,7,11,5,16000040
@@ -9384,10 +9441,10 @@ mythic,brawlBall,Center Stage,COSMO,0,0,0,0,0,3,0,0,0,0,16000109
 mythic,brawlBall,Center Stage,CROW,0,1,1,0,0,0,0,0,0,0,16000012
 mythic,brawlBall,Center Stage,DAMIAN,0,5,5,0,0,5,0,0,5,5,16000104
 mythic,brawlBall,Center Stage,DARRYL,0,4,2,2,0,0,0,0,2,0,16000018
-mythic,brawlBall,Center Stage,DOUG,0,10,5,5,0,4,2,0,7,5,16000071
+mythic,brawlBall,Center Stage,DOUG,0,11,6,5,0,4,2,0,7,5,16000071
 mythic,brawlBall,Center Stage,DRACO,0,2,0,2,0,1,0,0,2,0,16000080
 mythic,brawlBall,Center Stage,DYNAMIKE,0,7,4,3,0,5,0,0,5,4,16000009
-mythic,brawlBall,Center Stage,EDGAR,0,21,13,8,0,86,4,2,7,4,16000043
+mythic,brawlBall,Center Stage,EDGAR,0,22,13,9,0,86,4,2,8,4,16000043
 mythic,brawlBall,Center Stage,EL PRIMO,0,18,8,10,0,26,0,0,14,8,16000010
 mythic,brawlBall,Center Stage,EMZ,0,32,13,17,2,21,3,2,17,9,16000030
 mythic,brawlBall,Center Stage,EVE,0,0,0,0,0,2,0,0,0,0,16000056
@@ -9402,18 +9459,19 @@ mythic,brawlBall,Center Stage,GRIFF,0,74,35,37,2,30,13,3,27,17,16000050
 mythic,brawlBall,Center Stage,GROM,0,2,0,2,0,3,0,0,0,0,16000048
 mythic,brawlBall,Center Stage,GUS,0,4,2,2,0,2,2,0,2,2,16000061
 mythic,brawlBall,Center Stage,HANK,0,3,2,1,0,2,0,0,3,2,16000069
-mythic,brawlBall,Center Stage,JACKY,0,0,0,0,0,5,0,0,0,0,16000034
+mythic,brawlBall,Center Stage,JACKY,0,1,0,1,0,5,0,0,1,0,16000034
 mythic,brawlBall,Center Stage,JANET,0,1,1,0,0,0,0,0,0,0,16000057
 mythic,brawlBall,Center Stage,JESSIE,0,2,0,2,0,0,0,0,2,0,16000007
 mythic,brawlBall,Center Stage,KAZE,0,0,0,0,0,2,0,0,0,0,16000094
 mythic,brawlBall,Center Stage,KENJI,0,4,1,3,0,0,0,0,4,1,16000085
 mythic,brawlBall,Center Stage,KIT,0,3,2,1,0,3,2,2,1,0,16000076
 mythic,brawlBall,Center Stage,LARRY & LAWRIE,0,0,0,0,0,2,0,0,0,0,16000077
+mythic,brawlBall,Center Stage,LEON,0,1,1,0,0,0,1,1,0,0,16000023
 mythic,brawlBall,Center Stage,LILY,0,3,3,0,0,3,0,0,3,3,16000081
 mythic,brawlBall,Center Stage,LOU,0,20,12,8,0,25,3,1,11,7,16000041
 mythic,brawlBall,Center Stage,LUMI,0,6,2,4,0,3,2,0,2,2,16000091
 mythic,brawlBall,Center Stage,MAISIE,0,5,2,3,0,0,0,0,5,2,16000068
-mythic,brawlBall,Center Stage,MAX,0,7,4,3,0,0,0,0,7,4,16000032
+mythic,brawlBall,Center Stage,MAX,0,9,5,4,0,0,0,0,8,4,16000032
 mythic,brawlBall,Center Stage,MEEPLE,0,2,2,0,0,0,0,0,2,2,16000089
 mythic,brawlBall,Center Stage,MEG,0,2,2,0,0,3,0,0,2,2,16000052
 mythic,brawlBall,Center Stage,MELODIE,0,3,2,1,0,7,0,0,0,0,16000078
@@ -9969,7 +10027,7 @@ mythic,brawlBall,Pinball Dreams,VINCE,0,22,10,12,0,17,5,1,14,9,16000110
 mythic,brawlBall,Pinball Dreams,WENDY,0,0,0,0,0,3,0,0,0,0,16000108
 mythic,brawlBall,Pinball Dreams,WILLOW,0,14,7,7,0,21,4,1,6,4,16000067
 mythic,brawlBall,Pinball Dreams,ZIGGY,0,1,1,0,0,3,0,0,0,0,16000098
-mythic,brawlBall,Pinhole Punt,*,88,0,0,0,0,0,0,0,0,0,
+mythic,brawlBall,Pinhole Punt,*,89,0,0,0,0,0,0,0,0,0,
 mythic,brawlBall,Pinhole Punt,8-BIT,0,9,4,5,0,0,0,0,8,3,16000027
 mythic,brawlBall,Pinhole Punt,ALLI,0,2,2,0,0,0,0,0,0,0,16000095
 mythic,brawlBall,Pinhole Punt,AMBER,0,2,1,1,0,0,2,1,0,0,16000040
@@ -9980,7 +10038,7 @@ mythic,brawlBall,Pinhole Punt,BIBI,0,22,13,9,0,0,3,2,11,3,16000026
 mythic,brawlBall,Pinhole Punt,BOLT,0,6,5,1,0,0,0,0,0,0,16000106
 mythic,brawlBall,Pinhole Punt,BONNIE,0,1,0,1,0,0,0,0,1,0,16000058
 mythic,brawlBall,Pinhole Punt,BROCK,0,7,3,4,0,0,0,0,2,1,16000003
-mythic,brawlBall,Pinhole Punt,BULL,0,19,13,6,0,0,0,0,8,3,16000002
+mythic,brawlBall,Pinhole Punt,BULL,0,20,14,6,0,0,1,1,8,3,16000002
 mythic,brawlBall,Pinhole Punt,BUZZ,0,16,12,4,0,0,12,9,1,1,16000049
 mythic,brawlBall,Pinhole Punt,BYRON,0,5,4,1,0,0,0,0,0,0,16000042
 mythic,brawlBall,Pinhole Punt,CARL,0,9,5,4,0,0,7,4,2,1,16000025
@@ -9997,8 +10055,8 @@ mythic,brawlBall,Pinhole Punt,DARRYL,0,4,1,3,0,0,0,0,4,1,16000018
 mythic,brawlBall,Pinhole Punt,DOUG,0,4,3,1,0,0,0,0,1,0,16000071
 mythic,brawlBall,Pinhole Punt,DRACO,0,3,2,1,0,0,0,0,0,0,16000080
 mythic,brawlBall,Pinhole Punt,DYNAMIKE,0,8,3,5,0,0,0,0,6,1,16000009
-mythic,brawlBall,Pinhole Punt,EDGAR,0,30,9,21,0,0,0,0,22,4,16000043
-mythic,brawlBall,Pinhole Punt,EL PRIMO,0,12,4,7,1,0,0,0,10,3,16000010
+mythic,brawlBall,Pinhole Punt,EDGAR,0,31,9,22,0,0,0,0,23,4,16000043
+mythic,brawlBall,Pinhole Punt,EL PRIMO,0,13,5,7,1,0,0,0,10,3,16000010
 mythic,brawlBall,Pinhole Punt,EMZ,0,22,10,12,0,0,1,1,14,4,16000030
 mythic,brawlBall,Pinhole Punt,FANG,0,4,1,3,0,0,0,0,4,1,16000054
 mythic,brawlBall,Pinhole Punt,FINX,0,1,0,1,0,0,0,0,1,0,16000092
@@ -10016,7 +10074,7 @@ mythic,brawlBall,Pinhole Punt,LARRY & LAWRIE,0,1,0,1,0,0,0,0,1,0,16000077
 mythic,brawlBall,Pinhole Punt,LEON,0,3,0,3,0,0,0,0,3,0,16000023
 mythic,brawlBall,Pinhole Punt,LILY,0,1,0,1,0,0,0,0,0,0,16000081
 mythic,brawlBall,Pinhole Punt,LOLA,0,1,0,1,0,0,0,0,1,0,16000053
-mythic,brawlBall,Pinhole Punt,LOU,0,4,0,4,0,0,0,0,3,0,16000041
+mythic,brawlBall,Pinhole Punt,LOU,0,5,1,4,0,0,0,0,3,0,16000041
 mythic,brawlBall,Pinhole Punt,LUMI,0,4,3,1,0,0,2,2,1,0,16000091
 mythic,brawlBall,Pinhole Punt,MAISIE,0,3,2,1,0,0,0,0,2,2,16000068
 mythic,brawlBall,Pinhole Punt,MANDY,0,5,4,0,1,0,1,1,2,1,16000065
@@ -10041,10 +10099,10 @@ mythic,brawlBall,Pinhole Punt,SHADE,0,2,0,2,0,0,0,0,2,0,16000086
 mythic,brawlBall,Pinhole Punt,SHELLY,0,18,3,15,0,0,0,0,14,1,16000000
 mythic,brawlBall,Pinhole Punt,SPIKE,0,6,1,5,0,0,0,0,4,0,16000005
 mythic,brawlBall,Pinhole Punt,SQUEAK,0,2,0,1,1,0,0,0,2,0,16000047
-mythic,brawlBall,Pinhole Punt,STARR NOVA,0,11,6,5,0,0,0,0,6,2,16000105
+mythic,brawlBall,Pinhole Punt,STARR NOVA,0,12,6,6,0,0,0,0,7,2,16000105
 mythic,brawlBall,Pinhole Punt,STU,0,7,2,5,0,0,0,0,3,1,16000045
 mythic,brawlBall,Pinhole Punt,SURGE,0,14,4,10,0,0,2,1,9,1,16000038
-mythic,brawlBall,Pinhole Punt,TARA,0,3,1,2,0,0,2,1,0,0,16000017
+mythic,brawlBall,Pinhole Punt,TARA,0,4,1,3,0,0,2,1,1,0,16000017
 mythic,brawlBall,Pinhole Punt,THUNDER FROGS,0,20,14,6,0,0,6,5,6,2,16000111
 mythic,brawlBall,Pinhole Punt,TICK,0,2,1,1,0,0,0,0,2,1,16000022
 mythic,brawlBall,Pinhole Punt,TRUNK,0,2,1,1,0,0,0,0,1,0,16000096
@@ -11105,7 +11163,7 @@ mythic,gemGrab,Don't Leaf Me,SURGE,0,3,1,2,0,0,0,0,2,0,16000038
 mythic,gemGrab,Don't Leaf Me,TARA,0,1,0,1,0,0,0,0,1,0,16000017
 mythic,gemGrab,Don't Leaf Me,THUNDER FROGS,0,3,3,0,0,0,0,0,0,0,16000111
 mythic,gemGrab,Don't Leaf Me,VINCE,0,2,0,2,0,0,0,0,2,0,16000110
-mythic,gemGrab,Double Swoosh,*,191,0,0,0,0,0,0,0,0,0,
+mythic,gemGrab,Double Swoosh,*,193,0,0,0,0,0,0,0,0,0,
 mythic,gemGrab,Double Swoosh,8-BIT,0,10,5,5,0,2,0,0,10,5,16000027
 mythic,gemGrab,Double Swoosh,ALLI,0,6,4,2,0,9,0,0,2,2,16000095
 mythic,gemGrab,Double Swoosh,AMBER,0,25,14,11,0,40,7,2,10,7,16000040
@@ -11129,17 +11187,17 @@ mythic,gemGrab,Double Swoosh,COLT,0,11,5,6,0,0,6,3,0,0,16000001
 mythic,gemGrab,Double Swoosh,CORDELIUS,0,12,5,7,0,8,0,0,7,3,16000070
 mythic,gemGrab,Double Swoosh,COSMO,0,1,0,1,0,0,0,0,1,0,16000109
 mythic,gemGrab,Double Swoosh,CROW,0,25,15,10,0,4,3,1,14,9,16000012
-mythic,gemGrab,Double Swoosh,DAMIAN,0,2,0,2,0,8,0,0,2,0,16000104
+mythic,gemGrab,Double Swoosh,DAMIAN,0,4,2,2,0,8,0,0,4,2,16000104
 mythic,gemGrab,Double Swoosh,DARRYL,0,4,2,2,0,0,0,0,4,2,16000018
 mythic,gemGrab,Double Swoosh,DOUG,0,16,10,6,0,16,0,0,10,6,16000071
 mythic,gemGrab,Double Swoosh,DRACO,0,4,2,2,0,2,0,0,2,0,16000080
 mythic,gemGrab,Double Swoosh,DYNAMIKE,0,5,1,4,0,3,0,0,4,0,16000009
 mythic,gemGrab,Double Swoosh,EDGAR,0,44,18,26,0,102,7,1,17,9,16000043
 mythic,gemGrab,Double Swoosh,EL PRIMO,0,14,9,5,0,5,0,0,10,6,16000010
-mythic,gemGrab,Double Swoosh,EMZ,0,53,27,26,0,36,13,8,26,15,16000030
+mythic,gemGrab,Double Swoosh,EMZ,0,55,29,26,0,36,13,8,28,17,16000030
 mythic,gemGrab,Double Swoosh,FANG,0,18,7,11,0,2,3,1,7,1,16000054
 mythic,gemGrab,Double Swoosh,FRANK,0,9,4,5,0,4,1,1,6,2,16000020
-mythic,gemGrab,Double Swoosh,GALE,0,15,3,12,0,15,6,2,9,1,16000035
+mythic,gemGrab,Double Swoosh,GALE,0,17,3,14,0,15,6,2,9,1,16000035
 mythic,gemGrab,Double Swoosh,GIGI,0,1,1,0,0,5,0,0,0,0,16000100
 mythic,gemGrab,Double Swoosh,GLOWY,0,4,3,1,0,0,3,2,0,0,16000101
 mythic,gemGrab,Double Swoosh,GRAY,0,3,1,2,0,3,0,0,0,0,16000064
@@ -11148,7 +11206,7 @@ mythic,gemGrab,Double Swoosh,GROM,0,3,1,2,0,0,0,0,2,0,16000048
 mythic,gemGrab,Double Swoosh,GUS,0,11,4,7,0,0,0,0,9,4,16000061
 mythic,gemGrab,Double Swoosh,HANK,0,0,0,0,0,2,0,0,0,0,16000069
 mythic,gemGrab,Double Swoosh,JACKY,0,2,2,0,0,2,0,0,0,0,16000034
-mythic,gemGrab,Double Swoosh,JANET,0,13,5,8,0,2,7,3,3,1,16000057
+mythic,gemGrab,Double Swoosh,JANET,0,15,5,10,0,2,9,3,3,1,16000057
 mythic,gemGrab,Double Swoosh,JESSIE,0,9,5,4,0,6,6,4,2,0,16000007
 mythic,gemGrab,Double Swoosh,KENJI,0,2,1,1,0,0,0,0,1,1,16000085
 mythic,gemGrab,Double Swoosh,KIT,0,1,0,1,0,3,0,0,1,0,16000076
@@ -11156,7 +11214,7 @@ mythic,gemGrab,Double Swoosh,LARRY & LAWRIE,0,1,1,0,0,5,0,0,0,0,16000077
 mythic,gemGrab,Double Swoosh,LEON,0,18,6,12,0,0,0,0,10,4,16000023
 mythic,gemGrab,Double Swoosh,LILY,0,16,8,8,0,4,10,6,2,0,16000081
 mythic,gemGrab,Double Swoosh,LOLA,0,2,0,2,0,0,2,0,0,0,16000053
-mythic,gemGrab,Double Swoosh,LOU,0,15,10,5,0,11,9,5,2,2,16000041
+mythic,gemGrab,Double Swoosh,LOU,0,15,10,5,0,13,9,5,2,2,16000041
 mythic,gemGrab,Double Swoosh,LUMI,0,3,2,1,0,0,3,2,0,0,16000091
 mythic,gemGrab,Double Swoosh,MAISIE,0,6,4,2,0,0,3,1,1,1,16000068
 mythic,gemGrab,Double Swoosh,MANDY,0,2,1,1,0,3,1,1,1,0,16000065
@@ -11173,11 +11231,11 @@ mythic,gemGrab,Double Swoosh,NANI,0,3,1,2,0,0,0,0,0,0,16000036
 mythic,gemGrab,Double Swoosh,NITA,0,10,5,5,0,3,0,0,6,3,16000008
 mythic,gemGrab,Double Swoosh,NORI,0,9,3,6,0,12,3,2,2,0,16000107
 mythic,gemGrab,Double Swoosh,OLLIE,0,0,0,0,0,2,0,0,0,0,16000090
-mythic,gemGrab,Double Swoosh,OTIS,0,8,1,7,0,6,2,0,5,0,16000059
+mythic,gemGrab,Double Swoosh,OTIS,0,10,3,7,0,6,2,0,7,2,16000059
 mythic,gemGrab,Double Swoosh,PAM,0,6,4,2,0,4,3,2,3,2,16000016
 mythic,gemGrab,Double Swoosh,PEARL,0,23,12,11,0,4,7,4,13,6,16000072
 mythic,gemGrab,Double Swoosh,PENNY,0,5,3,2,0,4,0,0,3,1,16000019
-mythic,gemGrab,Double Swoosh,PIERCE,0,0,0,0,0,5,0,0,0,0,16000099
+mythic,gemGrab,Double Swoosh,PIERCE,0,0,0,0,0,7,0,0,0,0,16000099
 mythic,gemGrab,Double Swoosh,PIPER,0,1,0,1,0,4,0,0,0,0,16000015
 mythic,gemGrab,Double Swoosh,POCO,0,5,3,2,0,5,0,0,4,2,16000013
 mythic,gemGrab,Double Swoosh,REY,0,1,0,1,0,0,0,0,1,0,16000112
@@ -11190,16 +11248,16 @@ mythic,gemGrab,Double Swoosh,SANDY,0,10,5,5,0,2,2,0,5,2,16000028
 mythic,gemGrab,Double Swoosh,SHADE,0,3,1,2,0,15,3,1,0,0,16000086
 mythic,gemGrab,Double Swoosh,SHELLY,0,12,7,5,0,3,0,0,9,6,16000000
 mythic,gemGrab,Double Swoosh,SIRIUS,0,10,5,5,0,10,3,2,6,2,16000102
-mythic,gemGrab,Double Swoosh,SPIKE,0,36,20,16,0,10,13,5,9,7,16000005
+mythic,gemGrab,Double Swoosh,SPIKE,0,38,20,18,0,10,15,5,9,7,16000005
 mythic,gemGrab,Double Swoosh,SQUEAK,0,10,2,8,0,8,0,0,9,2,16000047
 mythic,gemGrab,Double Swoosh,STARR NOVA,0,12,9,3,0,4,3,3,9,6,16000105
 mythic,gemGrab,Double Swoosh,STU,0,2,0,2,0,9,0,0,2,0,16000045
-mythic,gemGrab,Double Swoosh,SURGE,0,51,29,22,0,64,2,1,24,12,16000038
-mythic,gemGrab,Double Swoosh,TARA,0,37,20,17,0,18,5,3,22,10,16000017
-mythic,gemGrab,Double Swoosh,THUNDER FROGS,0,9,5,4,0,27,2,0,3,2,16000111
+mythic,gemGrab,Double Swoosh,SURGE,0,51,29,22,0,66,2,1,24,12,16000038
+mythic,gemGrab,Double Swoosh,TARA,0,37,20,17,0,20,5,3,22,10,16000017
+mythic,gemGrab,Double Swoosh,THUNDER FROGS,0,9,5,4,0,29,2,0,3,2,16000111
 mythic,gemGrab,Double Swoosh,TICK,0,11,5,6,0,4,0,0,7,3,16000022
 mythic,gemGrab,Double Swoosh,TRUNK,0,4,2,2,0,0,0,0,4,2,16000096
-mythic,gemGrab,Double Swoosh,VINCE,0,11,8,3,0,7,6,5,5,3,16000110
+mythic,gemGrab,Double Swoosh,VINCE,0,11,8,3,0,9,6,5,5,3,16000110
 mythic,gemGrab,Double Swoosh,WENDY,0,1,1,0,0,3,0,0,0,0,16000108
 mythic,gemGrab,Double Swoosh,WILLOW,0,0,0,0,0,3,0,0,0,0,16000067
 mythic,gemGrab,Double Swoosh,ZIGGY,0,0,0,0,0,2,0,0,0,0,16000098
@@ -11314,7 +11372,7 @@ mythic,gemGrab,Emotional Detachment,THUNDER FROGS,0,11,11,0,0,0,9,9,1,1,16000111
 mythic,gemGrab,Emotional Detachment,TICK,0,6,3,3,0,0,0,0,3,1,16000022
 mythic,gemGrab,Emotional Detachment,TRUNK,0,1,0,1,0,0,0,0,1,0,16000096
 mythic,gemGrab,Emotional Detachment,VINCE,0,8,5,3,0,0,7,5,1,0,16000110
-mythic,gemGrab,Gem Fort,*,192,0,0,0,0,0,0,0,0,0,
+mythic,gemGrab,Gem Fort,*,195,0,0,0,0,0,0,0,0,0,
 mythic,gemGrab,Gem Fort,8-BIT,0,17,8,9,0,2,2,0,12,5,16000027
 mythic,gemGrab,Gem Fort,ALLI,0,7,4,3,0,12,2,0,0,0,16000095
 mythic,gemGrab,Gem Fort,AMBER,0,43,24,19,0,36,18,9,19,13,16000040
@@ -11323,7 +11381,7 @@ mythic,gemGrab,Gem Fort,ASH,0,13,7,6,0,14,3,2,4,2,16000051
 mythic,gemGrab,Gem Fort,BARLEY,0,1,0,1,0,3,0,0,1,0,16000006
 mythic,gemGrab,Gem Fort,BELLE,0,0,0,0,0,3,0,0,0,0,16000046
 mythic,gemGrab,Gem Fort,BERRY,0,2,0,2,0,2,0,0,2,0,16000082
-mythic,gemGrab,Gem Fort,BIBI,0,18,10,8,0,30,3,1,11,7,16000026
+mythic,gemGrab,Gem Fort,BIBI,0,21,12,9,0,30,3,1,14,9,16000026
 mythic,gemGrab,Gem Fort,BO,0,47,19,28,0,67,11,5,19,10,16000014
 mythic,gemGrab,Gem Fort,BOLT,0,16,10,6,0,4,7,6,2,1,16000106
 mythic,gemGrab,Gem Fort,BONNIE,0,7,2,5,0,2,0,0,5,2,16000058
@@ -11333,7 +11391,7 @@ mythic,gemGrab,Gem Fort,BUSTER,0,3,3,0,0,0,0,0,2,2,16000062
 mythic,gemGrab,Gem Fort,BUZZ,0,8,4,4,0,3,0,0,1,1,16000049
 mythic,gemGrab,Gem Fort,BYRON,0,1,0,1,0,0,0,0,1,0,16000042
 mythic,gemGrab,Gem Fort,CARL,0,8,2,6,0,5,2,0,5,1,16000025
-mythic,gemGrab,Gem Fort,CHESTER,0,48,26,22,0,20,13,5,18,14,16000063
+mythic,gemGrab,Gem Fort,CHESTER,0,51,28,23,0,20,13,5,21,16,16000063
 mythic,gemGrab,Gem Fort,CHUCK,0,5,3,2,0,0,5,3,0,0,16000073
 mythic,gemGrab,Gem Fort,CLANCY,0,10,7,3,0,5,0,0,8,7,16000083
 mythic,gemGrab,Gem Fort,COLETTE,0,19,7,12,0,6,7,2,11,5,16000039
@@ -11346,7 +11404,7 @@ mythic,gemGrab,Gem Fort,DARRYL,0,4,1,3,0,0,0,0,1,0,16000018
 mythic,gemGrab,Gem Fort,DOUG,0,3,1,2,0,2,1,1,2,0,16000071
 mythic,gemGrab,Gem Fort,DRACO,0,2,0,2,0,5,0,0,0,0,16000080
 mythic,gemGrab,Gem Fort,DYNAMIKE,0,5,2,3,0,2,0,0,3,2,16000009
-mythic,gemGrab,Gem Fort,EDGAR,0,45,26,19,0,105,10,4,18,13,16000043
+mythic,gemGrab,Gem Fort,EDGAR,0,45,26,19,0,111,10,4,18,13,16000043
 mythic,gemGrab,Gem Fort,EL PRIMO,0,11,6,5,0,3,0,0,6,2,16000010
 mythic,gemGrab,Gem Fort,EMZ,0,62,32,30,0,44,6,4,33,18,16000030
 mythic,gemGrab,Gem Fort,FANG,0,22,13,9,0,0,0,0,18,10,16000054
@@ -11354,10 +11412,10 @@ mythic,gemGrab,Gem Fort,FRANK,0,2,0,2,0,2,0,0,0,0,16000020
 mythic,gemGrab,Gem Fort,GALE,0,16,10,6,0,23,0,0,11,8,16000035
 mythic,gemGrab,Gem Fort,GIGI,0,6,2,4,0,3,0,0,0,0,16000100
 mythic,gemGrab,Gem Fort,GRAY,0,11,5,6,0,0,7,1,4,4,16000064
-mythic,gemGrab,Gem Fort,GRIFF,0,47,29,18,0,40,2,0,25,15,16000050
+mythic,gemGrab,Gem Fort,GRIFF,0,50,30,20,0,40,2,0,25,15,16000050
 mythic,gemGrab,Gem Fort,GUS,0,11,4,7,0,4,0,0,11,4,16000061
 mythic,gemGrab,Gem Fort,HANK,0,1,1,0,0,0,0,0,1,1,16000069
-mythic,gemGrab,Gem Fort,JANET,0,23,12,11,0,4,10,5,6,4,16000057
+mythic,gemGrab,Gem Fort,JANET,0,26,13,13,0,4,13,6,6,4,16000057
 mythic,gemGrab,Gem Fort,JESSIE,0,15,8,7,0,4,4,4,7,3,16000007
 mythic,gemGrab,Gem Fort,KAZE,0,4,1,3,0,0,0,0,3,1,16000094
 mythic,gemGrab,Gem Fort,KENJI,0,6,1,5,0,2,0,0,4,1,16000085
@@ -11373,7 +11431,7 @@ mythic,gemGrab,Gem Fort,MANDY,0,2,0,2,0,2,0,0,1,0,16000065
 mythic,gemGrab,Gem Fort,MAX,0,1,0,1,0,0,0,0,1,0,16000032
 mythic,gemGrab,Gem Fort,MEEPLE,0,6,3,3,0,2,0,0,1,0,16000089
 mythic,gemGrab,Gem Fort,MELODIE,0,2,2,0,0,8,0,0,2,2,16000078
-mythic,gemGrab,Gem Fort,MICO,0,9,3,6,0,27,2,0,4,2,16000075
+mythic,gemGrab,Gem Fort,MICO,0,9,3,6,0,30,2,0,4,2,16000075
 mythic,gemGrab,Gem Fort,MINA,0,7,3,4,0,6,0,0,5,1,16000097
 mythic,gemGrab,Gem Fort,MORTIS,0,28,14,14,0,30,2,0,18,9,16000011
 mythic,gemGrab,Gem Fort,MR. P,0,19,10,9,0,31,8,3,9,7,16000031
@@ -11388,7 +11446,7 @@ mythic,gemGrab,Gem Fort,PIPER,0,4,3,1,0,2,0,0,0,0,16000015
 mythic,gemGrab,Gem Fort,POCO,0,8,5,3,0,0,2,0,2,2,16000013
 mythic,gemGrab,Gem Fort,R-T,0,0,0,0,0,2,0,0,0,0,16000066
 mythic,gemGrab,Gem Fort,REY,0,1,1,0,0,0,1,1,0,0,16000112
-mythic,gemGrab,Gem Fort,RICO,0,58,20,38,0,52,7,1,37,15,16000004
+mythic,gemGrab,Gem Fort,RICO,0,61,22,39,0,52,7,1,40,17,16000004
 mythic,gemGrab,Gem Fort,ROSA,0,18,6,12,0,4,10,3,8,3,16000024
 mythic,gemGrab,Gem Fort,RUFFS,0,2,0,2,0,3,0,0,0,0,16000044
 mythic,gemGrab,Gem Fort,SAM,0,0,0,0,0,2,0,0,0,0,16000060
@@ -11397,16 +11455,16 @@ mythic,gemGrab,Gem Fort,SHADE,0,2,1,1,0,18,1,0,0,0,16000086
 mythic,gemGrab,Gem Fort,SHELLY,0,8,1,7,0,4,0,0,4,1,16000000
 mythic,gemGrab,Gem Fort,SIRIUS,0,15,8,7,0,7,8,5,5,3,16000102
 mythic,gemGrab,Gem Fort,SPIKE,0,29,17,12,0,9,2,0,21,14,16000005
-mythic,gemGrab,Gem Fort,SPROUT,0,2,0,2,0,0,0,0,0,0,16000037
+mythic,gemGrab,Gem Fort,SPROUT,0,5,1,4,0,0,0,0,0,0,16000037
 mythic,gemGrab,Gem Fort,SQUEAK,0,12,2,10,0,4,2,0,9,2,16000047
 mythic,gemGrab,Gem Fort,STARR NOVA,0,6,1,5,0,6,0,0,3,0,16000105
 mythic,gemGrab,Gem Fort,STU,0,14,9,5,0,5,0,0,11,8,16000045
-mythic,gemGrab,Gem Fort,SURGE,0,61,37,24,0,60,4,1,39,29,16000038
+mythic,gemGrab,Gem Fort,SURGE,0,61,37,24,0,63,4,1,39,29,16000038
 mythic,gemGrab,Gem Fort,TARA,0,22,15,7,0,12,5,5,6,4,16000017
-mythic,gemGrab,Gem Fort,THUNDER FROGS,0,10,3,7,0,39,3,1,4,0,16000111
+mythic,gemGrab,Gem Fort,THUNDER FROGS,0,10,3,7,0,42,3,1,4,0,16000111
 mythic,gemGrab,Gem Fort,TICK,0,11,5,6,0,15,0,0,6,1,16000022
 mythic,gemGrab,Gem Fort,TRUNK,0,1,1,0,0,2,0,0,1,1,16000096
-mythic,gemGrab,Gem Fort,VINCE,0,14,8,6,0,17,3,1,8,6,16000110
+mythic,gemGrab,Gem Fort,VINCE,0,14,8,6,0,20,3,1,8,6,16000110
 mythic,gemGrab,Gem Fort,WILLOW,0,2,0,2,0,0,0,0,0,0,16000067
 mythic,gemGrab,Hard Rock Mine,*,190,0,0,0,0,0,0,0,0,0,
 mythic,gemGrab,Hard Rock Mine,8-BIT,0,7,2,5,0,9,0,0,4,0,16000027
@@ -11715,7 +11773,7 @@ mythic,gemGrab,Ravenous Rapids,SURGE,0,1,1,0,0,0,1,1,0,0,16000038
 mythic,gemGrab,Ravenous Rapids,TARA,0,1,0,1,0,0,0,0,1,0,16000017
 mythic,gemGrab,Ravenous Rapids,TICK,0,2,1,1,0,0,0,0,1,0,16000022
 mythic,gemGrab,Ravenous Rapids,VINCE,0,1,0,1,0,0,0,0,1,0,16000110
-mythic,gemGrab,Undermine,*,299,0,0,0,0,0,0,0,0,0,
+mythic,gemGrab,Undermine,*,302,0,0,0,0,0,0,0,0,0,
 mythic,gemGrab,Undermine,8-BIT,0,21,13,8,0,7,0,0,7,2,16000027
 mythic,gemGrab,Undermine,ALLI,0,28,16,12,0,2,6,3,8,5,16000095
 mythic,gemGrab,Undermine,AMBER,0,39,15,24,0,40,4,0,25,13,16000040
@@ -11726,7 +11784,7 @@ mythic,gemGrab,Undermine,BEA,0,6,0,6,0,0,1,0,3,0,16000029
 mythic,gemGrab,Undermine,BELLE,0,4,2,2,0,0,0,0,2,1,16000046
 mythic,gemGrab,Undermine,BERRY,0,4,3,1,0,3,0,0,0,0,16000082
 mythic,gemGrab,Undermine,BIBI,0,28,14,14,0,16,5,3,17,7,16000026
-mythic,gemGrab,Undermine,BO,0,82,41,41,0,68,28,15,32,16,16000014
+mythic,gemGrab,Undermine,BO,0,82,41,41,0,71,28,15,32,16,16000014
 mythic,gemGrab,Undermine,BOLT,0,7,4,3,0,6,0,0,3,1,16000106
 mythic,gemGrab,Undermine,BONNIE,0,0,0,0,0,2,0,0,0,0,16000058
 mythic,gemGrab,Undermine,BROCK,0,40,21,19,0,4,2,2,22,10,16000003
@@ -11749,7 +11807,7 @@ mythic,gemGrab,Undermine,DARRYL,0,10,7,3,0,2,0,0,7,4,16000018
 mythic,gemGrab,Undermine,DOUG,0,7,4,3,0,0,0,0,0,0,16000071
 mythic,gemGrab,Undermine,DRACO,0,2,0,2,0,0,0,0,1,0,16000080
 mythic,gemGrab,Undermine,DYNAMIKE,0,17,13,4,0,3,0,0,9,8,16000009
-mythic,gemGrab,Undermine,EDGAR,0,62,27,35,0,134,13,9,29,10,16000043
+mythic,gemGrab,Undermine,EDGAR,0,62,27,35,0,137,13,9,29,10,16000043
 mythic,gemGrab,Undermine,EL PRIMO,0,12,7,5,0,6,5,3,5,2,16000010
 mythic,gemGrab,Undermine,EMZ,0,75,43,32,0,22,5,3,38,23,16000030
 mythic,gemGrab,Undermine,EVE,0,7,2,5,0,0,0,0,3,1,16000056
@@ -11760,12 +11818,12 @@ mythic,gemGrab,Undermine,GENE,0,4,0,4,0,3,0,0,4,0,16000021
 mythic,gemGrab,Undermine,GIGI,0,12,7,5,0,6,2,0,5,4,16000100
 mythic,gemGrab,Undermine,GLOWY,0,1,0,1,0,0,0,0,1,0,16000101
 mythic,gemGrab,Undermine,GRAY,0,14,10,4,0,0,9,8,5,2,16000064
-mythic,gemGrab,Undermine,GRIFF,0,87,39,48,0,20,15,6,45,21,16000050
+mythic,gemGrab,Undermine,GRIFF,0,90,40,50,0,20,15,6,48,22,16000050
 mythic,gemGrab,Undermine,GROM,0,7,1,6,0,0,0,0,6,0,16000048
 mythic,gemGrab,Undermine,GUS,0,6,2,4,0,18,1,1,0,0,16000061
 mythic,gemGrab,Undermine,HANK,0,0,0,0,0,6,0,0,0,0,16000069
 mythic,gemGrab,Undermine,JACKY,0,1,0,1,0,0,0,0,1,0,16000034
-mythic,gemGrab,Undermine,JANET,0,28,18,10,0,12,17,14,6,2,16000057
+mythic,gemGrab,Undermine,JANET,0,31,20,11,0,12,20,16,6,2,16000057
 mythic,gemGrab,Undermine,JESSIE,0,13,6,7,0,2,4,2,8,3,16000007
 mythic,gemGrab,Undermine,JUJU,0,1,1,0,0,0,0,0,1,1,16000087
 mythic,gemGrab,Undermine,KAZE,0,5,1,4,0,2,0,0,4,0,16000094
@@ -11773,9 +11831,9 @@ mythic,gemGrab,Undermine,KENJI,0,9,4,5,0,8,0,0,8,3,16000085
 mythic,gemGrab,Undermine,KIT,0,5,3,2,0,5,2,1,3,2,16000076
 mythic,gemGrab,Undermine,LARRY & LAWRIE,0,2,1,1,0,4,0,0,2,1,16000077
 mythic,gemGrab,Undermine,LEON,0,35,12,23,0,5,0,0,22,6,16000023
-mythic,gemGrab,Undermine,LILY,0,10,4,6,0,4,2,0,4,1,16000081
+mythic,gemGrab,Undermine,LILY,0,13,5,8,0,4,2,0,7,2,16000081
 mythic,gemGrab,Undermine,LOLA,0,7,6,1,0,0,6,5,1,1,16000053
-mythic,gemGrab,Undermine,LOU,0,31,14,17,0,41,11,5,14,9,16000041
+mythic,gemGrab,Undermine,LOU,0,31,14,17,0,44,11,5,14,9,16000041
 mythic,gemGrab,Undermine,LUMI,0,7,5,2,0,3,0,0,5,3,16000091
 mythic,gemGrab,Undermine,MAISIE,0,6,1,5,0,0,3,1,2,0,16000068
 mythic,gemGrab,Undermine,MANDY,0,9,4,5,0,9,0,0,4,2,16000065
@@ -11805,89 +11863,89 @@ mythic,gemGrab,Undermine,ROSA,0,20,8,12,0,5,7,5,11,1,16000024
 mythic,gemGrab,Undermine,RUBY,0,1,0,1,0,0,0,0,1,0,16000113
 mythic,gemGrab,Undermine,RUFFS,0,3,3,0,0,3,0,0,2,2,16000044
 mythic,gemGrab,Undermine,SAM,0,0,0,0,0,2,0,0,0,0,16000060
-mythic,gemGrab,Undermine,SANDY,0,11,6,5,0,0,3,2,3,0,16000028
+mythic,gemGrab,Undermine,SANDY,0,14,7,7,0,0,3,2,6,1,16000028
 mythic,gemGrab,Undermine,SHADE,0,2,1,1,0,28,0,0,1,0,16000086
 mythic,gemGrab,Undermine,SHELLY,0,5,2,3,0,3,0,0,3,1,16000000
 mythic,gemGrab,Undermine,SIRIUS,0,7,3,4,0,5,0,0,3,1,16000102
-mythic,gemGrab,Undermine,SPIKE,0,66,26,40,0,4,10,3,36,16,16000005
+mythic,gemGrab,Undermine,SPIKE,0,69,28,41,0,4,13,5,36,16,16000005
 mythic,gemGrab,Undermine,SPROUT,0,1,0,1,0,2,0,0,1,0,16000037
 mythic,gemGrab,Undermine,SQUEAK,0,21,14,7,0,17,2,1,11,6,16000047
 mythic,gemGrab,Undermine,STARR NOVA,0,18,10,8,0,9,0,0,9,3,16000105
 mythic,gemGrab,Undermine,STU,0,14,10,4,0,22,0,0,10,8,16000045
-mythic,gemGrab,Undermine,SURGE,0,63,37,26,0,40,14,7,32,22,16000038
+mythic,gemGrab,Undermine,SURGE,0,63,37,26,0,43,14,7,32,22,16000038
 mythic,gemGrab,Undermine,TARA,0,55,30,25,0,9,20,13,27,13,16000017
-mythic,gemGrab,Undermine,THUNDER FROGS,0,27,19,8,0,46,12,9,10,6,16000111
+mythic,gemGrab,Undermine,THUNDER FROGS,0,27,19,8,0,52,12,9,10,6,16000111
 mythic,gemGrab,Undermine,TICK,0,27,10,17,0,25,6,3,15,4,16000022
 mythic,gemGrab,Undermine,TRUNK,0,3,2,1,0,3,0,0,3,2,16000096
-mythic,gemGrab,Undermine,VINCE,0,33,18,15,0,16,9,6,14,6,16000110
+mythic,gemGrab,Undermine,VINCE,0,36,20,16,0,16,12,8,14,6,16000110
 mythic,gemGrab,Undermine,WENDY,0,2,1,1,0,3,2,1,0,0,16000108
 mythic,gemGrab,Undermine,WILLOW,0,1,1,0,0,0,0,0,0,0,16000067
 mythic,gemGrab,Undermine,ZIGGY,0,3,2,1,0,0,0,0,3,2,16000098
 mythic,gemGrab2v2,Buddy Brawl,*,1,0,0,0,0,0,0,0,0,0,
 mythic,gemGrab2v2,Buddy Brawl,REY,0,2,1,1,0,0,0,0,1,0,16000112
 mythic,gemGrab2v2,Buddy Brawl,RUBY,0,2,1,1,0,0,1,1,1,0,16000113
-mythic,heist,Bridge Too Far,*,149,0,0,0,0,0,0,0,0,0,
-mythic,heist,Bridge Too Far,8-BIT,0,59,36,23,0,57,12,8,26,18,16000027
+mythic,heist,Bridge Too Far,*,155,0,0,0,0,0,0,0,0,0,
+mythic,heist,Bridge Too Far,8-BIT,0,63,36,27,0,57,12,8,30,18,16000027
 mythic,heist,Bridge Too Far,ALLI,0,6,2,4,0,8,2,2,2,0,16000095
 mythic,heist,Bridge Too Far,AMBER,0,50,24,26,0,25,13,7,25,12,16000040
-mythic,heist,Bridge Too Far,ANGELO,0,12,10,2,0,21,0,0,9,7,16000079
+mythic,heist,Bridge Too Far,ANGELO,0,12,10,2,0,23,0,0,9,7,16000079
 mythic,heist,Bridge Too Far,ASH,0,0,0,0,0,3,0,0,0,0,16000051
 mythic,heist,Bridge Too Far,BARLEY,0,3,1,2,0,3,0,0,3,1,16000006
 mythic,heist,Bridge Too Far,BEA,0,4,0,4,0,3,0,0,2,0,16000029
 mythic,heist,Bridge Too Far,BELLE,0,3,3,0,0,3,0,0,0,0,16000046
 mythic,heist,Bridge Too Far,BIBI,0,4,1,3,0,0,0,0,1,0,16000026
-mythic,heist,Bridge Too Far,BO,0,34,19,15,0,2,0,0,24,14,16000014
+mythic,heist,Bridge Too Far,BO,0,36,21,15,0,2,0,0,24,14,16000014
 mythic,heist,Bridge Too Far,BOLT,0,0,0,0,0,3,0,0,0,0,16000106
 mythic,heist,Bridge Too Far,BONNIE,0,4,4,0,0,3,0,0,4,4,16000058
-mythic,heist,Bridge Too Far,BROCK,0,57,28,29,0,61,14,7,32,16,16000003
+mythic,heist,Bridge Too Far,BROCK,0,59,28,31,0,65,14,7,32,16,16000003
 mythic,heist,Bridge Too Far,BULL,0,11,5,6,0,6,0,0,1,1,16000002
 mythic,heist,Bridge Too Far,BYRON,0,11,3,8,0,2,0,0,4,0,16000042
-mythic,heist,Bridge Too Far,CARL,0,14,8,6,0,0,5,3,5,3,16000025
+mythic,heist,Bridge Too Far,CARL,0,14,8,6,0,2,5,3,5,3,16000025
 mythic,heist,Bridge Too Far,CHARLIE,0,2,1,1,0,0,2,1,0,0,16000074
 mythic,heist,Bridge Too Far,CHESTER,0,0,0,0,0,6,0,0,0,0,16000063
-mythic,heist,Bridge Too Far,CHUCK,0,21,8,13,0,75,0,0,10,4,16000073
+mythic,heist,Bridge Too Far,CHUCK,0,23,10,13,0,81,2,2,10,4,16000073
 mythic,heist,Bridge Too Far,CLANCY,0,2,0,2,0,0,2,0,0,0,16000083
-mythic,heist,Bridge Too Far,COLETTE,0,46,20,26,0,46,7,1,20,11,16000039
-mythic,heist,Bridge Too Far,COLT,0,72,38,33,1,29,9,5,45,23,16000001
+mythic,heist,Bridge Too Far,COLETTE,0,48,22,26,0,46,9,3,20,11,16000039
+mythic,heist,Bridge Too Far,COLT,0,76,40,35,1,31,9,5,45,23,16000001
 mythic,heist,Bridge Too Far,CORDELIUS,0,2,2,0,0,0,2,2,0,0,16000070
 mythic,heist,Bridge Too Far,CROW,0,9,6,3,0,2,0,0,8,6,16000012
 mythic,heist,Bridge Too Far,DAMIAN,0,0,0,0,0,2,0,0,0,0,16000104
 mythic,heist,Bridge Too Far,DARRYL,0,2,0,2,0,3,0,0,0,0,16000018
 mythic,heist,Bridge Too Far,DYNAMIKE,0,0,0,0,0,3,0,0,0,0,16000009
-mythic,heist,Bridge Too Far,EDGAR,0,42,24,18,0,27,5,4,21,12,16000043
+mythic,heist,Bridge Too Far,EDGAR,0,46,26,20,0,29,5,4,25,14,16000043
 mythic,heist,Bridge Too Far,EL PRIMO,0,2,0,2,0,2,0,0,0,0,16000010
 mythic,heist,Bridge Too Far,EMZ,0,2,0,2,0,2,0,0,1,0,16000030
-mythic,heist,Bridge Too Far,EVE,0,3,3,0,0,2,0,0,2,2,16000056
+mythic,heist,Bridge Too Far,EVE,0,3,3,0,0,6,0,0,2,2,16000056
 mythic,heist,Bridge Too Far,FANG,0,5,2,3,0,3,0,0,2,0,16000054
 mythic,heist,Bridge Too Far,FRANK,0,5,2,3,0,2,0,0,5,2,16000020
 mythic,heist,Bridge Too Far,GENE,0,0,0,0,0,2,0,0,0,0,16000021
 mythic,heist,Bridge Too Far,GIGI,0,0,0,0,0,5,0,0,0,0,16000100
 mythic,heist,Bridge Too Far,GLOWY,0,3,1,2,0,0,0,0,3,1,16000101
 mythic,heist,Bridge Too Far,GRAY,0,0,0,0,0,3,0,0,0,0,16000064
-mythic,heist,Bridge Too Far,GRIFF,0,12,5,7,0,8,3,2,7,3,16000050
+mythic,heist,Bridge Too Far,GRIFF,0,14,5,9,0,10,3,2,9,3,16000050
 mythic,heist,Bridge Too Far,GROM,0,0,0,0,0,2,0,0,0,0,16000048
 mythic,heist,Bridge Too Far,GUS,0,3,1,2,0,0,3,1,0,0,16000061
 mythic,heist,Bridge Too Far,JACKY,0,0,0,0,0,2,0,0,0,0,16000034
 mythic,heist,Bridge Too Far,JANET,0,1,0,1,0,0,0,0,1,0,16000057
-mythic,heist,Bridge Too Far,JESSIE,0,35,14,20,1,29,7,4,21,5,16000007
-mythic,heist,Bridge Too Far,KAZE,0,14,7,7,0,3,12,7,0,0,16000094
+mythic,heist,Bridge Too Far,JESSIE,0,37,16,20,1,29,7,4,23,7,16000007
+mythic,heist,Bridge Too Far,KAZE,0,14,7,7,0,5,12,7,0,0,16000094
 mythic,heist,Bridge Too Far,KENJI,0,0,0,0,0,3,0,0,0,0,16000085
 mythic,heist,Bridge Too Far,LEON,0,0,0,0,0,5,0,0,0,0,16000023
 mythic,heist,Bridge Too Far,LILY,0,0,0,0,0,2,0,0,0,0,16000081
 mythic,heist,Bridge Too Far,LOLA,0,2,2,0,0,0,0,0,2,2,16000053
-mythic,heist,Bridge Too Far,LOU,0,3,1,2,0,0,0,0,0,0,16000041
-mythic,heist,Bridge Too Far,MANDY,0,53,23,30,0,69,21,7,21,12,16000065
+mythic,heist,Bridge Too Far,LOU,0,3,1,2,0,2,0,0,0,0,16000041
+mythic,heist,Bridge Too Far,MANDY,0,57,25,32,0,69,21,7,23,12,16000065
 mythic,heist,Bridge Too Far,MAX,0,2,0,2,0,0,0,0,0,0,16000032
 mythic,heist,Bridge Too Far,MEG,0,0,0,0,0,2,0,0,0,0,16000052
-mythic,heist,Bridge Too Far,MELODIE,0,44,26,17,1,62,10,6,22,12,16000078
-mythic,heist,Bridge Too Far,MICO,0,13,9,3,1,56,0,0,7,7,16000075
+mythic,heist,Bridge Too Far,MELODIE,0,44,26,17,1,64,10,6,22,12,16000078
+mythic,heist,Bridge Too Far,MICO,0,13,9,3,1,58,0,0,7,7,16000075
 mythic,heist,Bridge Too Far,MR. P,0,2,0,2,0,5,2,0,0,0,16000031
-mythic,heist,Bridge Too Far,NAJIA,0,0,0,0,0,2,0,0,0,0,16000103
-mythic,heist,Bridge Too Far,NANI,0,20,11,9,0,8,5,2,7,4,16000036
+mythic,heist,Bridge Too Far,NAJIA,0,0,0,0,0,4,0,0,0,0,16000103
+mythic,heist,Bridge Too Far,NANI,0,22,13,9,0,8,5,2,9,6,16000036
 mythic,heist,Bridge Too Far,NITA,0,8,4,4,0,7,0,0,3,2,16000008
-mythic,heist,Bridge Too Far,NORI,0,45,22,23,0,37,24,10,10,4,16000107
+mythic,heist,Bridge Too Far,NORI,0,49,24,25,0,37,28,12,10,4,16000107
 mythic,heist,Bridge Too Far,OTIS,0,11,6,5,0,6,0,0,8,5,16000059
-mythic,heist,Bridge Too Far,PAM,0,0,0,0,0,1,0,0,0,0,16000016
+mythic,heist,Bridge Too Far,PAM,0,2,0,2,0,1,0,0,2,0,16000016
 mythic,heist,Bridge Too Far,PEARL,0,3,2,1,0,0,3,2,0,0,16000072
 mythic,heist,Bridge Too Far,PENNY,0,2,1,1,0,8,0,0,1,0,16000019
 mythic,heist,Bridge Too Far,PIERCE,0,25,10,15,0,12,1,0,14,7,16000099
@@ -11904,7 +11962,7 @@ mythic,heist,Bridge Too Far,SURGE,0,9,4,4,1,0,0,0,9,4,16000038
 mythic,heist,Bridge Too Far,THUNDER FROGS,0,4,2,2,0,6,0,0,4,2,16000111
 mythic,heist,Bridge Too Far,TICK,0,0,0,0,0,4,0,0,0,0,16000022
 mythic,heist,Bridge Too Far,VINCE,0,3,1,1,1,6,0,0,3,1,16000110
-mythic,heist,Bridge Too Far,WENDY,0,0,0,0,0,6,0,0,0,0,16000108
+mythic,heist,Bridge Too Far,WENDY,0,0,0,0,0,8,0,0,0,0,16000108
 mythic,heist,Bridge Too Far,ZIGGY,0,0,0,0,0,2,0,0,0,0,16000098
 mythic,heist,Fires Across,*,32,0,0,0,0,0,0,0,0,0,
 mythic,heist,Fires Across,8-BIT,0,18,12,6,0,0,3,3,5,4,16000027
@@ -11981,17 +12039,17 @@ mythic,heist,GG 2.0,PENNY,0,1,1,0,0,0,0,0,0,0,16000019
 mythic,heist,GG 2.0,RICO,0,1,0,1,0,0,0,0,1,0,16000004
 mythic,heist,GG 2.0,SIRIUS,0,1,1,0,0,0,0,0,1,1,16000102
 mythic,heist,GG 2.0,WENDY,0,1,1,0,0,0,0,0,1,1,16000108
-mythic,heist,Hot Potato,*,277,0,0,0,0,0,0,0,0,0,
+mythic,heist,Hot Potato,*,280,0,0,0,0,0,0,0,0,0,
 mythic,heist,Hot Potato,8-BIT,0,71,36,34,1,29,14,7,42,19,16000027
 mythic,heist,Hot Potato,ALLI,0,5,4,1,0,0,2,2,3,2,16000095
 mythic,heist,Hot Potato,AMBER,0,37,19,17,1,31,21,9,7,4,16000040
 mythic,heist,Hot Potato,ASH,0,1,0,1,0,2,0,0,1,0,16000051
 mythic,heist,Hot Potato,BARLEY,0,10,3,7,0,0,2,0,7,2,16000006
 mythic,heist,Hot Potato,BELLE,0,5,1,4,0,0,0,0,4,0,16000046
-mythic,heist,Hot Potato,BERRY,0,18,4,14,0,2,4,2,9,0,16000082
+mythic,heist,Hot Potato,BERRY,0,21,6,15,0,2,4,2,12,2,16000082
 mythic,heist,Hot Potato,BIBI,0,25,9,16,0,13,0,0,18,6,16000026
 mythic,heist,Hot Potato,BO,0,24,17,7,0,5,1,1,15,9,16000014
-mythic,heist,Hot Potato,BOLT,0,13,7,6,0,0,2,0,0,0,16000106
+mythic,heist,Hot Potato,BOLT,0,13,7,6,0,3,2,0,0,0,16000106
 mythic,heist,Hot Potato,BONNIE,0,1,0,1,0,3,0,0,1,0,16000058
 mythic,heist,Hot Potato,BROCK,0,53,21,32,0,18,4,2,22,5,16000003
 mythic,heist,Hot Potato,BULL,0,55,30,24,1,19,4,1,30,19,16000002
@@ -12000,28 +12058,28 @@ mythic,heist,Hot Potato,BUZZ,0,4,1,3,0,0,3,1,1,0,16000049
 mythic,heist,Hot Potato,BYRON,0,1,0,1,0,0,0,0,1,0,16000042
 mythic,heist,Hot Potato,CARL,0,13,7,6,0,4,4,1,5,2,16000025
 mythic,heist,Hot Potato,CHESTER,0,3,1,2,0,19,0,0,2,0,16000063
-mythic,heist,Hot Potato,CHUCK,0,34,19,15,0,96,4,1,18,9,16000073
+mythic,heist,Hot Potato,CHUCK,0,34,19,15,0,99,4,1,18,9,16000073
 mythic,heist,Hot Potato,CLANCY,0,8,5,3,0,2,0,0,4,1,16000083
 mythic,heist,Hot Potato,COLETTE,0,74,42,32,0,35,14,8,31,15,16000039
 mythic,heist,Hot Potato,COLT,0,79,35,44,0,18,16,6,33,13,16000001
 mythic,heist,Hot Potato,CORDELIUS,0,20,6,13,1,0,0,0,11,4,16000070
 mythic,heist,Hot Potato,COSMO,0,2,1,1,0,0,0,0,1,0,16000109
-mythic,heist,Hot Potato,CROW,0,10,5,5,0,4,0,0,8,5,16000012
+mythic,heist,Hot Potato,CROW,0,13,6,7,0,4,0,0,8,5,16000012
 mythic,heist,Hot Potato,DARRYL,0,9,5,4,0,2,0,0,8,4,16000018
 mythic,heist,Hot Potato,DOUG,0,0,0,0,0,3,0,0,0,0,16000071
 mythic,heist,Hot Potato,DRACO,0,1,1,0,0,2,0,0,1,1,16000080
 mythic,heist,Hot Potato,DYNAMIKE,0,17,3,14,0,12,2,1,12,0,16000009
-mythic,heist,Hot Potato,EDGAR,0,79,37,42,0,91,11,8,48,20,16000043
+mythic,heist,Hot Potato,EDGAR,0,82,39,43,0,91,11,8,51,22,16000043
 mythic,heist,Hot Potato,EL PRIMO,0,7,1,6,0,2,4,0,2,1,16000010
 mythic,heist,Hot Potato,EMZ,0,41,18,23,0,7,5,2,16,4,16000030
 mythic,heist,Hot Potato,EVE,0,0,0,0,0,2,0,0,0,0,16000056
 mythic,heist,Hot Potato,FANG,0,2,0,2,0,2,0,0,2,0,16000054
-mythic,heist,Hot Potato,FRANK,0,9,3,6,0,0,0,0,8,2,16000020
+mythic,heist,Hot Potato,FRANK,0,12,4,8,0,0,3,1,8,2,16000020
 mythic,heist,Hot Potato,GALE,0,3,3,0,0,5,0,0,3,3,16000035
 mythic,heist,Hot Potato,GIGI,0,6,4,2,0,6,0,0,4,2,16000100
 mythic,heist,Hot Potato,GLOWY,0,2,2,0,0,2,2,2,0,0,16000101
 mythic,heist,Hot Potato,GRAY,0,0,0,0,0,2,0,0,0,0,16000064
-mythic,heist,Hot Potato,GRIFF,0,66,35,31,0,17,1,0,45,27,16000050
+mythic,heist,Hot Potato,GRIFF,0,69,37,32,0,17,1,0,48,29,16000050
 mythic,heist,Hot Potato,GROM,0,2,1,1,0,0,0,0,2,1,16000048
 mythic,heist,Hot Potato,GUS,0,0,0,0,0,4,0,0,0,0,16000061
 mythic,heist,Hot Potato,HANK,0,3,2,1,0,2,3,2,0,0,16000069
@@ -12033,11 +12091,11 @@ mythic,heist,Hot Potato,JUJU,0,3,1,2,0,0,0,0,3,1,16000087
 mythic,heist,Hot Potato,KAZE,0,40,23,16,1,2,32,21,7,2,16000094
 mythic,heist,Hot Potato,KENJI,0,2,1,1,0,2,0,0,2,1,16000085
 mythic,heist,Hot Potato,KIT,0,2,0,2,0,0,0,0,0,0,16000076
-mythic,heist,Hot Potato,LARRY & LAWRIE,0,6,4,2,0,5,0,0,1,0,16000077
+mythic,heist,Hot Potato,LARRY & LAWRIE,0,6,4,2,0,8,0,0,1,0,16000077
 mythic,heist,Hot Potato,LEON,0,3,0,3,0,2,0,0,3,0,16000023
 mythic,heist,Hot Potato,LILY,0,8,1,7,0,0,2,1,5,0,16000081
 mythic,heist,Hot Potato,LOLA,0,1,1,0,0,0,0,0,1,1,16000053
-mythic,heist,Hot Potato,LOU,0,6,2,4,0,12,1,1,4,0,16000041
+mythic,heist,Hot Potato,LOU,0,6,2,4,0,15,1,1,4,0,16000041
 mythic,heist,Hot Potato,LUMI,0,3,1,2,0,2,0,0,3,1,16000091
 mythic,heist,Hot Potato,MAISIE,0,2,0,2,0,2,0,0,1,0,16000068
 mythic,heist,Hot Potato,MANDY,0,48,17,31,0,11,9,2,20,6,16000065
@@ -12053,17 +12111,17 @@ mythic,heist,Hot Potato,MR. P,0,4,3,1,0,6,0,0,1,0,16000031
 mythic,heist,Hot Potato,NAJIA,0,0,0,0,0,4,0,0,0,0,16000103
 mythic,heist,Hot Potato,NANI,0,0,0,0,0,4,0,0,0,0,16000036
 mythic,heist,Hot Potato,NITA,0,59,32,27,0,11,5,5,37,16,16000008
-mythic,heist,Hot Potato,NORI,0,68,44,24,0,54,11,7,37,24,16000107
+mythic,heist,Hot Potato,NORI,0,68,44,24,0,57,11,7,37,24,16000107
 mythic,heist,Hot Potato,OTIS,0,12,2,10,0,7,3,1,4,0,16000059
 mythic,heist,Hot Potato,PAM,0,1,1,0,0,0,0,0,1,1,16000016
 mythic,heist,Hot Potato,PEARL,0,6,4,2,0,2,2,2,2,0,16000072
-mythic,heist,Hot Potato,PENNY,0,19,5,14,0,10,0,0,11,2,16000019
+mythic,heist,Hot Potato,PENNY,0,19,5,14,0,13,0,0,11,2,16000019
 mythic,heist,Hot Potato,PIERCE,0,6,2,4,0,0,0,0,3,1,16000099
 mythic,heist,Hot Potato,PIPER,0,4,0,4,0,2,0,0,3,0,16000015
 mythic,heist,Hot Potato,POCO,0,14,9,5,0,0,0,0,4,2,16000013
 mythic,heist,Hot Potato,R-T,0,1,0,1,0,0,0,0,1,0,16000066
 mythic,heist,Hot Potato,REY,0,21,19,2,0,0,11,11,3,1,16000112
-mythic,heist,Hot Potato,RICO,0,114,51,63,0,36,25,12,60,27,16000004
+mythic,heist,Hot Potato,RICO,0,117,52,65,0,36,25,12,60,27,16000004
 mythic,heist,Hot Potato,ROSA,0,0,0,0,0,4,0,0,0,0,16000024
 mythic,heist,Hot Potato,RUBY,0,35,23,12,0,0,7,4,11,4,16000113
 mythic,heist,Hot Potato,RUFFS,0,1,1,0,0,0,0,0,0,0,16000044
@@ -12214,8 +12272,8 @@ mythic,heist,Jedna,THUNDER FROGS,0,2,0,2,0,0,0,0,2,0,16000111
 mythic,heist,Jedna,TICK,0,2,0,2,0,0,0,0,2,0,16000022
 mythic,heist,Jedna,WILLOW,0,2,1,1,0,0,0,0,2,1,16000067
 mythic,heist,Jedna,ZIGGY,0,1,0,1,0,0,0,0,1,0,16000098
-mythic,heist,Kaboom Canyon,*,173,0,0,0,0,0,0,0,0,0,
-mythic,heist,Kaboom Canyon,8-BIT,0,52,37,14,1,25,6,6,21,14,16000027
+mythic,heist,Kaboom Canyon,*,175,0,0,0,0,0,0,0,0,0,
+mythic,heist,Kaboom Canyon,8-BIT,0,52,37,14,1,27,6,6,21,14,16000027
 mythic,heist,Kaboom Canyon,ALLI,0,9,7,2,0,0,5,4,0,0,16000095
 mythic,heist,Kaboom Canyon,AMBER,0,50,21,27,2,33,34,16,8,3,16000040
 mythic,heist,Kaboom Canyon,ANGELO,0,12,4,8,0,2,9,2,3,2,16000079
@@ -12227,8 +12285,8 @@ mythic,heist,Kaboom Canyon,BIBI,0,7,5,2,0,7,0,0,6,4,16000026
 mythic,heist,Kaboom Canyon,BO,0,37,22,14,1,17,1,1,21,11,16000014
 mythic,heist,Kaboom Canyon,BOLT,0,2,2,0,0,4,0,0,2,2,16000106
 mythic,heist,Kaboom Canyon,BONNIE,0,6,4,2,0,0,0,0,5,3,16000058
-mythic,heist,Kaboom Canyon,BROCK,0,51,22,29,0,49,4,2,31,13,16000003
-mythic,heist,Kaboom Canyon,BULL,0,23,9,13,1,11,5,1,10,1,16000002
+mythic,heist,Kaboom Canyon,BROCK,0,51,22,29,0,51,4,2,31,13,16000003
+mythic,heist,Kaboom Canyon,BULL,0,25,9,15,1,11,5,1,12,1,16000002
 mythic,heist,Kaboom Canyon,BUSTER,0,0,0,0,0,2,0,0,0,0,16000062
 mythic,heist,Kaboom Canyon,BUZZ,0,2,2,0,0,0,0,0,0,0,16000049
 mythic,heist,Kaboom Canyon,BYRON,0,2,0,2,0,0,0,0,2,0,16000042
@@ -12237,7 +12295,7 @@ mythic,heist,Kaboom Canyon,CHARLIE,0,4,4,0,0,0,0,0,4,4,16000074
 mythic,heist,Kaboom Canyon,CHESTER,0,4,4,0,0,8,0,0,2,2,16000063
 mythic,heist,Kaboom Canyon,CHUCK,0,15,4,11,0,55,2,2,7,2,16000073
 mythic,heist,Kaboom Canyon,CLANCY,0,3,2,1,0,2,0,0,0,0,16000083
-mythic,heist,Kaboom Canyon,COLETTE,0,65,23,41,1,20,12,3,28,10,16000039
+mythic,heist,Kaboom Canyon,COLETTE,0,65,23,41,1,22,12,3,28,10,16000039
 mythic,heist,Kaboom Canyon,COLT,0,78,44,33,1,24,1,1,49,27,16000001
 mythic,heist,Kaboom Canyon,CORDELIUS,0,4,2,2,0,0,0,0,2,0,16000070
 mythic,heist,Kaboom Canyon,COSMO,0,3,1,2,0,0,0,0,3,1,16000109
@@ -12246,9 +12304,9 @@ mythic,heist,Kaboom Canyon,DARRYL,0,2,2,0,0,3,0,0,0,0,16000018
 mythic,heist,Kaboom Canyon,DOUG,0,3,2,1,0,0,0,0,0,0,16000071
 mythic,heist,Kaboom Canyon,DRACO,0,2,0,2,0,9,0,0,2,0,16000080
 mythic,heist,Kaboom Canyon,DYNAMIKE,0,3,1,2,0,1,0,0,2,0,16000009
-mythic,heist,Kaboom Canyon,EDGAR,0,35,20,14,1,101,0,0,29,15,16000043
+mythic,heist,Kaboom Canyon,EDGAR,0,35,20,14,1,103,0,0,29,15,16000043
 mythic,heist,Kaboom Canyon,EL PRIMO,0,1,0,1,0,2,0,0,1,0,16000010
-mythic,heist,Kaboom Canyon,EMZ,0,23,7,16,0,0,2,0,16,3,16000030
+mythic,heist,Kaboom Canyon,EMZ,0,25,7,18,0,0,2,0,18,3,16000030
 mythic,heist,Kaboom Canyon,EVE,0,8,3,5,0,2,3,0,3,1,16000056
 mythic,heist,Kaboom Canyon,FANG,0,1,0,1,0,5,0,0,1,0,16000054
 mythic,heist,Kaboom Canyon,FINX,0,4,3,1,0,3,0,0,1,1,16000092
@@ -12256,7 +12314,7 @@ mythic,heist,Kaboom Canyon,FRANK,0,1,0,1,0,9,0,0,1,0,16000020
 mythic,heist,Kaboom Canyon,GENE,0,0,0,0,0,6,0,0,0,0,16000021
 mythic,heist,Kaboom Canyon,GIGI,0,0,0,0,0,8,0,0,0,0,16000100
 mythic,heist,Kaboom Canyon,GLOWY,0,2,1,1,0,2,0,0,2,1,16000101
-mythic,heist,Kaboom Canyon,GRIFF,0,52,17,34,1,31,13,5,28,7,16000050
+mythic,heist,Kaboom Canyon,GRIFF,0,54,19,34,1,31,13,5,28,7,16000050
 mythic,heist,Kaboom Canyon,GROM,0,1,1,0,0,3,0,0,1,1,16000048
 mythic,heist,Kaboom Canyon,GUS,0,2,2,0,0,0,0,0,0,0,16000061
 mythic,heist,Kaboom Canyon,HANK,0,0,0,0,0,3,0,0,0,0,16000069
@@ -12271,8 +12329,8 @@ mythic,heist,Kaboom Canyon,LILY,0,8,3,5,0,0,3,2,3,1,16000081
 mythic,heist,Kaboom Canyon,LOLA,0,10,7,3,0,0,0,0,2,0,16000053
 mythic,heist,Kaboom Canyon,LOU,0,2,0,2,0,2,0,0,0,0,16000041
 mythic,heist,Kaboom Canyon,LUMI,0,1,0,1,0,0,0,0,1,0,16000091
-mythic,heist,Kaboom Canyon,MANDY,0,29,8,21,0,16,6,0,14,4,16000065
-mythic,heist,Kaboom Canyon,MELODIE,0,41,25,16,0,48,15,10,11,5,16000078
+mythic,heist,Kaboom Canyon,MANDY,0,29,8,21,0,18,6,0,14,4,16000065
+mythic,heist,Kaboom Canyon,MELODIE,0,43,27,16,0,48,15,10,11,5,16000078
 mythic,heist,Kaboom Canyon,MICO,0,40,17,23,0,73,4,1,36,16,16000075
 mythic,heist,Kaboom Canyon,MINA,0,0,0,0,0,4,0,0,0,0,16000097
 mythic,heist,Kaboom Canyon,MOE,0,0,0,0,0,2,0,0,0,0,16000084
@@ -12281,14 +12339,14 @@ mythic,heist,Kaboom Canyon,MR. P,0,11,8,2,1,4,4,4,6,3,16000031
 mythic,heist,Kaboom Canyon,NAJIA,0,1,1,0,0,2,0,0,0,0,16000103
 mythic,heist,Kaboom Canyon,NANI,0,7,3,4,0,0,0,0,4,1,16000036
 mythic,heist,Kaboom Canyon,NITA,0,9,4,5,0,9,0,0,4,0,16000008
-mythic,heist,Kaboom Canyon,NORI,0,63,42,21,0,63,34,24,15,7,16000107
+mythic,heist,Kaboom Canyon,NORI,0,65,42,23,0,63,34,24,17,7,16000107
 mythic,heist,Kaboom Canyon,OTIS,0,13,5,8,0,4,0,0,9,3,16000059
 mythic,heist,Kaboom Canyon,PAM,0,1,0,0,1,0,0,0,1,0,16000016
 mythic,heist,Kaboom Canyon,PEARL,0,5,4,1,0,0,0,0,3,2,16000072
 mythic,heist,Kaboom Canyon,PENNY,0,8,3,5,0,9,0,0,7,3,16000019
 mythic,heist,Kaboom Canyon,PIERCE,0,3,2,1,0,0,0,0,0,0,16000099
 mythic,heist,Kaboom Canyon,PIPER,0,5,2,3,0,3,0,0,5,2,16000015
-mythic,heist,Kaboom Canyon,R-T,0,3,2,1,0,0,0,0,1,0,16000066
+mythic,heist,Kaboom Canyon,R-T,0,5,4,1,0,0,2,2,1,0,16000066
 mythic,heist,Kaboom Canyon,REY,0,1,1,0,0,0,1,1,0,0,16000112
 mythic,heist,Kaboom Canyon,RICO,0,3,2,1,0,9,0,0,1,0,16000004
 mythic,heist,Kaboom Canyon,RUBY,0,8,4,4,0,0,1,1,4,1,16000113
@@ -12303,7 +12361,7 @@ mythic,heist,Kaboom Canyon,SPROUT,0,0,0,0,0,1,0,0,0,0,16000037
 mythic,heist,Kaboom Canyon,SQUEAK,0,4,0,4,0,2,0,0,2,0,16000047
 mythic,heist,Kaboom Canyon,STARR NOVA,0,5,2,3,0,2,0,0,3,2,16000105
 mythic,heist,Kaboom Canyon,SURGE,0,8,4,4,0,10,0,0,7,4,16000038
-mythic,heist,Kaboom Canyon,THUNDER FROGS,0,5,1,4,0,15,0,0,1,0,16000111
+mythic,heist,Kaboom Canyon,THUNDER FROGS,0,5,1,4,0,17,0,0,1,0,16000111
 mythic,heist,Kaboom Canyon,TICK,0,0,0,0,0,10,0,0,0,0,16000022
 mythic,heist,Kaboom Canyon,VINCE,0,13,8,5,0,9,3,1,2,0,16000110
 mythic,heist,On the Lookout,*,35,0,0,0,0,0,0,0,0,0,
@@ -12466,8 +12524,8 @@ mythic,heist,Quintillion,THUNDER FROGS,0,2,2,0,0,0,2,2,0,0,16000111
 mythic,heist,Quintillion,TICK,0,1,0,1,0,0,0,0,1,0,16000022
 mythic,heist,Quintillion,TRUNK,0,1,1,0,0,0,0,0,0,0,16000096
 mythic,heist,Quintillion,ZIGGY,0,1,1,0,0,0,0,0,0,0,16000098
-mythic,heist,Safe Zone,*,189,0,0,0,0,0,0,0,0,0,
-mythic,heist,Safe Zone,8-BIT,0,54,30,24,0,52,11,3,28,19,16000027
+mythic,heist,Safe Zone,*,191,0,0,0,0,0,0,0,0,0,
+mythic,heist,Safe Zone,8-BIT,0,54,30,24,0,54,11,3,28,19,16000027
 mythic,heist,Safe Zone,AMBER,0,39,21,18,0,39,16,9,10,4,16000040
 mythic,heist,Safe Zone,ANGELO,0,15,6,9,0,7,4,3,5,1,16000079
 mythic,heist,Safe Zone,BARLEY,0,3,2,1,0,2,0,0,0,0,16000006
@@ -12477,7 +12535,7 @@ mythic,heist,Safe Zone,BIBI,0,5,3,2,0,0,0,0,5,3,16000026
 mythic,heist,Safe Zone,BO,0,36,17,19,0,28,4,2,14,9,16000014
 mythic,heist,Safe Zone,BOLT,0,2,2,0,0,2,0,0,2,2,16000106
 mythic,heist,Safe Zone,BONNIE,0,3,2,1,0,2,0,0,3,2,16000058
-mythic,heist,Safe Zone,BROCK,0,75,32,43,0,39,23,9,38,19,16000003
+mythic,heist,Safe Zone,BROCK,0,77,32,45,0,39,23,9,40,19,16000003
 mythic,heist,Safe Zone,BULL,0,12,6,6,0,3,7,4,3,2,16000002
 mythic,heist,Safe Zone,BUZZ,0,8,2,6,0,2,0,0,8,2,16000049
 mythic,heist,Safe Zone,BYRON,0,2,1,1,0,0,1,1,0,0,16000042
@@ -12486,15 +12544,15 @@ mythic,heist,Safe Zone,CHARLIE,0,0,0,0,0,3,0,0,0,0,16000074
 mythic,heist,Safe Zone,CHESTER,0,3,3,0,0,11,0,0,1,1,16000063
 mythic,heist,Safe Zone,CHUCK,0,20,14,6,0,112,0,0,12,6,16000073
 mythic,heist,Safe Zone,CLANCY,0,5,3,2,0,8,0,0,5,3,16000083
-mythic,heist,Safe Zone,COLETTE,0,74,37,37,0,44,13,6,36,16,16000039
-mythic,heist,Safe Zone,COLT,0,89,49,40,0,32,21,14,47,25,16000001
+mythic,heist,Safe Zone,COLETTE,0,76,37,39,0,44,13,6,38,16,16000039
+mythic,heist,Safe Zone,COLT,0,91,51,40,0,32,23,16,47,25,16000001
 mythic,heist,Safe Zone,CORDELIUS,0,9,2,7,0,2,2,0,3,2,16000070
 mythic,heist,Safe Zone,CROW,0,15,4,11,0,10,2,2,11,2,16000012
 mythic,heist,Safe Zone,DAMIAN,0,0,0,0,0,2,0,0,0,0,16000104
 mythic,heist,Safe Zone,DARRYL,0,2,1,1,0,3,1,1,1,0,16000018
 mythic,heist,Safe Zone,DRACO,0,3,2,1,0,0,0,0,3,2,16000080
 mythic,heist,Safe Zone,DYNAMIKE,0,5,2,3,0,0,0,0,2,1,16000009
-mythic,heist,Safe Zone,EDGAR,0,58,25,33,0,61,4,0,37,18,16000043
+mythic,heist,Safe Zone,EDGAR,0,58,25,33,0,63,4,0,37,18,16000043
 mythic,heist,Safe Zone,EL PRIMO,0,1,0,1,0,0,0,0,1,0,16000010
 mythic,heist,Safe Zone,EMZ,0,12,3,9,0,6,0,0,10,3,16000030
 mythic,heist,Safe Zone,EVE,0,5,3,2,0,0,2,2,3,1,16000056
@@ -12504,7 +12562,7 @@ mythic,heist,Safe Zone,GALE,0,7,6,1,0,3,0,0,7,6,16000035
 mythic,heist,Safe Zone,GENE,0,0,0,0,0,2,0,0,0,0,16000021
 mythic,heist,Safe Zone,GIGI,0,5,4,1,0,0,0,0,5,4,16000100
 mythic,heist,Safe Zone,GRAY,0,0,0,0,0,2,0,0,0,0,16000064
-mythic,heist,Safe Zone,GRIFF,0,44,23,21,0,20,9,6,22,10,16000050
+mythic,heist,Safe Zone,GRIFF,0,46,23,23,0,20,9,6,24,10,16000050
 mythic,heist,Safe Zone,GUS,0,0,0,0,0,5,0,0,0,0,16000061
 mythic,heist,Safe Zone,JANET,0,2,2,0,0,2,0,0,2,2,16000057
 mythic,heist,Safe Zone,JESSIE,0,54,33,21,0,38,3,3,27,14,16000007
@@ -12515,21 +12573,21 @@ mythic,heist,Safe Zone,LILY,0,2,0,2,0,8,0,0,2,0,16000081
 mythic,heist,Safe Zone,LOU,0,3,2,1,0,12,0,0,0,0,16000041
 mythic,heist,Safe Zone,LUMI,0,1,1,0,0,0,0,0,1,1,16000091
 mythic,heist,Safe Zone,MAISIE,0,1,0,1,0,5,0,0,0,0,16000068
-mythic,heist,Safe Zone,MANDY,0,50,26,24,0,59,18,12,21,8,16000065
+mythic,heist,Safe Zone,MANDY,0,50,26,24,0,63,18,12,21,8,16000065
 mythic,heist,Safe Zone,MEG,0,1,0,1,0,2,0,0,0,0,16000052
-mythic,heist,Safe Zone,MELODIE,0,28,14,14,0,52,11,4,10,6,16000078
+mythic,heist,Safe Zone,MELODIE,0,28,14,14,0,54,11,4,10,6,16000078
 mythic,heist,Safe Zone,MICO,0,44,26,18,0,90,8,4,14,10,16000075
 mythic,heist,Safe Zone,MINA,0,3,2,1,0,2,0,0,0,0,16000097
 mythic,heist,Safe Zone,MORTIS,0,6,2,4,0,3,0,0,5,2,16000011
-mythic,heist,Safe Zone,MR. P,0,7,4,3,0,7,2,2,0,0,16000031
+mythic,heist,Safe Zone,MR. P,0,7,4,3,0,9,2,2,0,0,16000031
 mythic,heist,Safe Zone,NANI,0,3,0,3,0,3,0,0,2,0,16000036
 mythic,heist,Safe Zone,NITA,0,18,9,9,0,0,0,0,8,3,16000008
-mythic,heist,Safe Zone,NORI,0,55,36,19,0,65,28,17,16,12,16000107
+mythic,heist,Safe Zone,NORI,0,57,38,19,0,65,28,17,16,12,16000107
 mythic,heist,Safe Zone,OTIS,0,6,2,4,0,2,0,0,5,2,16000059
 mythic,heist,Safe Zone,PEARL,0,4,0,4,0,2,0,0,2,0,16000072
 mythic,heist,Safe Zone,PENNY,0,41,20,21,0,37,5,2,24,11,16000019
 mythic,heist,Safe Zone,PIERCE,0,15,3,12,0,4,3,0,10,3,16000099
-mythic,heist,Safe Zone,PIPER,0,20,12,8,0,9,0,0,12,9,16000015
+mythic,heist,Safe Zone,PIPER,0,22,14,8,0,9,0,0,12,9,16000015
 mythic,heist,Safe Zone,POCO,0,0,0,0,0,6,0,0,0,0,16000013
 mythic,heist,Safe Zone,R-T,0,4,0,4,0,2,0,0,2,0,16000066
 mythic,heist,Safe Zone,REY,0,3,1,2,0,0,0,0,2,0,16000112
@@ -12551,7 +12609,7 @@ mythic,heist,Safe Zone,THUNDER FROGS,0,7,5,2,0,8,2,2,0,0,16000111
 mythic,heist,Safe Zone,TICK,0,1,0,1,0,2,0,0,1,0,16000022
 mythic,heist,Safe Zone,VINCE,0,3,1,2,0,2,0,0,0,0,16000110
 mythic,heist,Safe Zone,WENDY,0,0,0,0,0,2,0,0,0,0,16000108
-mythic,hotZone,Dueling Beetles,*,183,0,0,0,0,0,0,0,0,0,
+mythic,hotZone,Dueling Beetles,*,185,0,0,0,0,0,0,0,0,0,
 mythic,hotZone,Dueling Beetles,8-BIT,0,5,2,3,0,4,0,0,3,0,16000027
 mythic,hotZone,Dueling Beetles,AMBER,0,59,34,25,0,41,24,14,25,15,16000040
 mythic,hotZone,Dueling Beetles,ASH,0,0,0,0,0,4,0,0,0,0,16000051
@@ -12560,7 +12618,7 @@ mythic,hotZone,Dueling Beetles,BEA,0,0,0,0,0,2,0,0,0,0,16000029
 mythic,hotZone,Dueling Beetles,BELLE,0,3,3,0,0,0,0,0,3,3,16000046
 mythic,hotZone,Dueling Beetles,BERRY,0,22,7,15,0,11,8,2,13,5,16000082
 mythic,hotZone,Dueling Beetles,BIBI,0,19,6,13,0,8,0,0,9,2,16000026
-mythic,hotZone,Dueling Beetles,BO,0,63,33,30,0,94,11,5,37,21,16000014
+mythic,hotZone,Dueling Beetles,BO,0,63,33,30,0,96,11,5,37,21,16000014
 mythic,hotZone,Dueling Beetles,BOLT,0,8,2,6,0,0,0,0,6,0,16000106
 mythic,hotZone,Dueling Beetles,BONNIE,0,3,2,1,0,0,0,0,0,0,16000058
 mythic,hotZone,Dueling Beetles,BROCK,0,10,4,6,0,2,3,1,7,3,16000003
@@ -12570,7 +12628,7 @@ mythic,hotZone,Dueling Beetles,BUZZ,0,4,2,2,0,4,1,0,3,2,16000049
 mythic,hotZone,Dueling Beetles,BYRON,0,0,0,0,0,6,0,0,0,0,16000042
 mythic,hotZone,Dueling Beetles,CARL,0,9,4,5,0,0,2,0,5,4,16000025
 mythic,hotZone,Dueling Beetles,CHARLIE,0,2,0,2,0,0,0,0,1,0,16000074
-mythic,hotZone,Dueling Beetles,CHESTER,0,25,14,11,0,8,2,2,15,6,16000063
+mythic,hotZone,Dueling Beetles,CHESTER,0,27,14,13,0,8,2,2,17,6,16000063
 mythic,hotZone,Dueling Beetles,CHUCK,0,12,9,3,0,10,4,4,2,0,16000073
 mythic,hotZone,Dueling Beetles,CLANCY,0,6,2,4,0,0,0,0,6,2,16000083
 mythic,hotZone,Dueling Beetles,COLETTE,0,22,12,10,0,0,4,0,8,5,16000039
@@ -12584,8 +12642,8 @@ mythic,hotZone,Dueling Beetles,DOUG,0,8,5,3,0,6,1,0,5,3,16000071
 mythic,hotZone,Dueling Beetles,DRACO,0,2,2,0,0,0,2,2,0,0,16000080
 mythic,hotZone,Dueling Beetles,DYNAMIKE,0,24,10,14,0,18,1,0,15,7,16000009
 mythic,hotZone,Dueling Beetles,EDGAR,0,33,19,14,0,98,11,7,10,4,16000043
-mythic,hotZone,Dueling Beetles,EL PRIMO,0,9,5,4,0,1,0,0,9,5,16000010
-mythic,hotZone,Dueling Beetles,EMZ,0,76,45,31,0,39,25,18,31,16,16000030
+mythic,hotZone,Dueling Beetles,EL PRIMO,0,11,5,6,0,1,0,0,11,5,16000010
+mythic,hotZone,Dueling Beetles,EMZ,0,78,47,31,0,39,25,18,31,16,16000030
 mythic,hotZone,Dueling Beetles,EVE,0,0,0,0,0,2,0,0,0,0,16000056
 mythic,hotZone,Dueling Beetles,FANG,0,11,4,7,0,0,0,0,5,1,16000054
 mythic,hotZone,Dueling Beetles,FINX,0,3,2,1,0,0,0,0,0,0,16000092
@@ -12594,7 +12652,7 @@ mythic,hotZone,Dueling Beetles,GALE,0,17,6,11,0,25,8,2,7,2,16000035
 mythic,hotZone,Dueling Beetles,GENE,0,2,1,1,0,0,0,0,2,1,16000021
 mythic,hotZone,Dueling Beetles,GIGI,0,4,3,1,0,4,0,0,1,1,16000100
 mythic,hotZone,Dueling Beetles,GRAY,0,13,7,6,0,2,13,7,0,0,16000064
-mythic,hotZone,Dueling Beetles,GRIFF,0,69,36,33,0,34,14,9,38,19,16000050
+mythic,hotZone,Dueling Beetles,GRIFF,0,71,38,33,0,34,16,11,38,19,16000050
 mythic,hotZone,Dueling Beetles,GROM,0,9,4,5,0,4,0,0,7,4,16000048
 mythic,hotZone,Dueling Beetles,GUS,0,6,2,4,0,2,0,0,4,2,16000061
 mythic,hotZone,Dueling Beetles,HANK,0,1,0,1,0,3,0,0,1,0,16000069
@@ -12602,6 +12660,7 @@ mythic,hotZone,Dueling Beetles,JACKY,0,1,1,0,0,0,0,0,1,1,16000034
 mythic,hotZone,Dueling Beetles,JAE-YONG,0,0,0,0,0,2,0,0,0,0,16000093
 mythic,hotZone,Dueling Beetles,JANET,0,7,4,3,0,0,0,0,4,2,16000057
 mythic,hotZone,Dueling Beetles,JESSIE,0,13,4,9,0,13,2,0,4,2,16000007
+mythic,hotZone,Dueling Beetles,JUJU,0,0,0,0,0,2,0,0,0,0,16000087
 mythic,hotZone,Dueling Beetles,KAZE,0,1,0,1,0,0,0,0,1,0,16000094
 mythic,hotZone,Dueling Beetles,KENJI,0,15,9,6,0,2,1,1,9,5,16000085
 mythic,hotZone,Dueling Beetles,KIT,0,2,0,2,0,0,0,0,2,0,16000076
@@ -12609,12 +12668,12 @@ mythic,hotZone,Dueling Beetles,LARRY & LAWRIE,0,3,2,1,0,7,0,0,2,2,16000077
 mythic,hotZone,Dueling Beetles,LEON,0,2,2,0,0,3,0,0,0,0,16000023
 mythic,hotZone,Dueling Beetles,LILY,0,9,4,5,0,6,9,4,0,0,16000081
 mythic,hotZone,Dueling Beetles,LOLA,0,0,0,0,0,2,0,0,0,0,16000053
-mythic,hotZone,Dueling Beetles,LOU,0,33,19,14,0,48,10,5,12,8,16000041
+mythic,hotZone,Dueling Beetles,LOU,0,33,19,14,0,50,10,5,12,8,16000041
 mythic,hotZone,Dueling Beetles,LUMI,0,4,2,2,0,2,0,0,2,0,16000091
 mythic,hotZone,Dueling Beetles,MANDY,0,5,1,4,0,3,0,0,2,0,16000065
 mythic,hotZone,Dueling Beetles,MEEPLE,0,9,4,5,0,0,3,0,3,2,16000089
 mythic,hotZone,Dueling Beetles,MEG,0,1,0,1,0,0,1,0,0,0,16000052
-mythic,hotZone,Dueling Beetles,MELODIE,0,2,0,2,0,6,0,0,0,0,16000078
+mythic,hotZone,Dueling Beetles,MELODIE,0,4,2,2,0,6,2,2,0,0,16000078
 mythic,hotZone,Dueling Beetles,MICO,0,4,2,2,0,26,3,1,1,1,16000075
 mythic,hotZone,Dueling Beetles,MINA,0,2,2,0,0,2,0,0,2,2,16000097
 mythic,hotZone,Dueling Beetles,MORTIS,0,14,7,7,0,10,0,0,10,3,16000011
@@ -12626,7 +12685,7 @@ mythic,hotZone,Dueling Beetles,OLLIE,0,0,0,0,0,2,0,0,0,0,16000090
 mythic,hotZone,Dueling Beetles,OTIS,0,2,0,2,0,0,2,0,0,0,16000059
 mythic,hotZone,Dueling Beetles,PAM,0,5,3,2,0,2,0,0,2,2,16000016
 mythic,hotZone,Dueling Beetles,PEARL,0,8,5,3,0,3,6,3,2,2,16000072
-mythic,hotZone,Dueling Beetles,PENNY,0,28,17,11,0,32,2,0,19,12,16000019
+mythic,hotZone,Dueling Beetles,PENNY,0,30,17,13,0,32,2,0,21,12,16000019
 mythic,hotZone,Dueling Beetles,PIERCE,0,5,1,4,0,5,1,1,2,0,16000099
 mythic,hotZone,Dueling Beetles,POCO,0,7,6,1,0,0,0,0,5,4,16000013
 mythic,hotZone,Dueling Beetles,REY,0,2,0,2,0,0,1,0,1,0,16000112
@@ -12640,12 +12699,12 @@ mythic,hotZone,Dueling Beetles,SHELLY,0,2,0,2,0,0,0,0,2,0,16000000
 mythic,hotZone,Dueling Beetles,SIRIUS,0,8,5,3,0,8,0,0,4,3,16000102
 mythic,hotZone,Dueling Beetles,SPIKE,0,54,20,34,0,4,7,2,24,9,16000005
 mythic,hotZone,Dueling Beetles,SPROUT,0,6,2,4,0,11,0,0,3,1,16000037
-mythic,hotZone,Dueling Beetles,SQUEAK,0,15,6,9,0,11,2,2,11,4,16000047
+mythic,hotZone,Dueling Beetles,SQUEAK,0,15,6,9,0,13,2,2,11,4,16000047
 mythic,hotZone,Dueling Beetles,STARR NOVA,0,8,4,4,0,0,0,0,6,2,16000105
 mythic,hotZone,Dueling Beetles,STU,0,15,3,12,0,6,2,0,9,3,16000045
-mythic,hotZone,Dueling Beetles,SURGE,0,46,24,22,0,45,4,2,20,8,16000038
+mythic,hotZone,Dueling Beetles,SURGE,0,46,24,22,0,47,4,2,20,8,16000038
 mythic,hotZone,Dueling Beetles,TARA,0,9,4,5,0,0,3,2,4,2,16000017
-mythic,hotZone,Dueling Beetles,THUNDER FROGS,0,15,9,6,0,71,5,3,6,4,16000111
+mythic,hotZone,Dueling Beetles,THUNDER FROGS,0,15,9,6,0,73,5,3,6,4,16000111
 mythic,hotZone,Dueling Beetles,TICK,0,28,17,11,0,68,0,0,20,11,16000022
 mythic,hotZone,Dueling Beetles,TRUNK,0,0,0,0,0,3,0,0,0,0,16000096
 mythic,hotZone,Dueling Beetles,VINCE,0,13,6,7,0,8,2,0,3,2,16000110
@@ -12921,7 +12980,7 @@ mythic,hotZone,In the Liminal,THUNDER FROGS,0,1,1,0,0,0,0,0,1,1,16000111
 mythic,hotZone,In the Liminal,TICK,0,13,8,5,0,0,0,0,8,5,16000022
 mythic,hotZone,In the Liminal,VINCE,0,4,2,2,0,0,2,1,2,1,16000110
 mythic,hotZone,In the Liminal,ZIGGY,0,1,1,0,0,0,0,0,1,1,16000098
-mythic,hotZone,Open Business,*,178,0,0,0,0,0,0,0,0,0,
+mythic,hotZone,Open Business,*,180,0,0,0,0,0,0,0,0,0,
 mythic,hotZone,Open Business,8-BIT,0,9,5,4,0,8,3,1,3,2,16000027
 mythic,hotZone,Open Business,ALLI,0,0,0,0,0,6,0,0,0,0,16000095
 mythic,hotZone,Open Business,AMBER,0,55,31,24,0,50,25,16,23,10,16000040
@@ -12932,7 +12991,7 @@ mythic,hotZone,Open Business,BEA,0,6,3,3,0,2,0,0,0,0,16000029
 mythic,hotZone,Open Business,BELLE,0,3,2,1,0,0,0,0,3,2,16000046
 mythic,hotZone,Open Business,BERRY,0,14,5,9,0,10,6,2,5,2,16000082
 mythic,hotZone,Open Business,BIBI,0,9,0,9,0,11,0,0,8,0,16000026
-mythic,hotZone,Open Business,BO,0,69,44,25,0,73,23,12,23,14,16000014
+mythic,hotZone,Open Business,BO,0,71,46,25,0,73,25,14,23,14,16000014
 mythic,hotZone,Open Business,BOLT,0,0,0,0,0,3,0,0,0,0,16000106
 mythic,hotZone,Open Business,BONNIE,0,1,1,0,0,0,0,0,0,0,16000058
 mythic,hotZone,Open Business,BROCK,0,22,8,14,0,11,2,2,10,3,16000003
@@ -12941,7 +13000,7 @@ mythic,hotZone,Open Business,BUSTER,0,2,2,0,0,0,0,0,0,0,16000062
 mythic,hotZone,Open Business,BYRON,0,3,1,2,0,0,0,0,2,0,16000042
 mythic,hotZone,Open Business,CARL,0,11,7,4,0,0,0,0,5,4,16000025
 mythic,hotZone,Open Business,CHESTER,0,38,14,24,0,9,10,2,25,12,16000063
-mythic,hotZone,Open Business,CHUCK,0,12,4,8,0,4,4,0,2,2,16000073
+mythic,hotZone,Open Business,CHUCK,0,12,4,8,0,6,4,0,2,2,16000073
 mythic,hotZone,Open Business,CLANCY,0,4,1,3,0,0,0,0,4,1,16000083
 mythic,hotZone,Open Business,COLETTE,0,10,3,7,0,12,3,1,2,0,16000039
 mythic,hotZone,Open Business,COLT,0,7,3,4,0,2,3,1,3,1,16000001
@@ -12953,17 +13012,18 @@ mythic,hotZone,Open Business,DARRYL,0,1,0,1,0,0,0,0,1,0,16000018
 mythic,hotZone,Open Business,DOUG,0,14,8,6,0,8,0,0,2,1,16000071
 mythic,hotZone,Open Business,DRACO,0,2,0,2,0,2,2,0,0,0,16000080
 mythic,hotZone,Open Business,DYNAMIKE,0,16,10,6,0,14,0,0,11,6,16000009
-mythic,hotZone,Open Business,EDGAR,0,45,22,23,0,94,5,2,29,16,16000043
+mythic,hotZone,Open Business,EDGAR,0,45,22,23,0,96,5,2,29,16,16000043
 mythic,hotZone,Open Business,EL PRIMO,0,4,2,2,0,2,0,0,4,2,16000010
 mythic,hotZone,Open Business,EMZ,0,82,52,30,0,47,16,10,41,26,16000030
 mythic,hotZone,Open Business,EVE,0,0,0,0,0,2,0,0,0,0,16000056
-mythic,hotZone,Open Business,FANG,0,15,7,8,0,3,0,0,10,5,16000054
+mythic,hotZone,Open Business,FANG,0,17,7,10,0,3,0,0,12,5,16000054
 mythic,hotZone,Open Business,FINX,0,3,0,3,0,0,0,0,3,0,16000092
 mythic,hotZone,Open Business,FRANK,0,2,0,2,0,13,0,0,2,0,16000020
-mythic,hotZone,Open Business,GALE,0,18,10,8,0,20,3,3,8,6,16000035
+mythic,hotZone,Open Business,GALE,0,18,10,8,0,22,3,3,8,6,16000035
+mythic,hotZone,Open Business,GENE,0,0,0,0,0,2,0,0,0,0,16000021
 mythic,hotZone,Open Business,GIGI,0,2,2,0,0,0,0,0,0,0,16000100
 mythic,hotZone,Open Business,GRAY,0,22,10,12,0,4,13,4,6,5,16000064
-mythic,hotZone,Open Business,GRIFF,0,73,32,41,0,48,12,7,48,18,16000050
+mythic,hotZone,Open Business,GRIFF,0,75,32,43,0,48,12,7,50,18,16000050
 mythic,hotZone,Open Business,GROM,0,9,7,2,0,8,0,0,6,4,16000048
 mythic,hotZone,Open Business,GUS,0,11,6,5,0,4,3,1,3,1,16000061
 mythic,hotZone,Open Business,HANK,0,2,2,0,0,10,0,0,2,2,16000069
@@ -12996,7 +13056,7 @@ mythic,hotZone,Open Business,OLLIE,0,0,0,0,0,2,0,0,0,0,16000090
 mythic,hotZone,Open Business,OTIS,0,7,1,6,0,5,0,0,3,1,16000059
 mythic,hotZone,Open Business,PAM,0,10,5,5,0,0,0,0,5,3,16000016
 mythic,hotZone,Open Business,PEARL,0,9,4,5,0,3,7,4,2,0,16000072
-mythic,hotZone,Open Business,PENNY,0,8,6,2,0,7,2,2,6,4,16000019
+mythic,hotZone,Open Business,PENNY,0,10,8,2,0,7,2,2,6,4,16000019
 mythic,hotZone,Open Business,PIERCE,0,9,6,3,0,4,0,0,6,4,16000099
 mythic,hotZone,Open Business,PIPER,0,0,0,0,0,3,0,0,0,0,16000015
 mythic,hotZone,Open Business,POCO,0,9,2,7,0,2,3,2,4,0,16000013
@@ -13008,15 +13068,15 @@ mythic,hotZone,Open Business,SANDY,0,8,4,4,0,6,0,0,0,0,16000028
 mythic,hotZone,Open Business,SHADE,0,5,3,2,0,23,0,0,5,3,16000086
 mythic,hotZone,Open Business,SHELLY,0,2,2,0,0,0,0,0,2,2,16000000
 mythic,hotZone,Open Business,SIRIUS,0,0,0,0,0,15,0,0,0,0,16000102
-mythic,hotZone,Open Business,SPIKE,0,42,17,25,0,10,3,1,21,9,16000005
+mythic,hotZone,Open Business,SPIKE,0,44,17,27,0,10,3,1,23,9,16000005
 mythic,hotZone,Open Business,SPROUT,0,2,0,2,0,2,0,0,0,0,16000037
 mythic,hotZone,Open Business,SQUEAK,0,19,4,15,0,18,2,0,6,1,16000047
 mythic,hotZone,Open Business,STARR NOVA,0,8,7,1,0,2,3,2,4,4,16000105
 mythic,hotZone,Open Business,STU,0,9,5,4,0,11,5,3,2,2,16000045
 mythic,hotZone,Open Business,SURGE,0,47,27,20,0,29,10,5,25,14,16000038
 mythic,hotZone,Open Business,TARA,0,5,1,4,0,4,2,0,2,0,16000017
-mythic,hotZone,Open Business,THUNDER FROGS,0,24,15,9,0,49,0,0,15,11,16000111
-mythic,hotZone,Open Business,TICK,0,37,17,20,0,50,0,0,16,5,16000022
+mythic,hotZone,Open Business,THUNDER FROGS,0,24,15,9,0,53,0,0,15,11,16000111
+mythic,hotZone,Open Business,TICK,0,39,19,20,0,50,0,0,16,5,16000022
 mythic,hotZone,Open Business,TRUNK,0,1,0,1,0,0,0,0,1,0,16000096
 mythic,hotZone,Open Business,VINCE,0,2,2,0,0,10,0,0,2,2,16000110
 mythic,hotZone,Open Business,WILLOW,0,2,2,0,0,3,0,0,2,2,16000067
@@ -13134,6 +13194,22 @@ mythic,hotZone,Parallel Plays,VINCE,0,0,0,0,0,7,0,0,0,0,16000110
 mythic,hotZone,Parallel Plays,WENDY,0,0,0,0,0,3,0,0,0,0,16000108
 mythic,hotZone,Parallel Plays,WILLOW,0,15,7,8,0,4,5,2,5,4,16000067
 mythic,hotZone,Parallel Plays,ZIGGY,0,1,0,1,0,5,0,0,1,0,16000098
+mythic,hotZone,Playmaker,*,3,0,0,0,0,0,0,0,0,0,
+mythic,hotZone,Playmaker,8-BIT,0,1,1,0,0,0,0,0,1,1,16000027
+mythic,hotZone,Playmaker,BEA,0,1,1,0,0,0,0,0,1,1,16000029
+mythic,hotZone,Playmaker,BIBI,0,1,1,0,0,0,0,0,1,1,16000026
+mythic,hotZone,Playmaker,BUZZ,0,1,0,1,0,0,1,0,0,0,16000049
+mythic,hotZone,Playmaker,COLETTE,0,1,0,1,0,0,0,0,1,0,16000039
+mythic,hotZone,Playmaker,EMZ,0,1,1,0,0,0,0,0,1,1,16000030
+mythic,hotZone,Playmaker,FINX,0,1,1,0,0,0,0,0,0,0,16000092
+mythic,hotZone,Playmaker,GALE,0,1,0,1,0,0,0,0,0,0,16000035
+mythic,hotZone,Playmaker,GRIFF,0,2,1,1,0,0,1,1,1,0,16000050
+mythic,hotZone,Playmaker,JESSIE,0,1,0,1,0,0,0,0,1,0,16000007
+mythic,hotZone,Playmaker,MEG,0,2,1,1,0,0,0,0,1,1,16000052
+mythic,hotZone,Playmaker,NORI,0,1,1,0,0,0,0,0,0,0,16000107
+mythic,hotZone,Playmaker,PEARL,0,2,1,1,0,0,0,0,1,1,16000072
+mythic,hotZone,Playmaker,SQUEAK,0,1,0,1,0,0,0,0,0,0,16000047
+mythic,hotZone,Playmaker,WILLOW,0,1,0,1,0,0,1,0,0,0,16000067
 mythic,hotZone,Reach for the Stars,*,77,0,0,0,0,0,0,0,0,0,
 mythic,hotZone,Reach for the Stars,8-BIT,0,5,3,2,0,0,0,0,2,1,16000027
 mythic,hotZone,Reach for the Stars,ALLI,0,2,2,0,0,0,0,0,2,2,16000095
@@ -13221,7 +13297,7 @@ mythic,hotZone,Reach for the Stars,TARA,0,12,10,2,0,0,0,0,1,0,16000017
 mythic,hotZone,Reach for the Stars,THUNDER FROGS,0,4,2,2,0,0,2,0,1,1,16000111
 mythic,hotZone,Reach for the Stars,TICK,0,23,11,12,0,0,0,0,19,8,16000022
 mythic,hotZone,Reach for the Stars,VINCE,0,2,2,0,0,0,1,1,1,1,16000110
-mythic,hotZone,Ring of Fire,*,138,0,0,0,0,0,0,0,0,0,
+mythic,hotZone,Ring of Fire,*,142,0,0,0,0,0,0,0,0,0,
 mythic,hotZone,Ring of Fire,8-BIT,0,19,5,14,0,16,5,1,10,4,16000027
 mythic,hotZone,Ring of Fire,ALLI,0,4,3,1,0,4,0,0,3,2,16000095
 mythic,hotZone,Ring of Fire,AMBER,0,32,14,18,0,44,7,4,12,2,16000040
@@ -13231,14 +13307,14 @@ mythic,hotZone,Ring of Fire,BEA,0,8,4,4,0,2,0,0,2,2,16000029
 mythic,hotZone,Ring of Fire,BELLE,0,4,2,2,0,0,0,0,4,2,16000046
 mythic,hotZone,Ring of Fire,BERRY,0,8,0,8,0,7,4,0,2,0,16000082
 mythic,hotZone,Ring of Fire,BIBI,0,4,2,2,0,2,0,0,4,2,16000026
-mythic,hotZone,Ring of Fire,BO,0,58,33,25,0,72,12,4,29,20,16000014
+mythic,hotZone,Ring of Fire,BO,0,60,35,25,0,74,14,6,29,20,16000014
 mythic,hotZone,Ring of Fire,BONNIE,0,3,1,2,0,0,0,0,3,1,16000058
 mythic,hotZone,Ring of Fire,BROCK,0,35,15,20,0,6,2,0,7,5,16000003
 mythic,hotZone,Ring of Fire,BULL,0,7,2,5,0,5,2,0,3,1,16000002
 mythic,hotZone,Ring of Fire,BUSTER,0,0,0,0,0,2,0,0,0,0,16000062
 mythic,hotZone,Ring of Fire,BUZZ,0,0,0,0,0,8,0,0,0,0,16000049
 mythic,hotZone,Ring of Fire,BYRON,0,1,1,0,0,3,0,0,1,1,16000042
-mythic,hotZone,Ring of Fire,CARL,0,3,1,2,0,0,0,0,0,0,16000025
+mythic,hotZone,Ring of Fire,CARL,0,5,3,2,0,0,0,0,0,0,16000025
 mythic,hotZone,Ring of Fire,CHESTER,0,9,5,4,0,7,1,1,6,4,16000063
 mythic,hotZone,Ring of Fire,CHUCK,0,6,2,4,0,7,0,0,2,0,16000073
 mythic,hotZone,Ring of Fire,CLANCY,0,3,2,1,0,5,0,0,0,0,16000083
@@ -13252,17 +13328,17 @@ mythic,hotZone,Ring of Fire,DARRYL,0,3,2,1,0,2,0,0,3,2,16000018
 mythic,hotZone,Ring of Fire,DOUG,0,3,1,2,0,5,0,0,3,1,16000071
 mythic,hotZone,Ring of Fire,DRACO,0,0,0,0,0,10,0,0,0,0,16000080
 mythic,hotZone,Ring of Fire,DYNAMIKE,0,0,0,0,0,2,0,0,0,0,16000009
-mythic,hotZone,Ring of Fire,EDGAR,0,36,20,16,0,41,9,3,18,9,16000043
+mythic,hotZone,Ring of Fire,EDGAR,0,38,20,18,0,43,9,3,20,9,16000043
 mythic,hotZone,Ring of Fire,EL PRIMO,0,1,0,1,0,3,0,0,1,0,16000010
-mythic,hotZone,Ring of Fire,EMZ,0,28,17,11,0,25,7,5,12,10,16000030
+mythic,hotZone,Ring of Fire,EMZ,0,30,19,11,0,27,7,5,14,12,16000030
 mythic,hotZone,Ring of Fire,FANG,0,14,4,10,0,7,0,0,8,4,16000054
 mythic,hotZone,Ring of Fire,FINX,0,2,0,2,0,0,0,0,2,0,16000092
-mythic,hotZone,Ring of Fire,FRANK,0,0,0,0,0,7,0,0,0,0,16000020
+mythic,hotZone,Ring of Fire,FRANK,0,2,0,2,0,7,2,0,0,0,16000020
 mythic,hotZone,Ring of Fire,GALE,0,18,9,9,0,18,2,0,11,6,16000035
 mythic,hotZone,Ring of Fire,GIGI,0,2,2,0,0,4,0,0,0,0,16000100
 mythic,hotZone,Ring of Fire,GLOWY,0,1,0,1,0,0,0,0,1,0,16000101
 mythic,hotZone,Ring of Fire,GRAY,0,9,6,3,0,3,5,2,4,4,16000064
-mythic,hotZone,Ring of Fire,GRIFF,0,51,27,24,0,27,2,0,28,18,16000050
+mythic,hotZone,Ring of Fire,GRIFF,0,55,29,26,0,27,4,0,28,18,16000050
 mythic,hotZone,Ring of Fire,GROM,0,2,0,2,0,22,0,0,0,0,16000048
 mythic,hotZone,Ring of Fire,GUS,0,7,4,3,0,0,2,2,0,0,16000061
 mythic,hotZone,Ring of Fire,HANK,0,2,0,2,0,0,0,0,0,0,16000069
@@ -13275,7 +13351,7 @@ mythic,hotZone,Ring of Fire,LARRY & LAWRIE,0,1,0,1,0,3,1,0,0,0,16000077
 mythic,hotZone,Ring of Fire,LEON,0,6,5,1,0,4,0,0,3,3,16000023
 mythic,hotZone,Ring of Fire,LILY,0,4,4,0,0,3,2,2,2,2,16000081
 mythic,hotZone,Ring of Fire,LOLA,0,0,0,0,0,3,0,0,0,0,16000053
-mythic,hotZone,Ring of Fire,LOU,0,36,19,17,0,53,7,4,15,10,16000041
+mythic,hotZone,Ring of Fire,LOU,0,36,19,17,0,57,7,4,15,10,16000041
 mythic,hotZone,Ring of Fire,LUMI,0,2,0,2,0,0,0,0,2,0,16000091
 mythic,hotZone,Ring of Fire,MAISIE,0,0,0,0,0,3,0,0,0,0,16000068
 mythic,hotZone,Ring of Fire,MANDY,0,1,0,1,0,4,0,0,0,0,16000065
@@ -13286,40 +13362,40 @@ mythic,hotZone,Ring of Fire,MELODIE,0,6,2,4,0,2,2,0,4,2,16000078
 mythic,hotZone,Ring of Fire,MICO,0,4,4,0,0,9,0,0,4,4,16000075
 mythic,hotZone,Ring of Fire,MINA,0,4,1,3,0,0,0,0,4,1,16000097
 mythic,hotZone,Ring of Fire,MOE,0,3,1,2,0,2,0,0,3,1,16000084
-mythic,hotZone,Ring of Fire,MORTIS,0,11,5,6,0,13,2,0,6,4,16000011
-mythic,hotZone,Ring of Fire,MR. P,0,21,10,11,0,16,16,6,4,4,16000031
+mythic,hotZone,Ring of Fire,MORTIS,0,13,7,6,0,13,2,0,8,6,16000011
+mythic,hotZone,Ring of Fire,MR. P,0,21,10,11,0,18,16,6,4,4,16000031
 mythic,hotZone,Ring of Fire,NAJIA,0,1,1,0,0,2,0,0,1,1,16000103
 mythic,hotZone,Ring of Fire,NANI,0,0,0,0,0,3,0,0,0,0,16000036
 mythic,hotZone,Ring of Fire,NITA,0,5,2,3,0,0,5,2,0,0,16000008
-mythic,hotZone,Ring of Fire,NORI,0,23,14,9,0,21,16,10,5,4,16000107
+mythic,hotZone,Ring of Fire,NORI,0,23,14,9,0,23,16,10,5,4,16000107
 mythic,hotZone,Ring of Fire,OTIS,0,10,2,8,0,2,2,0,8,2,16000059
-mythic,hotZone,Ring of Fire,PAM,0,2,0,2,0,2,0,0,2,0,16000016
+mythic,hotZone,Ring of Fire,PAM,0,4,0,4,0,2,0,0,4,0,16000016
 mythic,hotZone,Ring of Fire,PEARL,0,4,2,2,0,0,0,0,2,0,16000072
 mythic,hotZone,Ring of Fire,PENNY,0,17,8,9,0,29,0,0,5,4,16000019
 mythic,hotZone,Ring of Fire,PIERCE,0,11,1,10,0,8,2,0,5,1,16000099
 mythic,hotZone,Ring of Fire,PIPER,0,8,2,6,0,3,0,0,7,2,16000015
-mythic,hotZone,Ring of Fire,POCO,0,7,5,2,0,0,0,0,7,5,16000013
+mythic,hotZone,Ring of Fire,POCO,0,9,5,4,0,0,0,0,7,5,16000013
 mythic,hotZone,Ring of Fire,RICO,0,16,5,11,0,3,0,0,9,3,16000004
 mythic,hotZone,Ring of Fire,ROSA,0,2,1,1,0,0,2,1,0,0,16000024
 mythic,hotZone,Ring of Fire,RUFFS,0,3,1,2,0,0,0,0,3,1,16000044
-mythic,hotZone,Ring of Fire,SANDY,0,2,2,0,0,0,0,0,2,2,16000028
+mythic,hotZone,Ring of Fire,SANDY,0,4,2,2,0,0,0,0,4,2,16000028
 mythic,hotZone,Ring of Fire,SHADE,0,0,0,0,0,5,0,0,0,0,16000086
 mythic,hotZone,Ring of Fire,SHELLY,0,1,1,0,0,0,0,0,0,0,16000000
 mythic,hotZone,Ring of Fire,SIRIUS,0,0,0,0,0,2,0,0,0,0,16000102
 mythic,hotZone,Ring of Fire,SPIKE,0,43,25,18,0,6,2,0,29,18,16000005
 mythic,hotZone,Ring of Fire,SPROUT,0,2,0,2,0,3,2,0,0,0,16000037
 mythic,hotZone,Ring of Fire,SQUEAK,0,22,11,11,0,9,4,4,9,4,16000047
-mythic,hotZone,Ring of Fire,STARR NOVA,0,3,1,2,0,0,0,0,0,0,16000105
+mythic,hotZone,Ring of Fire,STARR NOVA,0,5,3,2,0,0,0,0,2,2,16000105
 mythic,hotZone,Ring of Fire,STU,0,7,2,5,0,4,0,0,5,2,16000045
-mythic,hotZone,Ring of Fire,SURGE,0,23,14,9,0,11,4,2,13,8,16000038
+mythic,hotZone,Ring of Fire,SURGE,0,23,14,9,0,13,4,2,13,8,16000038
 mythic,hotZone,Ring of Fire,TARA,0,1,1,0,0,2,1,1,0,0,16000017
-mythic,hotZone,Ring of Fire,THUNDER FROGS,0,17,6,11,0,27,2,0,8,4,16000111
-mythic,hotZone,Ring of Fire,TICK,0,28,21,7,0,82,6,5,18,14,16000022
+mythic,hotZone,Ring of Fire,THUNDER FROGS,0,17,6,11,0,31,2,0,8,4,16000111
+mythic,hotZone,Ring of Fire,TICK,0,28,21,7,0,86,6,5,18,14,16000022
 mythic,hotZone,Ring of Fire,TRUNK,0,0,0,0,0,2,0,0,0,0,16000096
 mythic,hotZone,Ring of Fire,VINCE,0,16,10,6,0,11,5,3,9,7,16000110
 mythic,hotZone,Ring of Fire,WILLOW,0,2,2,0,0,0,0,0,0,0,16000067
 mythic,hotZone,Ring of Fire,ZIGGY,0,0,0,0,0,2,0,0,0,0,16000098
-mythic,hotZone,Sectioned,*,59,0,0,0,0,0,0,0,0,0,
+mythic,hotZone,Sectioned,*,60,0,0,0,0,0,0,0,0,0,
 mythic,hotZone,Sectioned,8-BIT,0,11,6,5,0,0,0,0,6,1,16000027
 mythic,hotZone,Sectioned,AMBER,0,2,1,1,0,0,0,0,2,1,16000040
 mythic,hotZone,Sectioned,ASH,0,5,3,2,0,0,0,0,1,0,16000051
@@ -13328,7 +13404,7 @@ mythic,hotZone,Sectioned,BEA,0,3,1,2,0,0,0,0,3,1,16000029
 mythic,hotZone,Sectioned,BELLE,0,2,0,2,0,0,0,0,2,0,16000046
 mythic,hotZone,Sectioned,BERRY,0,8,6,2,0,0,6,4,1,1,16000082
 mythic,hotZone,Sectioned,BIBI,0,9,5,4,0,0,0,0,7,4,16000026
-mythic,hotZone,Sectioned,BO,0,7,4,3,0,0,1,1,4,1,16000014
+mythic,hotZone,Sectioned,BO,0,8,4,4,0,0,2,1,4,1,16000014
 mythic,hotZone,Sectioned,BOLT,0,2,0,2,0,0,0,0,2,0,16000106
 mythic,hotZone,Sectioned,BROCK,0,2,0,2,0,0,0,0,1,0,16000003
 mythic,hotZone,Sectioned,BULL,0,3,1,2,0,0,0,0,2,0,16000002
@@ -13341,7 +13417,7 @@ mythic,hotZone,Sectioned,CHUCK,0,4,2,2,0,0,0,0,3,1,16000073
 mythic,hotZone,Sectioned,CLANCY,0,4,1,3,0,0,2,1,2,0,16000083
 mythic,hotZone,Sectioned,COLETTE,0,6,2,4,0,0,0,0,4,1,16000039
 mythic,hotZone,Sectioned,COLT,0,3,0,3,0,0,0,0,3,0,16000001
-mythic,hotZone,Sectioned,CROW,0,2,0,2,0,0,0,0,1,0,16000012
+mythic,hotZone,Sectioned,CROW,0,3,0,3,0,0,0,0,1,0,16000012
 mythic,hotZone,Sectioned,DAMIAN,0,2,0,2,0,0,0,0,2,0,16000104
 mythic,hotZone,Sectioned,DARRYL,0,2,0,2,0,0,0,0,2,0,16000018
 mythic,hotZone,Sectioned,DOUG,0,2,1,1,0,0,0,0,2,1,16000071
@@ -13366,10 +13442,10 @@ mythic,hotZone,Sectioned,LILY,0,4,1,3,0,0,0,0,2,0,16000081
 mythic,hotZone,Sectioned,LOLA,0,1,1,0,0,0,0,0,0,0,16000053
 mythic,hotZone,Sectioned,LOU,0,15,10,5,0,0,0,0,5,2,16000041
 mythic,hotZone,Sectioned,MAISIE,0,1,0,1,0,0,0,0,1,0,16000068
-mythic,hotZone,Sectioned,MANDY,0,2,2,0,0,0,0,0,2,2,16000065
+mythic,hotZone,Sectioned,MANDY,0,3,3,0,0,0,0,0,3,3,16000065
 mythic,hotZone,Sectioned,MAX,0,1,0,1,0,0,0,0,1,0,16000032
 mythic,hotZone,Sectioned,MEEPLE,0,2,1,1,0,0,0,0,0,0,16000089
-mythic,hotZone,Sectioned,MEG,0,2,2,0,0,0,0,0,2,2,16000052
+mythic,hotZone,Sectioned,MEG,0,3,3,0,0,0,0,0,3,3,16000052
 mythic,hotZone,Sectioned,MELODIE,0,2,0,2,0,0,0,0,2,0,16000078
 mythic,hotZone,Sectioned,MICO,0,2,2,0,0,0,0,0,2,2,16000075
 mythic,hotZone,Sectioned,MOE,0,3,1,2,0,0,0,0,0,0,16000084
@@ -13389,11 +13465,12 @@ mythic,hotZone,Sectioned,SANDY,0,1,1,0,0,0,0,0,0,0,16000028
 mythic,hotZone,Sectioned,SHELLY,0,5,1,4,0,0,0,0,5,1,16000000
 mythic,hotZone,Sectioned,SIRIUS,0,1,0,1,0,0,0,0,1,0,16000102
 mythic,hotZone,Sectioned,SPIKE,0,6,3,3,0,0,0,0,6,3,16000005
+mythic,hotZone,Sectioned,SPROUT,0,1,1,0,0,0,0,0,1,1,16000037
 mythic,hotZone,Sectioned,SQUEAK,0,10,3,7,0,0,0,0,8,2,16000047
 mythic,hotZone,Sectioned,STARR NOVA,0,2,1,1,0,0,0,0,2,1,16000105
 mythic,hotZone,Sectioned,SURGE,0,5,2,3,0,0,0,0,4,2,16000038
 mythic,hotZone,Sectioned,THUNDER FROGS,0,20,14,6,0,0,3,2,3,1,16000111
-mythic,hotZone,Sectioned,TICK,0,9,6,3,0,0,2,2,4,2,16000022
+mythic,hotZone,Sectioned,TICK,0,10,6,4,0,0,2,2,4,2,16000022
 mythic,hotZone,Sectioned,TRUNK,0,2,1,1,0,0,0,0,1,0,16000096
 mythic,hotZone,Sectioned,VINCE,0,1,0,1,0,0,0,0,1,0,16000110
 mythic,hotZone,Sectioned,WILLOW,0,1,0,1,0,0,0,0,1,0,16000067
@@ -13631,7 +13708,7 @@ mythic,killConfirmed,Paperback Pond,STARR NOVA,0,1,1,0,0,0,0,0,1,1,16000105
 mythic,killConfirmed,Paperback Pond,STU,0,1,1,0,0,0,0,0,1,1,16000045
 mythic,killConfirmed,Paperback Pond,THUNDER FROGS,0,1,0,1,0,0,0,0,0,0,16000111
 mythic,killConfirmed,Paperback Pond,VINCE,0,1,0,1,0,0,0,0,1,0,16000110
-mythic,knockout,Belle's Rock,*,181,0,0,0,0,0,0,0,0,0,
+mythic,knockout,Belle's Rock,*,185,0,0,0,0,0,0,0,0,0,
 mythic,knockout,Belle's Rock,8-BIT,0,3,2,1,0,0,0,0,0,0,16000027
 mythic,knockout,Belle's Rock,ALLI,0,0,0,0,0,5,0,0,0,0,16000095
 mythic,knockout,Belle's Rock,AMBER,0,4,2,2,0,10,0,0,0,0,16000040
@@ -13645,7 +13722,7 @@ mythic,knockout,Belle's Rock,BIBI,0,2,0,2,0,0,0,0,0,0,16000026
 mythic,knockout,Belle's Rock,BO,0,9,3,6,0,2,0,0,5,1,16000014
 mythic,knockout,Belle's Rock,BOLT,0,3,3,0,0,0,0,0,2,2,16000106
 mythic,knockout,Belle's Rock,BONNIE,0,9,6,3,0,3,0,0,9,6,16000058
-mythic,knockout,Belle's Rock,BROCK,0,84,40,44,0,56,18,7,25,11,16000003
+mythic,knockout,Belle's Rock,BROCK,0,86,40,46,0,58,18,7,25,11,16000003
 mythic,knockout,Belle's Rock,BULL,0,9,3,6,0,0,0,0,3,0,16000002
 mythic,knockout,Belle's Rock,BUSTER,0,3,1,2,0,0,0,0,0,0,16000062
 mythic,knockout,Belle's Rock,BUZZ,0,5,2,3,0,0,0,0,2,1,16000049
@@ -13658,18 +13735,18 @@ mythic,knockout,Belle's Rock,CLANCY,0,0,0,0,0,2,0,0,0,0,16000083
 mythic,knockout,Belle's Rock,COLETTE,0,3,1,2,0,2,0,0,2,1,16000039
 mythic,knockout,Belle's Rock,COLT,0,22,8,14,0,2,2,2,11,3,16000001
 mythic,knockout,Belle's Rock,CORDELIUS,0,4,4,0,0,4,0,0,4,4,16000070
-mythic,knockout,Belle's Rock,CROW,0,12,5,7,0,0,0,0,10,4,16000012
+mythic,knockout,Belle's Rock,CROW,0,16,7,9,0,0,0,0,12,6,16000012
 mythic,knockout,Belle's Rock,DARRYL,0,1,0,1,0,3,0,0,1,0,16000018
 mythic,knockout,Belle's Rock,DOUG,0,1,0,1,0,9,0,0,1,0,16000071
 mythic,knockout,Belle's Rock,DRACO,0,2,2,0,0,0,0,0,2,2,16000080
-mythic,knockout,Belle's Rock,DYNAMIKE,0,15,8,7,0,11,0,0,9,4,16000009
-mythic,knockout,Belle's Rock,EDGAR,0,36,18,18,0,114,4,2,24,11,16000043
+mythic,knockout,Belle's Rock,DYNAMIKE,0,15,8,7,0,17,0,0,9,4,16000009
+mythic,knockout,Belle's Rock,EDGAR,0,38,18,20,0,116,4,2,24,11,16000043
 mythic,knockout,Belle's Rock,EL PRIMO,0,6,2,4,0,2,0,0,5,1,16000010
 mythic,knockout,Belle's Rock,EMZ,0,3,2,1,0,2,0,0,0,0,16000030
 mythic,knockout,Belle's Rock,EVE,0,0,0,0,0,2,0,0,0,0,16000056
 mythic,knockout,Belle's Rock,FANG,0,6,3,3,0,3,0,0,6,3,16000054
-mythic,knockout,Belle's Rock,FINX,0,0,0,0,0,2,0,0,0,0,16000092
-mythic,knockout,Belle's Rock,GALE,0,1,1,0,0,2,0,0,0,0,16000035
+mythic,knockout,Belle's Rock,FINX,0,0,0,0,0,4,0,0,0,0,16000092
+mythic,knockout,Belle's Rock,GALE,0,5,3,2,0,2,2,0,2,2,16000035
 mythic,knockout,Belle's Rock,GENE,0,5,1,4,0,3,2,0,1,1,16000021
 mythic,knockout,Belle's Rock,GIGI,0,2,1,1,0,5,0,0,2,1,16000100
 mythic,knockout,Belle's Rock,GRAY,0,27,17,10,0,4,9,6,11,9,16000064
@@ -13686,23 +13763,23 @@ mythic,knockout,Belle's Rock,KENJI,0,2,0,2,0,0,0,0,1,0,16000085
 mythic,knockout,Belle's Rock,KIT,0,7,5,2,0,3,4,3,1,0,16000076
 mythic,knockout,Belle's Rock,LARRY & LAWRIE,0,11,5,6,0,0,5,1,6,4,16000077
 mythic,knockout,Belle's Rock,LEON,0,17,9,8,0,10,2,1,11,6,16000023
-mythic,knockout,Belle's Rock,LILY,0,10,6,4,0,2,5,3,4,2,16000081
+mythic,knockout,Belle's Rock,LILY,0,12,8,4,0,2,5,3,6,4,16000081
 mythic,knockout,Belle's Rock,LOLA,0,0,0,0,0,2,0,0,0,0,16000053
 mythic,knockout,Belle's Rock,LOU,0,5,5,0,0,6,1,1,2,2,16000041
 mythic,knockout,Belle's Rock,MAISIE,0,5,4,1,0,0,0,0,5,4,16000068
-mythic,knockout,Belle's Rock,MANDY,0,43,31,12,0,65,12,8,23,17,16000065
+mythic,knockout,Belle's Rock,MANDY,0,45,33,12,0,67,12,8,25,19,16000065
 mythic,knockout,Belle's Rock,MAX,0,10,4,6,0,0,0,0,10,4,16000032
 mythic,knockout,Belle's Rock,MEEPLE,0,27,12,15,0,6,15,8,7,1,16000089
 mythic,knockout,Belle's Rock,MEG,0,1,0,1,0,0,0,0,1,0,16000052
 mythic,knockout,Belle's Rock,MICO,0,18,7,11,0,69,3,1,8,4,16000075
 mythic,knockout,Belle's Rock,MINA,0,13,6,7,0,6,0,0,8,4,16000097
 mythic,knockout,Belle's Rock,MOE,0,2,2,0,0,0,0,0,1,1,16000084
-mythic,knockout,Belle's Rock,MORTIS,0,18,5,13,0,6,5,1,6,2,16000011
+mythic,knockout,Belle's Rock,MORTIS,0,20,7,13,0,6,5,1,8,4,16000011
 mythic,knockout,Belle's Rock,MR. P,0,26,19,7,0,34,10,7,7,7,16000031
 mythic,knockout,Belle's Rock,NAJIA,0,28,14,14,0,20,7,3,11,6,16000103
 mythic,knockout,Belle's Rock,NANI,0,5,5,0,0,4,0,0,0,0,16000036
 mythic,knockout,Belle's Rock,NITA,0,0,0,0,0,3,0,0,0,0,16000008
-mythic,knockout,Belle's Rock,NORI,0,19,5,14,0,16,7,2,11,2,16000107
+mythic,knockout,Belle's Rock,NORI,0,19,5,14,0,18,7,2,11,2,16000107
 mythic,knockout,Belle's Rock,OTIS,0,4,2,2,0,2,0,0,0,0,16000059
 mythic,knockout,Belle's Rock,PAM,0,1,1,0,0,0,0,0,0,0,16000016
 mythic,knockout,Belle's Rock,PEARL,0,22,9,13,0,0,15,4,2,2,16000072
@@ -13712,25 +13789,25 @@ mythic,knockout,Belle's Rock,PIPER,0,40,22,18,0,26,1,0,19,10,16000015
 mythic,knockout,Belle's Rock,POCO,0,1,1,0,0,0,0,0,1,1,16000013
 mythic,knockout,Belle's Rock,R-T,0,2,2,0,0,4,0,0,2,2,16000066
 mythic,knockout,Belle's Rock,REY,0,1,0,1,0,0,0,0,1,0,16000112
-mythic,knockout,Belle's Rock,RICO,0,77,38,39,0,40,8,3,39,16,16000004
+mythic,knockout,Belle's Rock,RICO,0,79,40,39,0,42,8,3,41,18,16000004
 mythic,knockout,Belle's Rock,RUBY,0,1,1,0,0,0,0,0,0,0,16000113
 mythic,knockout,Belle's Rock,RUFFS,0,8,3,5,0,0,2,0,3,2,16000044
 mythic,knockout,Belle's Rock,SHADE,0,7,3,4,0,20,0,0,5,1,16000086
 mythic,knockout,Belle's Rock,SHELLY,0,1,0,1,0,0,0,0,1,0,16000000
 mythic,knockout,Belle's Rock,SIRIUS,0,2,0,2,0,9,0,0,0,0,16000102
 mythic,knockout,Belle's Rock,SPIKE,0,27,14,13,0,2,3,1,14,11,16000005
-mythic,knockout,Belle's Rock,SPROUT,0,43,21,22,0,32,10,5,19,10,16000037
+mythic,knockout,Belle's Rock,SPROUT,0,43,21,22,0,34,10,5,19,10,16000037
 mythic,knockout,Belle's Rock,SQUEAK,0,24,10,14,0,7,4,3,12,5,16000047
 mythic,knockout,Belle's Rock,STARR NOVA,0,4,2,2,0,0,0,0,1,0,16000105
 mythic,knockout,Belle's Rock,STU,0,10,4,6,0,6,0,0,7,3,16000045
 mythic,knockout,Belle's Rock,SURGE,0,12,5,7,0,9,0,0,8,4,16000038
 mythic,knockout,Belle's Rock,TARA,0,1,1,0,0,2,0,0,1,1,16000017
-mythic,knockout,Belle's Rock,THUNDER FROGS,0,38,20,18,0,50,13,11,14,5,16000111
-mythic,knockout,Belle's Rock,TICK,0,38,20,18,0,69,7,4,25,13,16000022
+mythic,knockout,Belle's Rock,THUNDER FROGS,0,38,20,18,0,54,13,11,14,5,16000111
+mythic,knockout,Belle's Rock,TICK,0,40,20,20,0,69,9,4,25,13,16000022
 mythic,knockout,Belle's Rock,VINCE,0,15,10,5,0,10,2,2,13,8,16000110
 mythic,knockout,Belle's Rock,WENDY,0,0,0,0,0,2,0,0,0,0,16000108
 mythic,knockout,Belle's Rock,WILLOW,0,8,6,2,0,0,2,2,6,4,16000067
-mythic,knockout,Belle's Rock,ZIGGY,0,4,2,2,0,4,0,0,0,0,16000098
+mythic,knockout,Belle's Rock,ZIGGY,0,6,2,4,0,4,0,0,0,0,16000098
 mythic,knockout,Chivalry,*,39,0,0,0,0,0,0,0,0,0,
 mythic,knockout,Chivalry,8-BIT,0,4,0,4,0,0,0,0,4,0,16000027
 mythic,knockout,Chivalry,ANGELO,0,5,2,3,0,0,4,2,1,0,16000079
@@ -13947,19 +14024,19 @@ mythic,knockout,Dry Run,THUNDER FROGS,0,10,6,4,0,0,0,0,4,3,16000111
 mythic,knockout,Dry Run,TICK,0,6,4,2,0,0,0,0,5,4,16000022
 mythic,knockout,Dry Run,WILLOW,0,1,0,1,0,0,0,0,1,0,16000067
 mythic,knockout,Dry Run,ZIGGY,0,1,0,1,0,0,0,0,1,0,16000098
-mythic,knockout,Flaring Phoenix,*,222,0,0,0,0,0,0,0,0,0,
-mythic,knockout,Flaring Phoenix,8-BIT,0,10,7,3,0,2,0,0,2,0,16000027
+mythic,knockout,Flaring Phoenix,*,224,0,0,0,0,0,0,0,0,0,
+mythic,knockout,Flaring Phoenix,8-BIT,0,12,9,3,0,2,0,0,4,2,16000027
 mythic,knockout,Flaring Phoenix,ALLI,0,5,3,2,0,2,0,0,2,0,16000095
 mythic,knockout,Flaring Phoenix,AMBER,0,14,11,3,0,11,0,0,10,7,16000040
 mythic,knockout,Flaring Phoenix,ANGELO,0,4,4,0,0,0,2,2,0,0,16000079
-mythic,knockout,Flaring Phoenix,BARLEY,0,2,2,0,0,0,0,0,0,0,16000006
+mythic,knockout,Flaring Phoenix,BARLEY,0,4,2,2,0,0,0,0,0,0,16000006
 mythic,knockout,Flaring Phoenix,BEA,0,9,4,5,0,0,0,0,3,0,16000029
 mythic,knockout,Flaring Phoenix,BELLE,0,24,9,15,0,9,2,0,4,0,16000046
 mythic,knockout,Flaring Phoenix,BIBI,0,2,0,2,0,0,2,0,0,0,16000026
 mythic,knockout,Flaring Phoenix,BO,0,28,8,20,0,9,2,1,15,3,16000014
 mythic,knockout,Flaring Phoenix,BOLT,0,0,0,0,0,3,0,0,0,0,16000106
 mythic,knockout,Flaring Phoenix,BONNIE,0,7,6,1,0,8,2,2,2,2,16000058
-mythic,knockout,Flaring Phoenix,BROCK,0,98,46,52,0,99,28,12,51,23,16000003
+mythic,knockout,Flaring Phoenix,BROCK,0,98,46,52,0,101,28,12,51,23,16000003
 mythic,knockout,Flaring Phoenix,BULL,0,10,3,7,0,7,0,0,6,1,16000002
 mythic,knockout,Flaring Phoenix,BUSTER,0,6,4,2,0,0,0,0,6,4,16000062
 mythic,knockout,Flaring Phoenix,BUZZ,0,1,0,1,0,0,0,0,1,0,16000049
@@ -13968,7 +14045,7 @@ mythic,knockout,Flaring Phoenix,CARL,0,17,11,6,0,0,10,6,3,3,16000025
 mythic,knockout,Flaring Phoenix,CHESTER,0,7,3,4,0,2,5,3,2,0,16000063
 mythic,knockout,Flaring Phoenix,CLANCY,0,5,2,3,0,0,2,0,3,2,16000083
 mythic,knockout,Flaring Phoenix,COLETTE,0,8,6,2,0,0,0,0,3,2,16000039
-mythic,knockout,Flaring Phoenix,COLT,0,26,6,20,0,2,2,0,19,5,16000001
+mythic,knockout,Flaring Phoenix,COLT,0,26,6,20,0,4,2,0,19,5,16000001
 mythic,knockout,Flaring Phoenix,CORDELIUS,0,4,0,4,0,4,0,0,4,0,16000070
 mythic,knockout,Flaring Phoenix,COSMO,0,0,0,0,0,3,0,0,0,0,16000109
 mythic,knockout,Flaring Phoenix,CROW,0,1,1,0,0,0,0,0,1,1,16000012
@@ -13989,7 +14066,7 @@ mythic,knockout,Flaring Phoenix,GIGI,0,0,0,0,0,15,0,0,0,0,16000100
 mythic,knockout,Flaring Phoenix,GLOWY,0,3,2,1,0,1,3,2,0,0,16000101
 mythic,knockout,Flaring Phoenix,GRAY,0,30,18,12,0,13,3,1,21,12,16000064
 mythic,knockout,Flaring Phoenix,GRIFF,0,37,17,20,0,6,2,2,25,9,16000050
-mythic,knockout,Flaring Phoenix,GROM,0,36,14,22,0,26,3,2,22,7,16000048
+mythic,knockout,Flaring Phoenix,GROM,0,36,14,22,0,28,3,2,22,7,16000048
 mythic,knockout,Flaring Phoenix,GUS,0,31,19,12,0,3,0,0,23,16,16000061
 mythic,knockout,Flaring Phoenix,HANK,0,2,0,2,0,4,0,0,0,0,16000069
 mythic,knockout,Flaring Phoenix,JACKY,0,1,0,1,0,3,0,0,1,0,16000034
@@ -14005,14 +14082,14 @@ mythic,knockout,Flaring Phoenix,LOLA,0,1,1,0,0,0,0,0,0,0,16000053
 mythic,knockout,Flaring Phoenix,LOU,0,4,2,2,0,6,2,2,0,0,16000041
 mythic,knockout,Flaring Phoenix,LUMI,0,0,0,0,0,2,0,0,0,0,16000091
 mythic,knockout,Flaring Phoenix,MAISIE,0,3,1,2,0,0,0,0,3,1,16000068
-mythic,knockout,Flaring Phoenix,MANDY,0,103,50,53,0,77,37,14,31,18,16000065
+mythic,knockout,Flaring Phoenix,MANDY,0,103,50,53,0,79,37,14,31,18,16000065
 mythic,knockout,Flaring Phoenix,MAX,0,2,1,1,0,3,0,0,1,0,16000032
 mythic,knockout,Flaring Phoenix,MEEPLE,0,6,4,2,0,6,0,0,6,4,16000089
 mythic,knockout,Flaring Phoenix,MEG,0,4,3,1,0,2,0,0,4,3,16000052
 mythic,knockout,Flaring Phoenix,MICO,0,12,3,9,0,64,0,0,6,1,16000075
 mythic,knockout,Flaring Phoenix,MINA,0,12,6,6,0,0,5,1,2,2,16000097
 mythic,knockout,Flaring Phoenix,MORTIS,0,15,9,6,0,14,2,2,4,2,16000011
-mythic,knockout,Flaring Phoenix,MR. P,0,32,17,15,0,57,11,7,16,8,16000031
+mythic,knockout,Flaring Phoenix,MR. P,0,34,19,15,0,57,11,7,18,10,16000031
 mythic,knockout,Flaring Phoenix,NAJIA,0,18,13,5,0,40,9,5,7,6,16000103
 mythic,knockout,Flaring Phoenix,NANI,0,10,2,8,0,5,0,0,6,0,16000036
 mythic,knockout,Flaring Phoenix,NORI,0,26,12,14,0,18,2,2,13,4,16000107
@@ -14021,7 +14098,7 @@ mythic,knockout,Flaring Phoenix,OTIS,0,4,2,2,0,0,0,0,4,2,16000059
 mythic,knockout,Flaring Phoenix,PAM,0,1,1,0,0,3,0,0,1,1,16000016
 mythic,knockout,Flaring Phoenix,PEARL,0,46,26,20,0,4,19,8,11,7,16000072
 mythic,knockout,Flaring Phoenix,PENNY,0,4,4,0,0,2,0,0,4,4,16000019
-mythic,knockout,Flaring Phoenix,PIERCE,0,9,5,4,0,13,2,2,7,3,16000099
+mythic,knockout,Flaring Phoenix,PIERCE,0,11,5,6,0,13,2,2,7,3,16000099
 mythic,knockout,Flaring Phoenix,PIPER,0,54,27,27,0,53,7,5,23,11,16000015
 mythic,knockout,Flaring Phoenix,POCO,0,3,2,1,0,0,0,0,0,0,16000013
 mythic,knockout,Flaring Phoenix,R-T,0,3,1,2,0,5,0,0,1,1,16000066
@@ -14032,17 +14109,17 @@ mythic,knockout,Flaring Phoenix,RUBY,0,8,6,2,0,0,5,4,2,1,16000113
 mythic,knockout,Flaring Phoenix,RUFFS,0,2,0,2,0,2,0,0,2,0,16000044
 mythic,knockout,Flaring Phoenix,SAM,0,0,0,0,0,2,0,0,0,0,16000060
 mythic,knockout,Flaring Phoenix,SANDY,0,0,0,0,0,1,0,0,0,0,16000028
-mythic,knockout,Flaring Phoenix,SHADE,0,2,0,2,0,11,0,0,0,0,16000086
+mythic,knockout,Flaring Phoenix,SHADE,0,2,0,2,0,13,0,0,0,0,16000086
 mythic,knockout,Flaring Phoenix,SHELLY,0,9,4,5,0,0,0,0,8,3,16000000
 mythic,knockout,Flaring Phoenix,SIRIUS,0,0,0,0,0,4,0,0,0,0,16000102
-mythic,knockout,Flaring Phoenix,SPIKE,0,52,24,28,0,9,10,7,26,11,16000005
+mythic,knockout,Flaring Phoenix,SPIKE,0,54,24,30,0,9,12,7,26,11,16000005
 mythic,knockout,Flaring Phoenix,SPROUT,0,16,12,4,0,30,5,5,9,5,16000037
 mythic,knockout,Flaring Phoenix,SQUEAK,0,70,38,32,0,11,23,14,27,14,16000047
 mythic,knockout,Flaring Phoenix,STARR NOVA,0,3,2,1,0,5,0,0,3,2,16000105
 mythic,knockout,Flaring Phoenix,STU,0,2,2,0,0,2,0,0,2,2,16000045
 mythic,knockout,Flaring Phoenix,SURGE,0,17,6,11,0,18,0,0,12,3,16000038
-mythic,knockout,Flaring Phoenix,THUNDER FROGS,0,16,7,9,0,59,5,2,7,2,16000111
-mythic,knockout,Flaring Phoenix,TICK,0,48,26,22,0,101,4,4,28,12,16000022
+mythic,knockout,Flaring Phoenix,THUNDER FROGS,0,18,9,9,0,59,5,2,9,4,16000111
+mythic,knockout,Flaring Phoenix,TICK,0,48,26,22,0,103,4,4,28,12,16000022
 mythic,knockout,Flaring Phoenix,VINCE,0,19,13,6,0,15,7,6,4,2,16000110
 mythic,knockout,Flaring Phoenix,WENDY,0,0,0,0,0,4,0,0,0,0,16000108
 mythic,knockout,Flaring Phoenix,WILLOW,0,3,0,3,0,3,0,0,1,0,16000067
@@ -14128,6 +14205,13 @@ mythic,knockout,Goldarm Gulch,THUNDER FROGS,0,6,4,2,0,0,2,1,1,1,16000111
 mythic,knockout,Goldarm Gulch,TICK,0,1,1,0,0,0,1,1,0,0,16000022
 mythic,knockout,Goldarm Gulch,TRUNK,0,1,0,1,0,0,0,0,1,0,16000096
 mythic,knockout,Goldarm Gulch,VINCE,0,1,1,0,0,0,0,0,0,0,16000110
+mythic,knockout,Healthy Middle Ground,*,1,0,0,0,0,0,0,0,0,0,
+mythic,knockout,Healthy Middle Ground,EVE,0,1,1,0,0,0,1,1,0,0,16000056
+mythic,knockout,Healthy Middle Ground,GENE,0,1,1,0,0,0,0,0,0,0,16000021
+mythic,knockout,Healthy Middle Ground,GIGI,0,1,0,1,0,0,0,0,1,0,16000100
+mythic,knockout,Healthy Middle Ground,MORTIS,0,1,0,1,0,0,0,0,1,0,16000011
+mythic,knockout,Healthy Middle Ground,PIERCE,0,1,0,1,0,0,0,0,1,0,16000099
+mythic,knockout,Healthy Middle Ground,PIPER,0,1,1,0,0,0,0,0,0,0,16000015
 mythic,knockout,Jungle Top,*,17,0,0,0,0,0,0,0,0,0,
 mythic,knockout,Jungle Top,8-BIT,0,1,0,1,0,0,0,0,0,0,16000027
 mythic,knockout,Jungle Top,ALLI,0,3,2,1,0,0,0,0,0,0,16000095
@@ -14315,19 +14399,19 @@ mythic,knockout,Opening Move,STARR NOVA,0,7,7,0,0,0,0,0,1,1,16000105
 mythic,knockout,Opening Move,SURGE,0,1,1,0,0,0,0,0,0,0,16000038
 mythic,knockout,Opening Move,THUNDER FROGS,0,4,3,1,0,0,0,0,1,1,16000111
 mythic,knockout,Opening Move,TICK,0,1,0,1,0,0,0,0,0,0,16000022
-mythic,knockout,Out in the Open,*,186,0,0,0,0,0,0,0,0,0,
+mythic,knockout,Out in the Open,*,188,0,0,0,0,0,0,0,0,0,
 mythic,knockout,Out in the Open,8-BIT,0,19,10,9,0,3,3,1,5,2,16000027
 mythic,knockout,Out in the Open,ALLI,0,0,0,0,0,2,0,0,0,0,16000095
 mythic,knockout,Out in the Open,AMBER,0,4,4,0,0,8,2,2,2,2,16000040
-mythic,knockout,Out in the Open,ANGELO,0,39,24,15,0,15,2,2,16,9,16000079
+mythic,knockout,Out in the Open,ANGELO,0,39,24,15,0,17,2,2,16,9,16000079
 mythic,knockout,Out in the Open,ASH,0,0,0,0,0,2,0,0,0,0,16000051
 mythic,knockout,Out in the Open,BEA,0,17,6,11,0,0,0,0,13,4,16000029
 mythic,knockout,Out in the Open,BELLE,0,17,7,10,0,5,5,1,5,2,16000046
 mythic,knockout,Out in the Open,BERRY,0,2,2,0,0,0,0,0,2,2,16000082
-mythic,knockout,Out in the Open,BO,0,22,11,11,0,5,2,0,10,5,16000014
+mythic,knockout,Out in the Open,BO,0,24,13,11,0,5,2,0,12,7,16000014
 mythic,knockout,Out in the Open,BOLT,0,0,0,0,0,2,0,0,0,0,16000106
 mythic,knockout,Out in the Open,BONNIE,0,9,6,3,0,7,0,0,3,1,16000058
-mythic,knockout,Out in the Open,BROCK,0,95,64,31,0,99,33,28,40,22,16000003
+mythic,knockout,Out in the Open,BROCK,0,95,64,31,0,101,33,28,40,22,16000003
 mythic,knockout,Out in the Open,BULL,0,5,2,3,0,2,0,0,5,2,16000002
 mythic,knockout,Out in the Open,BUSTER,0,2,0,2,0,2,0,0,2,0,16000062
 mythic,knockout,Out in the Open,BUZZ,0,1,1,0,0,0,0,0,0,0,16000049
@@ -14341,10 +14425,10 @@ mythic,knockout,Out in the Open,COSMO,0,4,2,2,0,0,0,0,4,2,16000109
 mythic,knockout,Out in the Open,CROW,0,7,2,5,0,3,3,2,2,0,16000012
 mythic,knockout,Out in the Open,DARRYL,0,2,1,1,0,0,0,0,1,0,16000018
 mythic,knockout,Out in the Open,DOUG,0,4,3,1,0,2,0,0,4,3,16000071
-mythic,knockout,Out in the Open,EDGAR,0,33,15,18,0,86,3,2,20,8,16000043
+mythic,knockout,Out in the Open,EDGAR,0,33,15,18,0,88,3,2,20,8,16000043
 mythic,knockout,Out in the Open,EL PRIMO,0,6,2,4,0,0,0,0,6,2,16000010
 mythic,knockout,Out in the Open,EMZ,0,4,3,1,0,4,0,0,3,2,16000030
-mythic,knockout,Out in the Open,EVE,0,17,7,10,0,12,6,3,8,2,16000056
+mythic,knockout,Out in the Open,EVE,0,19,7,12,0,12,8,3,8,2,16000056
 mythic,knockout,Out in the Open,FANG,0,4,1,3,0,8,0,0,1,0,16000054
 mythic,knockout,Out in the Open,FINX,0,1,0,1,0,0,0,0,1,0,16000092
 mythic,knockout,Out in the Open,GALE,0,0,0,0,0,3,0,0,0,0,16000035
@@ -14354,8 +14438,8 @@ mythic,knockout,Out in the Open,GLOWY,0,3,2,1,0,0,0,0,1,0,16000101
 mythic,knockout,Out in the Open,GRAY,0,15,7,8,0,5,6,3,3,1,16000064
 mythic,knockout,Out in the Open,GRIFF,0,14,8,6,0,6,0,0,10,5,16000050
 mythic,knockout,Out in the Open,GROM,0,4,0,4,0,8,0,0,3,0,16000048
-mythic,knockout,Out in the Open,GUS,0,40,19,21,0,21,9,6,23,10,16000061
-mythic,knockout,Out in the Open,JANET,0,6,2,4,0,3,0,0,3,1,16000057
+mythic,knockout,Out in the Open,GUS,0,42,21,21,0,21,9,6,25,12,16000061
+mythic,knockout,Out in the Open,JANET,0,8,4,4,0,3,0,0,5,3,16000057
 mythic,knockout,Out in the Open,JESSIE,0,2,0,2,0,6,0,0,2,0,16000007
 mythic,knockout,Out in the Open,JUJU,0,3,2,1,0,6,3,2,0,0,16000087
 mythic,knockout,Out in the Open,KENJI,0,2,1,1,0,3,0,0,1,1,16000085
@@ -14364,7 +14448,7 @@ mythic,knockout,Out in the Open,LEON,0,24,10,14,0,5,0,0,12,4,16000023
 mythic,knockout,Out in the Open,LILY,0,10,7,3,0,9,2,2,4,3,16000081
 mythic,knockout,Out in the Open,LOU,0,7,3,4,0,5,3,1,0,0,16000041
 mythic,knockout,Out in the Open,MAISIE,0,1,1,0,0,0,0,0,0,0,16000068
-mythic,knockout,Out in the Open,MANDY,0,63,39,24,0,66,20,15,30,15,16000065
+mythic,knockout,Out in the Open,MANDY,0,63,39,24,0,70,20,15,30,15,16000065
 mythic,knockout,Out in the Open,MAX,0,14,6,8,0,6,2,1,8,3,16000032
 mythic,knockout,Out in the Open,MEEPLE,0,4,2,2,0,3,0,0,4,2,16000089
 mythic,knockout,Out in the Open,MELODIE,0,6,2,4,0,3,0,0,3,0,16000078
@@ -14379,7 +14463,7 @@ mythic,knockout,Out in the Open,NITA,0,3,0,3,0,0,2,0,0,0,16000008
 mythic,knockout,Out in the Open,NORI,0,7,4,3,0,4,0,0,0,0,16000107
 mythic,knockout,Out in the Open,OTIS,0,6,5,1,0,0,0,0,3,3,16000059
 mythic,knockout,Out in the Open,PAM,0,2,0,2,0,0,0,0,2,0,16000016
-mythic,knockout,Out in the Open,PEARL,0,31,18,13,0,9,5,2,22,14,16000072
+mythic,knockout,Out in the Open,PEARL,0,33,18,15,0,9,7,2,22,14,16000072
 mythic,knockout,Out in the Open,PENNY,0,5,4,1,0,4,0,0,2,2,16000019
 mythic,knockout,Out in the Open,PIERCE,0,30,16,14,0,12,14,7,10,5,16000099
 mythic,knockout,Out in the Open,PIPER,0,64,22,42,0,62,3,1,41,13,16000015
@@ -14400,8 +14484,8 @@ mythic,knockout,Out in the Open,STARR NOVA,0,13,9,4,0,2,0,0,9,6,16000105
 mythic,knockout,Out in the Open,STU,0,5,2,3,0,5,1,1,1,0,16000045
 mythic,knockout,Out in the Open,SURGE,0,4,1,3,0,0,0,0,3,0,16000038
 mythic,knockout,Out in the Open,TARA,0,0,0,0,0,2,0,0,0,0,16000017
-mythic,knockout,Out in the Open,THUNDER FROGS,0,17,10,7,0,18,5,4,10,6,16000111
-mythic,knockout,Out in the Open,TICK,0,23,10,13,0,12,8,2,4,2,16000022
+mythic,knockout,Out in the Open,THUNDER FROGS,0,17,10,7,0,20,5,4,10,6,16000111
+mythic,knockout,Out in the Open,TICK,0,25,10,15,0,12,10,2,4,2,16000022
 mythic,knockout,Out in the Open,VINCE,0,42,26,16,0,11,4,2,6,1,16000110
 mythic,knockout,Out in the Open,WENDY,0,2,0,2,0,5,0,0,2,0,16000108
 mythic,knockout,Out in the Open,WILLOW,0,1,0,1,0,0,0,0,1,0,16000067
@@ -15038,7 +15122,7 @@ mythic,searchAndDestroy,Brawlidays Miracle,VINCE,0,5,2,3,0,0,4,2,1,0,16000110
 mythic,searchAndDestroy,Brawlidays Miracle,WENDY,0,2,1,1,0,0,0,0,1,0,16000108
 mythic,searchAndDestroy,Brawlidays Miracle,WILLOW,0,3,1,2,0,0,0,0,2,0,16000067
 mythic,searchAndDestroy,Brawlidays Miracle,ZIGGY,0,2,0,2,0,0,1,0,1,0,16000098
-mythic,searchAndDestroy,Jingle Brawl the Way,*,76,0,0,0,0,0,0,0,0,0,
+mythic,searchAndDestroy,Jingle Brawl the Way,*,77,0,0,0,0,0,0,0,0,0,
 mythic,searchAndDestroy,Jingle Brawl the Way,ALLI,0,3,1,2,0,0,0,0,1,0,16000095
 mythic,searchAndDestroy,Jingle Brawl the Way,AMBER,0,2,1,1,0,0,0,0,1,0,16000040
 mythic,searchAndDestroy,Jingle Brawl the Way,ANGELO,0,1,0,1,0,0,0,0,1,0,16000079
@@ -15079,16 +15163,17 @@ mythic,searchAndDestroy,Jingle Brawl the Way,JANET,0,1,0,1,0,0,0,0,1,0,16000057
 mythic,searchAndDestroy,Jingle Brawl the Way,JESSIE,0,10,6,4,0,0,0,0,5,1,16000007
 mythic,searchAndDestroy,Jingle Brawl the Way,JUJU,0,4,2,2,0,0,2,1,1,0,16000087
 mythic,searchAndDestroy,Jingle Brawl the Way,KAZE,0,2,2,0,0,0,0,0,0,0,16000094
-mythic,searchAndDestroy,Jingle Brawl the Way,KENJI,0,3,2,1,0,0,0,0,1,0,16000085
+mythic,searchAndDestroy,Jingle Brawl the Way,KENJI,0,4,2,2,0,0,0,0,2,0,16000085
 mythic,searchAndDestroy,Jingle Brawl the Way,KIT,0,1,0,1,0,0,0,0,0,0,16000076
 mythic,searchAndDestroy,Jingle Brawl the Way,LARRY & LAWRIE,0,1,1,0,0,0,0,0,0,0,16000077
 mythic,searchAndDestroy,Jingle Brawl the Way,LEON,0,4,1,3,0,0,0,0,3,0,16000023
-mythic,searchAndDestroy,Jingle Brawl the Way,LILY,0,2,0,2,0,0,0,0,1,0,16000081
+mythic,searchAndDestroy,Jingle Brawl the Way,LILY,0,3,1,2,0,0,1,1,1,0,16000081
 mythic,searchAndDestroy,Jingle Brawl the Way,LOLA,0,1,0,1,0,0,0,0,1,0,16000053
 mythic,searchAndDestroy,Jingle Brawl the Way,LOU,0,39,33,6,0,0,37,31,2,2,16000041
 mythic,searchAndDestroy,Jingle Brawl the Way,LUMI,0,1,0,1,0,0,1,0,0,0,16000091
 mythic,searchAndDestroy,Jingle Brawl the Way,MANDY,0,4,1,3,0,0,0,0,4,1,16000065
-mythic,searchAndDestroy,Jingle Brawl the Way,MAX,0,3,2,1,0,0,0,0,2,1,16000032
+mythic,searchAndDestroy,Jingle Brawl the Way,MAX,0,4,2,2,0,0,0,0,3,1,16000032
+mythic,searchAndDestroy,Jingle Brawl the Way,MEG,0,1,1,0,0,0,0,0,0,0,16000052
 mythic,searchAndDestroy,Jingle Brawl the Way,MELODIE,0,4,2,2,0,0,2,1,1,1,16000078
 mythic,searchAndDestroy,Jingle Brawl the Way,MICO,0,2,0,2,0,0,0,0,2,0,16000075
 mythic,searchAndDestroy,Jingle Brawl the Way,MINA,0,7,7,0,0,0,0,0,0,0,16000097
@@ -15108,9 +15193,9 @@ mythic,searchAndDestroy,Jingle Brawl the Way,SAM,0,1,0,1,0,0,0,0,1,0,16000060
 mythic,searchAndDestroy,Jingle Brawl the Way,SANDY,0,1,0,1,0,0,0,0,1,0,16000028
 mythic,searchAndDestroy,Jingle Brawl the Way,SHADE,0,9,2,7,0,0,0,0,5,0,16000086
 mythic,searchAndDestroy,Jingle Brawl the Way,SHELLY,0,17,9,8,0,0,0,0,10,3,16000000
-mythic,searchAndDestroy,Jingle Brawl the Way,SIRIUS,0,8,6,2,0,0,0,0,5,4,16000102
+mythic,searchAndDestroy,Jingle Brawl the Way,SIRIUS,0,9,7,2,0,0,0,0,5,4,16000102
 mythic,searchAndDestroy,Jingle Brawl the Way,SPIKE,0,4,1,3,0,0,0,0,4,1,16000005
-mythic,searchAndDestroy,Jingle Brawl the Way,SPROUT,0,1,0,1,0,0,0,0,1,0,16000037
+mythic,searchAndDestroy,Jingle Brawl the Way,SPROUT,0,2,0,2,0,0,0,0,2,0,16000037
 mythic,searchAndDestroy,Jingle Brawl the Way,SQUEAK,0,6,2,4,0,0,0,0,5,1,16000047
 mythic,searchAndDestroy,Jingle Brawl the Way,STARR NOVA,0,6,6,0,0,0,0,0,2,2,16000105
 mythic,searchAndDestroy,Jingle Brawl the Way,SURGE,0,20,12,8,0,0,12,8,5,2,16000038
