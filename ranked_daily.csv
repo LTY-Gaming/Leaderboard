@@ -6168,22 +6168,54 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-28,searchAndDestroy,Jingle Brawl the Way,LILY,1,1,0,16000081
 2026-12-28,searchAndDestroy,Jingle Brawl the Way,SHADE,1,0,1,16000086
 2026-12-28,searchAndDestroy,Jingle Brawl the Way,TRUNK,2,1,1,16000096
-2026-12-29,bounty,Hideout,*,3,2,1,
+2026-12-29,bounty,Dry Season,*,2,2,0,
+2026-12-29,bounty,Dry Season,BROCK,2,2,0,16000003
+2026-12-29,bounty,Hideout,*,6,4,2,
+2026-12-29,bounty,Hideout,BROCK,3,2,1,16000003
 2026-12-29,bounty,Hideout,MAX,3,2,1,16000032
+2026-12-29,bounty,Layer Cake,*,2,0,2,
+2026-12-29,bounty,Layer Cake,PEARL,2,0,2,16000072
 2026-12-29,bounty,Shooting Star,*,3,1,2,
 2026-12-29,bounty,Shooting Star,GRAY,3,1,2,16000064
 2026-12-29,bounty,Starrburst,*,1,1,0,
 2026-12-29,bounty,Starrburst,CROW,1,1,0,16000012
 2026-12-29,brawlBall,Center Stage,*,1,1,0,
 2026-12-29,brawlBall,Center Stage,SANDY,1,1,0,16000028
-2026-12-29,gemGrab,Hard Rock Mine,*,3,2,1,
+2026-12-29,brawlBall,Human Nature,*,2,1,1,
+2026-12-29,brawlBall,Human Nature,NORI,2,1,1,16000107
+2026-12-29,brawlBall,Pinball Dreams,*,2,2,0,
+2026-12-29,brawlBall,Pinball Dreams,GRIFF,2,2,0,16000050
+2026-12-29,brawlBall,Sneaky Fields,*,2,0,2,
+2026-12-29,brawlBall,Sneaky Fields,EMZ,2,0,2,16000030
+2026-12-29,brawlBall,Triple Dribble,*,6,4,2,
+2026-12-29,brawlBall,Triple Dribble,GRIFF,3,2,1,16000050
+2026-12-29,brawlBall,Triple Dribble,NITA,3,2,1,16000008
+2026-12-29,gemGrab,Double Swoosh,*,3,2,1,
+2026-12-29,gemGrab,Double Swoosh,ROSA,3,2,1,16000024
+2026-12-29,gemGrab,Hard Rock Mine,*,8,4,4,
+2026-12-29,gemGrab,Hard Rock Mine,BULL,2,0,2,16000002
 2026-12-29,gemGrab,Hard Rock Mine,JANET,3,2,1,16000057
+2026-12-29,gemGrab,Hard Rock Mine,LOU,3,2,1,16000041
+2026-12-29,gemGrab,Undermine,*,5,2,3,
+2026-12-29,gemGrab,Undermine,BROCK,5,2,3,16000003
 2026-12-29,heist,Hot Potato,*,3,1,2,
 2026-12-29,heist,Hot Potato,COLETTE,3,1,2,16000039
-2026-12-29,hotZone,Parallel Plays,*,2,2,0,
+2026-12-29,hotZone,Open Business,*,8,3,5,
+2026-12-29,hotZone,Open Business,BARLEY,3,1,2,16000006
+2026-12-29,hotZone,Open Business,GRAY,3,2,1,16000064
+2026-12-29,hotZone,Open Business,JESSIE,2,0,2,16000007
+2026-12-29,hotZone,Parallel Plays,*,5,3,2,
+2026-12-29,hotZone,Parallel Plays,OTIS,3,1,2,16000059
 2026-12-29,hotZone,Parallel Plays,STARR NOVA,2,2,0,16000105
 2026-12-29,hotZone,Playmaker,*,1,1,0,
 2026-12-29,hotZone,Playmaker,EDGAR,1,1,0,16000043
+2026-12-29,hotZone,Ring of Fire,*,2,0,2,
+2026-12-29,hotZone,Ring of Fire,BROCK,2,0,2,16000003
+2026-12-29,knockout,Belle's Rock,*,33,29,4,
+2026-12-29,knockout,Belle's Rock,CARL,3,1,2,16000025
+2026-12-29,knockout,Belle's Rock,COLETTE,1,0,1,16000039
+2026-12-29,knockout,Belle's Rock,MR. P,24,23,1,16000031
+2026-12-29,knockout,Belle's Rock,REY,5,5,0,16000112
 2026-12-29,knockout,Flaring Phoenix,*,2,0,2,
 2026-12-29,knockout,Flaring Phoenix,R-T,2,0,2,16000066
 2026-12-29,knockout,Healthy Middle Ground,*,1,1,0,
