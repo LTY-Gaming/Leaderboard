@@ -6480,9 +6480,10 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-31,brawlBall,Pinball Dreams,GRAY,11,8,3,16000064
 2026-12-31,brawlBall,Pinball Dreams,MAISIE,11,9,2,16000068
 2026-12-31,brawlBall,Pinball Dreams,MORTIS,6,1,5,16000011
-2026-12-31,brawlBall,Pinhole Punt,*,74,48,26,
+2026-12-31,brawlBall,Pinhole Punt,*,76,49,27,
 2026-12-31,brawlBall,Pinhole Punt,AMBER,10,9,1,16000040
 2026-12-31,brawlBall,Pinhole Punt,BIBI,9,8,1,16000026
+2026-12-31,brawlBall,Pinhole Punt,BO,2,1,1,16000014
 2026-12-31,brawlBall,Pinhole Punt,CLANCY,3,1,2,16000083
 2026-12-31,brawlBall,Pinhole Punt,COLETTE,4,2,2,16000039
 2026-12-31,brawlBall,Pinhole Punt,FANG,2,1,1,16000054
@@ -6541,9 +6542,10 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-31,heist,Printstream,*,7,6,1,
 2026-12-31,heist,Printstream,BUSTER,2,1,1,16000062
 2026-12-31,heist,Printstream,JUJU,5,5,0,16000087
-2026-12-31,heist,Safe Zone,*,7,1,6,
+2026-12-31,heist,Safe Zone,*,10,3,7,
 2026-12-31,heist,Safe Zone,8-BIT,1,0,1,16000027
 2026-12-31,heist,Safe Zone,AMBER,2,0,2,16000040
+2026-12-31,heist,Safe Zone,COLT,3,2,1,16000001
 2026-12-31,heist,Safe Zone,MICO,2,1,1,16000075
 2026-12-31,heist,Safe Zone,OTIS,2,0,2,16000059
 2026-12-31,heist,Safe Zone,PENNY,2,0,2,16000019
@@ -6584,3 +6586,32 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2026-12-31,superHockey,Puck City,GRIFF,1,0,1,16000050
 2026-12-31,superHockey,Puck City,LUMI,1,1,0,16000091
 2026-12-31,superHockey,Puck City,ROSA,3,2,1,16000024
+2027-01-01,bounty,Hideout,*,5,2,3,
+2027-01-01,bounty,Hideout,MORTIS,2,0,2,16000011
+2027-01-01,bounty,Hideout,MR. P,3,2,1,16000031
+2027-01-01,bounty,Layer Cake,*,1,1,0,
+2027-01-01,bounty,Layer Cake,NAJIA,1,1,0,16000103
+2027-01-01,brawlBall,Pinhole Punt,*,13,10,3,
+2027-01-01,brawlBall,Pinhole Punt,FANG,5,3,2,16000054
+2027-01-01,brawlBall,Pinhole Punt,LOU,1,1,0,16000041
+2027-01-01,brawlBall,Pinhole Punt,THUNDER FROGS,7,6,1,16000111
+2027-01-01,brawlBall,Triple Dribble,*,3,1,2,
+2027-01-01,brawlBall,Triple Dribble,GRIFF,3,1,2,16000050
+2027-01-01,gemGrab,Dungeon Train,*,4,3,1,
+2027-01-01,gemGrab,Dungeon Train,ASH,2,1,1,16000051
+2027-01-01,gemGrab,Dungeon Train,BO,1,1,0,16000014
+2027-01-01,gemGrab,Dungeon Train,CHUCK,1,1,0,16000073
+2027-01-01,gemGrab,Gem Fort,*,1,1,0,
+2027-01-01,gemGrab,Gem Fort,BIBI,1,1,0,16000026
+2027-01-01,gemGrab,Undermine,*,2,2,0,
+2027-01-01,gemGrab,Undermine,OTIS,2,2,0,16000059
+2027-01-01,hotZone,Open Business,*,3,1,2,
+2027-01-01,hotZone,Open Business,GRAY,3,1,2,16000064
+2027-01-01,hotZone,Parallel Plays,*,3,2,1,
+2027-01-01,hotZone,Parallel Plays,GRIFF,3,2,1,16000050
+2027-01-01,knockout,Belle's Rock,*,2,0,2,
+2027-01-01,knockout,Belle's Rock,NAJIA,2,0,2,16000103
+2027-01-01,knockout,Flaring Phoenix,*,2,2,0,
+2027-01-01,knockout,Flaring Phoenix,LILY,2,2,0,16000081
+2027-01-01,superHockey,Puck City,*,1,0,1,
+2027-01-01,superHockey,Puck City,LUMI,1,0,1,16000091
