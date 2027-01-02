@@ -6600,7 +6600,7 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2027-01-01,bounty,Shooting Star,MELODIE,2,0,2,16000078
 2027-01-01,bounty,Shooting Star,MR. P,5,2,3,16000031
 2027-01-01,bounty,Shooting Star,NANI,2,0,2,16000036
-2027-01-01,brawlBall,Bustling Business,*,32,23,9,
+2027-01-01,brawlBall,Bustling Business,*,33,24,9,
 2027-01-01,brawlBall,Bustling Business,BIBI,1,1,0,16000026
 2027-01-01,brawlBall,Bustling Business,BO,2,1,1,16000014
 2027-01-01,brawlBall,Bustling Business,BOLT,1,0,1,16000106
@@ -6608,7 +6608,7 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2027-01-01,brawlBall,Bustling Business,GRAY,3,2,1,16000064
 2027-01-01,brawlBall,Bustling Business,GRIFF,14,11,3,16000050
 2027-01-01,brawlBall,Bustling Business,LOU,2,2,0,16000041
-2027-01-01,brawlBall,Bustling Business,NORI,4,4,0,16000107
+2027-01-01,brawlBall,Bustling Business,NORI,5,5,0,16000107
 2027-01-01,brawlBall,Bustling Business,POCO,1,1,0,16000013
 2027-01-01,brawlBall,Bustling Business,SURGE,1,0,1,16000038
 2027-01-01,brawlBall,Bustling Business,THUNDER FROGS,1,0,1,16000111
@@ -6678,3 +6678,56 @@ date,mode,map,brawler,games,club_wins,club_losses,brawler_id
 2027-01-01,knockout,Opening Move,THUNDER FROGS,2,2,0,16000111
 2027-01-01,superHockey,Puck City,*,1,0,1,
 2027-01-01,superHockey,Puck City,LUMI,1,0,1,16000091
+2027-01-02,bounty,Dry Season,*,3,2,1,
+2027-01-02,bounty,Dry Season,BROCK,3,2,1,16000003
+2027-01-02,bounty,Dry Season,PEARL,3,2,1,16000072
+2027-01-02,bounty,Layer Cake,*,2,2,0,
+2027-01-02,bounty,Layer Cake,LILY,2,2,0,16000081
+2027-01-02,bounty,Layer Cake,MR. P,2,2,0,16000031
+2027-01-02,bounty,Layer Cake,SPIKE,2,2,0,16000005
+2027-01-02,brawlArena,Silver Highlands,*,6,5,1,
+2027-01-02,brawlArena,Silver Highlands,REY,6,5,1,16000112
+2027-01-02,brawlBall,Bustling Business,*,24,16,8,
+2027-01-02,brawlBall,Bustling Business,BEA,1,0,1,16000029
+2027-01-02,brawlBall,Bustling Business,CHESTER,1,0,1,16000063
+2027-01-02,brawlBall,Bustling Business,GRAY,3,2,1,16000064
+2027-01-02,brawlBall,Bustling Business,MORTIS,4,2,2,16000011
+2027-01-02,brawlBall,Bustling Business,NORI,8,6,2,16000107
+2027-01-02,brawlBall,Bustling Business,SQUEAK,1,0,1,16000047
+2027-01-02,brawlBall,Bustling Business,STU,5,5,0,16000045
+2027-01-02,brawlBall,Bustling Business,THUNDER FROGS,1,1,0,16000111
+2027-01-02,brawlBall,Center Stage,*,4,2,2,
+2027-01-02,brawlBall,Center Stage,COLETTE,2,0,2,16000039
+2027-01-02,brawlBall,Center Stage,EL PRIMO,2,2,0,16000010
+2027-01-02,brawlBall,Center Stage,GRIFF,4,2,2,16000050
+2027-01-02,brawlBall,Center Stage,SPIKE,2,0,2,16000005
+2027-01-02,brawlBall,Center Stage,SURGE,2,2,0,16000038
+2027-01-02,brawlBall,Triple Dribble,*,2,0,2,
+2027-01-02,brawlBall,Triple Dribble,DYNAMIKE,2,0,2,16000009
+2027-01-02,brawlBall,Triple Dribble,RICO,2,0,2,16000004
+2027-01-02,brawlBall,Triple Dribble,SHELLY,2,0,2,16000000
+2027-01-02,gemGrab,Gem Fort,*,4,2,2,
+2027-01-02,gemGrab,Gem Fort,FANG,3,2,1,16000054
+2027-01-02,gemGrab,Gem Fort,PIPER,1,0,1,16000015
+2027-01-02,gemGrab,Hard Rock Mine,*,4,2,2,
+2027-01-02,gemGrab,Hard Rock Mine,BIBI,4,2,2,16000026
+2027-01-02,heist,Safe Zone,*,3,1,2,
+2027-01-02,heist,Safe Zone,AMBER,3,1,2,16000040
+2027-01-02,heist,Safe Zone,BROCK,3,1,2,16000003
+2027-01-02,heist,Safe Zone,JESSIE,3,1,2,16000007
+2027-01-02,hotZone,Open Business,*,2,2,0,
+2027-01-02,hotZone,Open Business,AMBER,2,2,0,16000040
+2027-01-02,hotZone,Open Business,SQUEAK,2,2,0,16000047
+2027-01-02,hotZone,Open Business,SURGE,2,2,0,16000038
+2027-01-02,hotZone,Parallel Plays,*,2,2,0,
+2027-01-02,hotZone,Parallel Plays,EL PRIMO,2,2,0,16000010
+2027-01-02,hotZone,Parallel Plays,R-T,2,2,0,16000066
+2027-01-02,hotZone,Parallel Plays,SURGE,2,2,0,16000038
+2027-01-02,hotZone,Ring of Fire,*,3,1,2,
+2027-01-02,hotZone,Ring of Fire,EDGAR,3,1,2,16000043
+2027-01-02,knockout,New Horizons,*,2,2,0,
+2027-01-02,knockout,New Horizons,EDGAR,2,2,0,16000043
+2027-01-02,knockout,New Horizons,MANDY,2,2,0,16000065
+2027-01-02,knockout,New Horizons,PEARL,2,2,0,16000072
+2027-01-02,knockout,Opening Move,*,2,2,0,
+2027-01-02,knockout,Opening Move,REY,2,2,0,16000112
